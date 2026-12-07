@@ -66,15 +66,16 @@ Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
   - Built a Financial Highlight dashboard summarizing the financial condition and key indicators of crypto companies.
   - Built supervision indicators from data-quality checks to flag potential risks and anomalies.
 - Proyek terkait: `ojk-report-automation`, `ojk-financial-highlight`.
-- Sumber: CV.
+- Sumber: `referensi/experience.json` (7 Desember 2026).
 - Status: lengkap.
 
 ### KlikKlikDadi
 
 - Role: Photo Editor
 - Period: February 2026 to April 2026
+- Location: Semarang, Indonesia
 - Tanpa deskripsi.
-- Sumber: CV, LinkedIn.
+- Sumber: `referensi/experience.json` (7 Desember 2026).
 - Status: lengkap.
 
 ---
@@ -84,27 +85,29 @@ Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
 ### UKM Rekayasa Ilmu Pengetahuan dan Teknologi (RIPTEK) UNNES
 
 - Period: February 2025 to December 2025
-- Roles:
-  - Expert Staff, Indonesian Flying Robot Contest (KRTI) Division: Designed simulation and hardware preparation workflows for new team members and mentored the team through the online selection phase. The team qualified for the national stage.
-  - Project Officer, KRTI Grand Launching: Coordinated cross-division work to deliver the kickoff event before the national tournament.
-  - Vice Head of Hackathon Competition Division, TECHNODAY: Recruited the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators.
-  - Master of Ceremonies, Annual General Meeting
-  - Public Relations Staff, Robotics School
-  - Consumption & Catering Staff, Robotics Orientation
-  - Logistics & Equipment Staff, Figma Design Workshop
-- Sumber: LinkedIn.
-- Status: kurang `[[TODO: periode tiap peran bila mau ditampilkan per peran; tanggal mulai Januari (CV) atau Februari 2025 (LinkedIn)]]`.
+- Location: Semarang, Indonesia
+- Roles (urutan sesuai file; situs menampilkan dari yang terbaru):
+  - Master of Ceremonies, Annual General Meeting (December 2025): Kept the assembly on schedule from opening to ratification by coordinating transitions between the presidium and the committee.
+  - Public Relations Staff, Robotics School (November 2025): Handled external communication, participant outreach, and event publications.
+  - Expert Staff, Indonesian Flying Robot Contest (KRTI) Division (February 2025 to December 2025): Designed simulation and hardware preparation workflows for new team members and mentored the team through the online selection phase. The team qualified for the national stage.
+  - Vice Head of Hackathon Competition Division, TECHNODAY (April 2025 to November 2025): Selected the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators.
+  - Consumption & Catering Staff, Robotics Orientation (September 2025 to October 2025): Managed vendor delivery schedules so meals were on time and within budget across multiple sessions.
+  - Project Officer, KRTI Grand Launching & Prayer Event (August 2025 to September 2025): Coordinated cross-division work to deliver the kickoff event before the national tournament.
+  - Logistics & Equipment Staff, Figma Design Workshop (April 2025): Prepared audiovisual equipment and workstations before the hands-on session.
+- Sumber: `referensi/experience.json` (7 Desember 2026).
+- Status: lengkap.
 
-### I-SECRET Computer Science UNNES
+### I-SECRET ILKOM UNNES
 
 - Period: February 2025 to December 2025
-- Roles:
-  - Expert Staff, Networking: Managed communication with partner institutions and facilitated knowledge sharing between student technology communities.
-  - Project Officer, Comparative Study with OmahTI UGM: Led the online comparative study with about 40 participants, from choosing the partner to running the event.
-  - Public Relations Coordinator, LARUT for Maba: Led outreach campaigns that increased freshman attendance in the regular training program.
-  - Logistics & Equipment Staff, Connective Link
-- Sumber: LinkedIn.
-- Status: kurang `[[TODO: tanggal mulai Januari (CV) atau Februari 2025 (LinkedIn), sama dengan RIPTEK]]`.
+- Location: Semarang, Indonesia
+- Roles (urutan sesuai file; situs menampilkan dari yang terbaru):
+  - Expert Staff, Networking (February 2025 to December 2025): Managed outreach and communication with partner institutions and facilitated knowledge sharing between student technology communities.
+  - Public Relations Coordinator, LARUT for Maba (September 2025 to October 2025): Led outreach to incoming Computer Science students and coordinated the PR team, which increased freshman attendance in the regular training program.
+  - Project Officer, Comparative Study Program with OmahTI UGM (June 2025 to November 2025): Led the online comparative study between the two student technology communities, from scheduling and committee coordination to knowledge-sharing sessions.
+  - Logistics & Equipment Staff, Connective Link (First General Assembly) (March 2025 to April 2025): Prepared equipment, room layout, and logistics for the organization's first member assembly.
+- Sumber: `referensi/experience.json` (7 Desember 2026).
+- Status: lengkap.
 
 ---
 
@@ -114,10 +117,10 @@ Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
 
 - Role: Robotics & Technical Support Volunteer
 - Period: July 2025
-- Location: SD IT Mutiara Hati, Semarang
-- Description: Supported an interdisciplinary community service program by Computer Science and Medical faculty members that taught elementary students about personal safety. I built, calibrated, and demonstrated a line follower robot to keep students engaged, and helped with event logistics.
-- Sumber: LinkedIn.
-- News: https://www.kompasiana.com/rinta53795/6891bc8fed64154d4c4406a2/unnes-kenalkan-biesa-edukasi-seksual-interaktif-ramah-anak-di-semarang----
+- Location: Semarang, Indonesia
+- Description: Supported an interdisciplinary community service program by Computer Science and Medical faculty members that taught elementary students at SD IT Mutiara Hati about personal safety. Built, calibrated, and demonstrated a line follower robot to keep students engaged, and helped with event logistics.
+- News: https://www.kompasiana.com/rinta53795/6891bc8fed64154d4c4406a2/unnes-kenalkan-biesa-edukasi-seksual-interaktif-ramah-anak-di-semarang
+- Sumber: `referensi/experience.json` (7 Desember 2026).
 - Aset: `[[TODO: foto kegiatan tanpa wajah anak-anak yang bisa dikenali, atau tanpa foto]]`
 - Status: kurang foto (opsional).
 

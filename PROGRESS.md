@@ -65,11 +65,11 @@ Sebelum Fase 5:
   - Salinan dokumen sebelum sesi ada di `/tmp/sebelum/sesi5/`.
   - Lanjutan: Courses & Certifications kini hanya tujuh sertifikat Dicoding (tanggal dan credential dari PDF dan TAUTAN.md). Oracle, Huawei, dan Fundamental Deep Learning disembunyikan sementara. Belajar Dasar AI memakai tanggal sertifikat (Agustus 2026).
   - Tangkapan layar halaman depan demo 1280×800 dipasang sebagai `1.png` untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, dan S-Box. CreditIntelligence diambil dengan reduced-motion karena animasi pembukanya tidak selesai di browser headless.
-  - Experience: `referensi/experience.json` yang disebut di instruksi tidak ada di folder. Data lama (5 entri) ternyata sudah tampil lengkap di build dan di Chrome, jadi tidak ada data yang diganti. Tanggal di Experience kini disingkat ("Dec 2025", "Feb 2025 – Dec 2025"), dan peran dalam satu organisasi diurutkan di komponen dari yang terbaru (bulan selesai, lalu bulan mulai).
+  - Experience: `src/content/experience.json` diganti dengan isi `referensi/experience.json` (file itu sendiri tidak ada di `referensi/`, isinya sudah tersalin ke `src/content/`). Field `links.news` disesuaikan menjadi `news` sesuai skema; teks, tanggal, dan urutan tidak diubah. CONTENT.md §4–6 disamakan. Data lama pun sebenarnya sudah tampil di build dan di Chrome; yang kurang adalah periode tiap peran dan deskripsi. Tanggal di Experience kini disingkat ("Dec 2025", "Feb 2025 – Dec 2025"), dan peran dalam satu organisasi diurutkan di komponen dari yang terbaru (bulan selesai, lalu bulan mulai).
 
 ## Sedang dikerjakan
 
-- Menunggu penilaian dan CONTENT.md terbaru (periode tiap peran organisasi, daftar sertifikat final).
+- Menunggu penilaian. Periode tiap peran organisasi dan daftar sertifikat sudah terisi.
 - Preview Vercel dari branch `dev`.
 
 ## Bug dan kendala
