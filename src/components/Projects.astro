@@ -1,0 +1,36 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import ProjectCard from './ProjectCard.astro';
+import { getProjects } from '../lib/content';
+
+const projects = await getProjects();
+---
+<section class="section" aria-labelledby="projects">
+  <div class="container">
+    <SectionHeading id="projects" index="03" title="Projects" />
+    <ul class="projects" role="list">
+      {projects.map((project, index) => (
+        <li data-reveal style={`--reveal-index: ${index % 3}`}><ProjectCard project={project} /></li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .projects {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  @media (min-width: 640px) {
+    .projects {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .projects {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>

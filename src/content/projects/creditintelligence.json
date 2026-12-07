@@ -1,0 +1,45 @@
+{
+  "name": "CreditIntelligence",
+  "order": 2,
+  "start": "[[TODO: bulan pengerjaan]]",
+  "end": "[[TODO: bulan pengerjaan]]",
+  "summary": "Credit default risk prediction with calibrated probabilities, from model to web app.",
+  "problem": "A lender needs to know how likely a borrower is to default, and that probability is only useful if it can be trusted.",
+  "role": "Solo project",
+  "contribution": [
+    "Trained a Random Forest model on 28,000+ records, calibrated its probabilities, and served it through an API and a web interface."
+  ],
+  "stack": [
+    "Python",
+    "scikit-learn",
+    "FastAPI",
+    "[[TODO: Pandas dipakai atau tidak]]"
+  ],
+  "results": [
+    {
+      "label": "Brier score",
+      "value": "0.1215 → 0.0922",
+      "note": "Before and after calibration (lower is better). [[TODO: jumlah data uji tempat Brier score diukur]]"
+    }
+  ],
+  "limits": [
+    "Trained on a single dataset [[TODO: nama dataset]].",
+    "A modelling project, not a production credit-scoring system."
+  ],
+  "links": {
+    "repo": "https://github.com/Artadipura/credit-intelligence",
+    "live": "https://credit-intelligence-beta.vercel.app"
+  },
+  "badge": null,
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/creditintelligence/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/creditintelligence/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

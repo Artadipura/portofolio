@@ -1,0 +1,98 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { findMedia } from '../lib/media';
+import { hasTodo } from '../lib/text';
+
+interface Props {
+  image?: { src: string; alt: string; caption?: string } | undefined;
+  ratio: string;
+  sizes: string;
+  widths: number[];
+  eager?: boolean;
+  zoomable?: boolean;
+  showCaption?: boolean;
+  class?: string;
+}
+
+const { image, ratio, sizes, widths, eager = false, zoomable = false, showCaption = true, class: className } = Astro.props;
+const asset = image ? findMedia(image.src) : undefined;
+const alt = image && !hasTodo(image.alt) ? image.alt : '';
+const large = asset && zoomable ? await getImage({ src: asset, width: Math.min(1600, asset.width), format: 'webp' }) : undefined;
+const caption = asset && showCaption && image?.caption && !hasTodo(image.caption) ? image.caption : undefined;
+---
+<figure class:list={['figure', className]}>
+<div class="media" style={`--media-ratio: ${ratio}`}>
+  {asset ? (
+    large ? (
+      <a class="media__zoom" href={large.src} aria-label={`Open larger image: ${alt}`}>
+        <Image src={asset} alt={alt} widths={widths} sizes={sizes} loading={eager ? 'eager' : 'lazy'} class="media__img" />
+      </a>
+    ) : (
+      <Image src={asset} alt={alt} widths={widths} sizes={sizes} loading={eager ? 'eager' : 'lazy'} class="media__img" />
+    )
+  ) : (
+    <div class="media__placeholder" role="img" aria-label="Image coming soon">
+      <span class="media__label">Coming soon</span>
+    </div>
+  )}
+</div>
+{caption && <figcaption class="figure__caption">{caption}</figcaption>}
+</figure>
+
+<style>
+  .figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-2);
+    min-width: 0;
+  }
+
+  .figure__caption {
+    font-size: var(--text-xs);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+    color: var(--color-text-subtle);
+  }
+
+  .media {
+    position: relative;
+    aspect-ratio: var(--media-ratio);
+    overflow: hidden;
+    border-radius: var(--radius-md);
+    background: var(--color-surface-raised);
+  }
+
+  .media__zoom {
+    display: block;
+    height: 100%;
+  }
+
+  .media :global(.media__img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--duration-slow) var(--ease-out);
+  }
+
+  .media__placeholder {
+    display: grid;
+    place-items: center;
+    height: 100%;
+    border: var(--hairline) dashed var(--color-border-strong);
+    border-radius: inherit;
+    background:
+      repeating-linear-gradient(135deg, var(--color-hatch) 0 1px, transparent 1px 12px),
+      var(--color-surface-raised);
+  }
+
+  .media__label {
+    padding: var(--space-1) var(--space-3);
+    border: var(--hairline) solid var(--color-border-strong);
+    border-radius: var(--radius-full);
+    background: var(--color-bg);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--color-text-subtle);
+  }
+</style>

@@ -1,0 +1,50 @@
+---
+import { getSite } from '../lib/content';
+import { hasUrl } from '../lib/text';
+
+const site = await getSite();
+const year = new Date().getFullYear();
+const links = [
+  { label: 'LinkedIn', href: site.contact.linkedin },
+  { label: 'GitHub', href: site.contact.github },
+  { label: 'Email', href: site.contact.email.includes('@') ? `mailto:${site.contact.email}` : '' },
+].filter((link) => hasUrl(link.href));
+---
+<footer class="footer">
+  <div class="container footer__inner">
+    <p class="mono subtle">© {year} {site.name}</p>
+    <ul class="footer__links" role="list">
+      {links.map((link) => (
+        <li>
+          <a
+            class="text-link"
+            href={link.href}
+            target={link.href.startsWith('http') ? '_blank' : undefined}
+            rel={link.href.startsWith('http') ? 'noopener' : undefined}
+          >{link.label}</a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    padding-block: var(--space-6);
+    border-top: var(--hairline) solid var(--color-border);
+  }
+
+  .footer__inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+
+  .footer__links {
+    display: flex;
+    gap: var(--space-5);
+    font-size: var(--text-sm);
+  }
+</style>

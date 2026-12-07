@@ -1,0 +1,24 @@
+{
+  "name": "Syafiq Akmal Fauzan",
+  "title": "AI Engineer & Machine Learning Developer",
+  "intro": "Informatics Engineering student at Universitas Negeri Semarang. I build machine learning systems, from raw data to deployed web applications.",
+  "photo": {
+    "src": "profile/foto profile.jpeg",
+    "alt": "Portrait of Syafiq Akmal Fauzan wearing a yellow Universitas Negeri Semarang jacket over a black shirt"
+  },
+  "about": [
+    "I'm an Informatics Engineering undergraduate at Universitas Negeri Semarang and a Coding Camp 3.0 Intermediate Awardee on the AI Engineer learning path (DBS Foundation × Dicoding). I'm interested in applying AI to real problems in health, finance, and cybersecurity.",
+    "I build end-to-end systems: cleaning and modelling data, evaluating the model honestly, and shipping it as a web application or API with Python, FastAPI, PyTorch, scikit-learn, Hugging Face, and the Gemini API.",
+    "I care about results that can be checked. Each project here shows how it was evaluated and where it falls short.",
+    "I'm open to AI Engineer, Machine Learning Engineer, and Data Scientist internships and collaborations."
+  ],
+  "contact": {
+    "email": "syafiqfauzan290@students.unnes.ac.id",
+    "linkedin": "https://www.linkedin.com/in/syafiq-akmal-fauzan-208511326",
+    "github": "https://github.com/Artadipura"
+  },
+  "seo": {
+    "title": "Syafiq Akmal Fauzan | AI Engineer & Machine Learning Developer",
+    "description": "Portfolio of Syafiq Akmal Fauzan: machine learning and AI projects in RAG, NLP, computer vision, and risk prediction."
+  }
+}

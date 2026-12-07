@@ -1,0 +1,51 @@
+{
+  "name": "RansomwareIQ",
+  "order": 1,
+  "start": "[[TODO: bulan pengerjaan]]",
+  "end": "[[TODO: bulan pengerjaan]]",
+  "summary": "A bilingual ransomware defense assistant that answers with citations from official sources.",
+  "problem": "Small businesses often learn how to respond to ransomware only after an attack, and official guidance from CISA, NIST, and MITRE ATT&CK is long, technical, and in English.",
+  "role": "Solo project",
+  "contribution": [
+    "Built the full system: document processing, retrieval, answer generation with citations, and the web interface.",
+    "Answers in Indonesian or English and declines when the evidence is not enough."
+  ],
+  "stack": [
+    "Python",
+    "RAG",
+    "Gemini API",
+    "FastAPI"
+  ],
+  "results": [
+    {
+      "label": "Recall@5",
+      "value": "1.000",
+      "note": "41 test questions (retrieval only)"
+    },
+    {
+      "label": "MRR",
+      "value": "0.959",
+      "note": "41 test questions (retrieval only)"
+    }
+  ],
+  "limits": [
+    "The test set is small and written by me, so the numbers show that retrieval works, not that the system is perfect.",
+    "The current version covers knowledge Q&A only."
+  ],
+  "links": {
+    "repo": "https://github.com/Artadipura/ransomwareIQ",
+    "live": "https://ransomware-iq.vercel.app"
+  },
+  "badge": null,
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/ransomwareiq/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/ransomwareiq/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

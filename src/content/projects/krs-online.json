@@ -1,0 +1,40 @@
+{
+  "name": "KRS Online",
+  "order": 7,
+  "start": "2026-11",
+  "end": "2026-11",
+  "summary": "A course registration system for the Informatics study program.",
+  "problem": "Course enrolment has rules such as prerequisites and class capacity, and handling it by hand is slow and error-prone.",
+  "role": "Team lead of 5",
+  "contribution": [
+    "Designed the database (ERD, schema, sample data), wrote the access matrix, and built the application foundation: session login, role-based access, password change, CSRF protection, and notifications."
+  ],
+  "stack": [
+    "Go",
+    "MySQL"
+  ],
+  "results": [
+    {
+      "label": "Presented to the course lecturers",
+      "value": "30 November 2026"
+    }
+  ],
+  "limits": [
+    "A university course project, not deployed publicly."
+  ],
+  "links": {
+    "repo": "https://github.com/pinkansoza/KRS-ONLINE"
+  },
+  "badge": null,
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/krs-online/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/krs-online/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

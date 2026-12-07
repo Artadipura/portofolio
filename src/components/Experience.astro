@@ -1,0 +1,64 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import ExperienceEntry from './ExperienceEntry.astro';
+import { getExperience } from '../lib/content';
+
+const experience = await getExperience();
+const groups = [
+  { key: 'work', title: 'Work Experience' },
+  { key: 'organization', title: 'Organization Experience' },
+  { key: 'volunteer', title: 'Volunteer Experience' },
+] as const;
+---
+<section class="section" aria-labelledby="experience">
+  <div class="container">
+    <SectionHeading id="experience" index="02" title="Experience" />
+    <div class="groups">
+      {groups.map((group) => {
+        const entries = experience.filter((item) => item.category === group.key);
+        return entries.length > 0 && (
+          <section class="group" aria-labelledby={`experience-${group.key}`}>
+            <h3 class="group__title" id={`experience-${group.key}`} data-reveal>{group.title}</h3>
+            <ol class="group__list" role="list">
+              {entries.map((entry) => <li data-reveal><ExperienceEntry entry={entry} /></li>)}
+            </ol>
+          </section>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+<style>
+  .groups {
+    display: grid;
+    gap: var(--space-8);
+  }
+
+  .group {
+    display: grid;
+    gap: var(--space-5);
+  }
+
+  .group__title {
+    font-size: var(--text-lg);
+  }
+
+  .group__list {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  @media (min-width: 1024px) {
+    .group {
+      grid-template-columns: 3fr 9fr;
+      gap: var(--space-7);
+      align-items: start;
+    }
+
+    .group__title {
+      position: sticky;
+      top: calc(var(--nav-height) + var(--space-7));
+    }
+  }
+</style>

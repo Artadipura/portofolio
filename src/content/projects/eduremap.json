@@ -1,0 +1,52 @@
+{
+  "name": "EduRemap",
+  "order": 3,
+  "start": "2026-11",
+  "end": "2026-11",
+  "summary": "Finding what holds students back, from thousands of YouTube comments.",
+  "problem": "Lesson videos collect many comments, but most are noise, and the few that show where students struggle are hard to find.",
+  "role": "Team lead [[TODO: jumlah anggota tim]]",
+  "contribution": [
+    "Led the team from problem definition to the final application.",
+    "The system separates meaningful comments from noise, then maps the type of learning barrier, using 4,071 comments from 30 YouTube lessons on limits of functions.",
+    "Delivered as a Streamlit app for teachers."
+  ],
+  "stack": [
+    "Python",
+    "IndoBERT",
+    "LaBSE",
+    "scikit-learn",
+    "Streamlit",
+    "[[TODO: Pandas dipakai atau tidak]]"
+  ],
+  "results": [
+    {
+      "label": "Stage 1 macro-F1",
+      "value": "0.958",
+      "note": "[[TODO: jumlah komentar di data uji, dan pastikan tahap 1 juga diukur di data uji]]"
+    },
+    {
+      "label": "Stage 2 macro-F1",
+      "value": "0.764",
+      "note": "On the test set (cross-validation 0.709). [[TODO: cocokkan angka tahap 2 dengan makalah]]"
+    }
+  ],
+  "limits": [
+    "Stage 2 is harder because the barrier types overlap, so its scores are lower."
+  ],
+  "badge": null,
+  "links": {
+    "repo": "https://github.com/Artadipura/EduRemap"
+  },
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/eduremap/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/eduremap/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

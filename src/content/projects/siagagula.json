@@ -1,0 +1,46 @@
+{
+  "name": "SiagaGula",
+  "order": 4,
+  "start": "2026-11",
+  "end": "2026-11",
+  "summary": "Diabetes risk screening from five simple questions, with no lab test needed.",
+  "problem": "Many people at risk of diabetes never get tested, and most risk tools ask for lab values people do not have at home.",
+  "role": "Solo project",
+  "contribution": [
+    "Trained a logistic regression model on 6,816 adults from the NHANES survey and built a web app that returns a risk estimate, the factors behind it, and lifestyle suggestions."
+  ],
+  "stack": [
+    "Python",
+    "scikit-learn",
+    "FastAPI",
+    "JavaScript",
+    "[[TODO: Pandas dipakai atau tidak]]"
+  ],
+  "results": [
+    {
+      "label": "ROC-AUC",
+      "value": "0.725",
+      "note": "1,364 held-out adults"
+    }
+  ],
+  "limits": [
+    "A screening aid that estimates risk, not a diagnosis.",
+    "Moderate performance is expected with a few self-reported inputs."
+  ],
+  "links": {
+    "repo": "https://github.com/Artadipura/deteksi-dini-diabetes",
+    "live": "https://deteksi-dini-diabetes1.vercel.app"
+  },
+  "badge": null,
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/siagagula/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/siagagula/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

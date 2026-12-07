@@ -1,0 +1,116 @@
+---
+import MediaFrame from './MediaFrame.astro';
+import RichText from './RichText.astro';
+import ProjectLinks from './ProjectLinks.astro';
+import Icon from './Icon.astro';
+import type { Project } from '../lib/content';
+import { formatPeriod, hasTodo, plainText } from '../lib/text';
+
+interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const stack = project.stack.filter((item) => !hasTodo(item)).slice(0, 4);
+const name = plainText(project.name, 'Project');
+---
+<article class="card card--interactive project">
+  <MediaFrame image={project.images[0]} ratio="16 / 10" widths={[360, 560, 720]} sizes="(min-width: 1024px) 22rem, (min-width: 640px) 45vw, 90vw" class="project__media" showCaption={false} />
+  <div class="project__body">
+    <div class="project__meta">
+      <span class="mono subtle"><RichText value={formatPeriod(project.start, project.end)} /></span>
+      {project.confidential && <span class="chip"><Icon name="lock" class="chip__icon" /> Confidential</span>}
+      {project.badge && <span class="chip"><Icon name="award" class="chip__icon" /> {project.badge}</span>}
+    </div>
+    <h3 class="project__name">
+      <a class="project__link" href={`/projects/${project.slug}/`}>
+        <RichText value={project.name} />
+        {hasTodo(project.name) && <span class="sr-only">{name} details</span>}
+      </a>
+    </h3>
+    <p class="project__summary muted">{project.summary}</p>
+    <ul class="chip-list" role="list" aria-label="Technologies">
+      {stack.map((item) => <li class="chip">{item}</li>)}
+    </ul>
+    <div class="project__footer">
+      <ProjectLinks links={project.links} name={name} />
+      <span class="project__more text-link" aria-hidden="true">Details <Icon name="arrow-right" /></span>
+    </div>
+  </div>
+</article>
+
+<style>
+  .project {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: var(--space-2);
+  }
+
+  .project:hover :global(.media__img) {
+    transform: scale(var(--hover-zoom));
+  }
+
+  .project__body {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-4) var(--space-3) var(--space-3);
+  }
+
+  .project__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .project__meta :global(.chip__icon) {
+    width: 0.85rem;
+    height: 0.85rem;
+  }
+
+  .project__name {
+    font-size: var(--text-lg);
+  }
+
+  .project__link::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: var(--radius-lg);
+  }
+
+  .project__link:focus-visible {
+    outline: none;
+  }
+
+  .project__link:focus-visible::after {
+    outline: var(--focus-ring);
+    outline-offset: var(--focus-offset);
+  }
+
+  .project__summary {
+    flex: 1;
+  }
+
+  .project__footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding-top: var(--space-3);
+    border-top: var(--hairline) solid var(--color-border);
+  }
+
+  .project__more {
+    margin-left: auto;
+    font-size: var(--text-sm);
+  }
+
+  .project:hover .project__more {
+    color: var(--color-text);
+  }
+</style>

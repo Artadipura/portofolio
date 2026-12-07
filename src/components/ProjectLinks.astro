@@ -1,0 +1,46 @@
+---
+import Icon from './Icon.astro';
+import { findLogo } from '../lib/media';
+import { hasUrl } from '../lib/text';
+
+interface Props {
+  links: { repo?: string | undefined; live?: string | undefined };
+  size?: 'small' | 'regular';
+  name: string;
+}
+const { links, size = 'small', name } = Astro.props;
+const github = findLogo('github.svg');
+const sizeClass = size === 'small' ? 'button--small' : '';
+const showRepo = hasUrl(links.repo);
+const showLive = hasUrl(links.live);
+---
+{(showRepo || showLive) && (
+  <div class="project-links">
+    {showLive && (
+      <a class:list={['button button--primary', sizeClass]} href={links.live} target="_blank" rel="noopener" aria-label={`Live demo of ${name} (opens in a new tab)`}>
+        Live demo <Icon name="arrow-up-right" />
+      </a>
+    )}
+    {showRepo && (
+      <a class:list={['button button--ghost', sizeClass]} href={links.repo} target="_blank" rel="noopener" aria-label={`${name} on GitHub (opens in a new tab)`}>
+        <span class="project-links__logo" set:html={github} /> GitHub
+      </a>
+    )}
+  </div>
+)}
+
+<style>
+  .project-links {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+  }
+
+  .project-links__logo {
+    display: inline-flex;
+    width: 1rem;
+    height: 1rem;
+  }
+</style>

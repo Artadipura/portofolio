@@ -1,0 +1,55 @@
+---
+import RichText from './RichText.astro';
+import { formatPeriod } from '../lib/text';
+
+interface Props {
+  item: {
+    institution: string;
+    program: string;
+    start: string;
+    end: string | null;
+    score: { type: 'gpa' | 'final_grade'; value: string; scale: string };
+    note?: string | undefined;
+  };
+}
+const { item } = Astro.props;
+const scoreLabel = item.score.type === 'gpa' ? 'GPA' : 'Final grade';
+---
+<article class="card education">
+  <p class="mono subtle"><RichText value={formatPeriod(item.start, item.end)} /></p>
+  <h4>{item.institution}</h4>
+  <p class="muted">{item.program}</p>
+  <dl class="education__score">
+    <dt class="mono subtle">{scoreLabel}</dt>
+    <dd class="mono">{item.score.value}<span class="subtle">/{item.score.scale}</span></dd>
+  </dl>
+  {item.note && <p class="education__note mono subtle"><RichText value={item.note} /></p>}
+</article>
+
+<style>
+  .education {
+    display: grid;
+    gap: var(--space-2);
+    height: 100%;
+    padding: var(--space-5);
+    align-content: start;
+  }
+
+  h4 {
+    font-size: var(--text-md);
+  }
+
+  .education__score {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-3);
+    margin-top: var(--space-2);
+    padding-top: var(--space-3);
+    border-top: var(--hairline) solid var(--color-border);
+  }
+
+  .education__score dd {
+    font-size: var(--text-lg);
+    color: var(--color-text);
+  }
+</style>

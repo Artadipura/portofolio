@@ -1,0 +1,259 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MediaFrame from '../../components/MediaFrame.astro';
+import RichText from '../../components/RichText.astro';
+import ProjectLinks from '../../components/ProjectLinks.astro';
+import Icon from '../../components/Icon.astro';
+import { getProjects, getSite, type Project } from '../../lib/content';
+import { formatPeriod, plainText } from '../../lib/text';
+
+export const getStaticPaths = (async () => {
+  const projects = await getProjects();
+  return projects.map((project, index) => ({
+    params: { slug: project.slug },
+    props: { project, previous: projects[index - 1], next: projects[index + 1] },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  project: Project;
+  previous: Project | undefined;
+  next: Project | undefined;
+}
+
+const { project, previous, next } = Astro.props;
+const site = await getSite();
+const name = plainText(project.name, 'Project');
+---
+<BaseLayout title={`${name} | ${site.name}`} description={project.summary} type="article">
+  <article class="detail">
+    <div class="container detail__container">
+      <a class="text-link detail__back" href="/#projects"><Icon name="arrow-left" /> All projects</a>
+
+      <header class="detail__header" data-reveal>
+        <div class="detail__meta">
+          <span class="mono subtle"><RichText value={formatPeriod(project.start, project.end)} /></span>
+          {project.confidential && <span class="chip"><Icon name="lock" class="chip__icon" /> Confidential</span>}
+          {project.badge && <span class="chip"><Icon name="award" class="chip__icon" /> {project.badge}</span>}
+        </div>
+        <h1 class="detail__title"><RichText value={project.name} /></h1>
+        <p class="detail__summary">{project.summary}</p>
+        <dl class="detail__facts">
+          <div><dt class="mono subtle">Role</dt><dd><RichText value={project.role} /></dd></div>
+        </dl>
+        <ProjectLinks links={project.links} size="regular" name={name} />
+      </header>
+
+      <ul class="detail__gallery" role="list" data-reveal>
+        {project.images.map((image, index) => (
+          <li>
+            <MediaFrame image={image} ratio="16 / 10" widths={[480, 720, 960, 1200]} sizes="(min-width: 1024px) 34rem, 92vw" eager={index === 0} />
+          </li>
+        ))}
+      </ul>
+
+      <div class="detail__sections">
+        <section class="detail__section" data-reveal aria-labelledby="problem">
+          <h2 id="problem">Problem</h2>
+          <p class="muted">{project.problem}</p>
+        </section>
+
+        <section class="detail__section" data-reveal aria-labelledby="contribution">
+          <h2 id="contribution">Contribution</h2>
+          <ul class="prose-list">
+            {project.contribution.map((item) => <li><RichText value={item} /></li>)}
+          </ul>
+        </section>
+
+        <section class="detail__section" data-reveal aria-labelledby="stack">
+          <h2 id="stack">Stack</h2>
+          <ul class="chip-list" role="list">
+            {project.stack.map((item) => <li class="chip detail__chip"><RichText value={item} /></li>)}
+          </ul>
+        </section>
+
+        {project.results.length > 0 && (
+          <section class="detail__section" data-reveal aria-labelledby="results">
+            <h2 id="results">Results</h2>
+            <ul class="results" role="list">
+              {project.results.map((result) => (
+                <li class="card result">
+                  <p class="result__value mono"><RichText value={result.value} /></p>
+                  <p class="result__label"><RichText value={result.label} /></p>
+                  {result.note && <p class="result__note mono subtle"><RichText value={result.note} /></p>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {project.limits.length > 0 && (
+          <section class="detail__section" data-reveal aria-labelledby="limits">
+            <h2 id="limits">Limits</h2>
+            <ul class="prose-list">
+              {project.limits.map((item) => <li><RichText value={item} /></li>)}
+            </ul>
+          </section>
+        )}
+      </div>
+
+      <nav class="pager" aria-label="More projects">
+        {previous ? (
+          <a class="card card--interactive pager__link" href={`/projects/${previous.slug}/`}>
+            <span class="mono subtle"><Icon name="arrow-left" class="pager__icon" /> Previous</span>
+            <span class="pager__name"><RichText value={previous.name} /></span>
+          </a>
+        ) : <span />}
+        {next && (
+          <a class="card card--interactive pager__link pager__link--next" href={`/projects/${next.slug}/`}>
+            <span class="mono subtle">Next <Icon name="arrow-right" class="pager__icon" /></span>
+            <span class="pager__name"><RichText value={next.name} /></span>
+          </a>
+        )}
+      </nav>
+    </div>
+  </article>
+</BaseLayout>
+
+<style>
+  .detail {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-9);
+  }
+
+  .detail__container {
+    display: grid;
+    gap: var(--space-7);
+  }
+
+  .detail__back {
+    font-size: var(--text-sm);
+    justify-self: start;
+  }
+
+  .detail__header {
+    display: grid;
+    gap: var(--space-4);
+    max-width: var(--container-narrow);
+  }
+
+  .detail__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2) var(--space-3);
+  }
+
+  .detail__meta :global(.chip__icon),
+  .pager :global(.pager__icon) {
+    width: 0.85rem;
+    height: 0.85rem;
+    display: inline-block;
+    vertical-align: -0.1em;
+  }
+
+  .detail__title {
+    font-size: var(--text-xl);
+    letter-spacing: var(--tracking-display);
+    line-height: var(--leading-tight);
+  }
+
+  .detail__summary {
+    font-size: var(--text-md);
+    color: var(--color-text-muted);
+  }
+
+  .detail__facts dt {
+    margin-bottom: var(--space-1);
+  }
+
+  .detail__gallery {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .detail__sections {
+    display: grid;
+    gap: var(--space-7);
+    max-width: var(--container-narrow);
+  }
+
+  .detail__section {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .detail__section h2 {
+    font-size: var(--text-lg);
+  }
+
+  .detail__chip {
+    font-size: var(--text-sm);
+    color: var(--color-text);
+  }
+
+  .results {
+    display: grid;
+    gap: var(--space-3);
+  }
+
+  .result {
+    display: grid;
+    gap: var(--space-1);
+    padding: var(--space-5);
+    align-content: start;
+  }
+
+  .result__value {
+    font-size: var(--text-stat);
+    color: var(--color-text);
+    line-height: var(--leading-heading);
+  }
+
+  .result__label {
+    font-weight: var(--weight-medium);
+  }
+
+  .pager {
+    display: grid;
+    gap: var(--space-4);
+    padding-top: var(--space-7);
+    border-top: var(--hairline) solid var(--color-border);
+  }
+
+  .pager__link {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-5);
+  }
+
+  .pager__link--next {
+    text-align: right;
+  }
+
+  .pager__name {
+    font-size: var(--text-md);
+    font-weight: var(--weight-medium);
+  }
+
+  @media (min-width: 640px) {
+    .results {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pager {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .detail {
+      padding-top: var(--space-9);
+    }
+
+    .detail__gallery {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

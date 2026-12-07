@@ -1,0 +1,30 @@
+{
+  "name": "Financial Highlight Dashboard",
+  "order": 9,
+  "start": "2026-07",
+  "end": "2026-07",
+  "summary": "An Excel dashboard that summarizes the financial condition, trends, and key indicators of crypto companies for supervision.",
+  "problem": "Supervisors needed a quick view of each company's financial condition without opening every report.",
+  "role": "Data Analyst Intern at OJK",
+  "contribution": [
+    "Designed and built the dashboard."
+  ],
+  "stack": [
+    "Microsoft Excel"
+  ],
+  "confidential": true,
+  "results": [],
+  "limits": [],
+  "badge": null,
+  "links": {},
+  "images": [
+    {
+      "src": "projects/ojk-financial-highlight/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/ojk-financial-highlight/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

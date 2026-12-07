@@ -1,0 +1,178 @@
+---
+import RichText from './RichText.astro';
+import Icon from './Icon.astro';
+import { formatPeriod, hasUrl } from '../lib/text';
+
+interface Props {
+  entry: {
+    org: string;
+    unit?: string | undefined;
+    location?: string | undefined;
+    start: string;
+    end: string | null;
+    roles: { title: string; start?: string | undefined; end?: string | null | undefined; description?: string | undefined; bullets?: string[] | undefined }[];
+    news?: string | undefined;
+  };
+}
+const { entry } = Astro.props;
+const monogram = entry.org.trim().charAt(0).toUpperCase();
+const singleRole = entry.roles.length === 1;
+---
+<article class="card entry">
+  <div class="entry__mark" aria-hidden="true">{monogram}</div>
+  <div class="entry__body">
+    <header class="entry__header">
+      <div>
+        <h4 class="entry__org">{entry.org}</h4>
+        {entry.unit && <p class="entry__meta muted">{entry.unit}</p>}
+        {entry.location && <p class="entry__meta subtle">{entry.location}</p>}
+      </div>
+      <p class="entry__period mono subtle"><RichText value={formatPeriod(entry.start, entry.end)} /></p>
+    </header>
+    <ol class:list={['entry__roles', { 'entry__roles--single': singleRole }]} role="list">
+      {entry.roles.map((role) => (
+        <li class="role">
+          <p class="role__title">{role.title}</p>
+          {role.start && <p class="mono subtle"><RichText value={formatPeriod(role.start, role.end)} /></p>}
+          {role.description && <p class="role__text muted">{role.description}</p>}
+          {role.bullets && (
+            <ul class="prose-list role__bullets">
+              {role.bullets.map((bullet) => <li>{bullet}</li>)}
+            </ul>
+          )}
+        </li>
+      ))}
+    </ol>
+    {hasUrl(entry.news) && (
+      <a class="text-link entry__news" href={entry.news} target="_blank" rel="noopener">
+        News coverage <Icon name="arrow-up-right" />
+      </a>
+    )}
+  </div>
+</article>
+
+<style>
+  .entry {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-4);
+    padding: var(--space-5);
+  }
+
+  .entry__mark {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    border: var(--hairline) solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+    background: var(--color-surface-raised);
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-muted);
+  }
+
+  /* On narrow screens the body dissolves into the card grid so roles span the full width instead of sitting beside the monogram. */
+  .entry__body {
+    display: contents;
+  }
+
+  .entry__roles,
+  .entry__news {
+    grid-column: 1 / -1;
+  }
+
+  .entry__header {
+    display: grid;
+    gap: var(--space-2);
+  }
+
+  .entry__org {
+    font-size: var(--text-md);
+  }
+
+  .entry__meta {
+    font-size: var(--text-sm);
+  }
+
+  .entry__roles {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .entry__roles:not(.entry__roles--single) .role {
+    position: relative;
+    padding-left: var(--space-5);
+  }
+
+  .entry__roles:not(.entry__roles--single) .role::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 7px;
+    height: 7px;
+    border: var(--hairline) solid var(--color-text-subtle);
+    border-radius: var(--radius-full);
+    background: var(--color-bg);
+  }
+
+  .entry__roles:not(.entry__roles--single) .role:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    left: 3px;
+    top: calc(0.6em + 9px);
+    bottom: calc(-1 * var(--space-4) + 2px);
+    width: var(--hairline);
+    background: var(--color-border-strong);
+  }
+
+  .entry__news {
+    justify-self: start;
+    font-size: var(--text-sm);
+  }
+
+  .role {
+    display: grid;
+    gap: var(--space-1);
+  }
+
+  .role__title {
+    font-weight: var(--weight-medium);
+  }
+
+  .role__text {
+    font-size: var(--text-base);
+  }
+
+  .role__bullets {
+    margin-top: var(--space-2);
+  }
+
+  @media (min-width: 640px) {
+    .entry {
+      gap: var(--space-5);
+      padding: var(--space-6);
+    }
+
+    .entry__body {
+      display: grid;
+      gap: var(--space-4);
+      min-width: 0;
+    }
+
+    .entry__roles,
+    .entry__news {
+      grid-column: auto;
+    }
+
+    .entry__header {
+      grid-template-columns: 1fr auto;
+      align-items: start;
+      gap: var(--space-5);
+    }
+
+    .entry__period {
+      white-space: nowrap;
+    }
+  }
+</style>

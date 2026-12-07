@@ -1,0 +1,43 @@
+{
+  "name": "PneumoVision",
+  "order": 5,
+  "start": "[[TODO: bulan pengerjaan]]",
+  "end": "[[TODO: bulan pengerjaan]]",
+  "summary": "Pneumonia detection from pediatric chest X-rays with transfer learning.",
+  "problem": "Chest X-rays are a standard way to spot pneumonia in children, but reading them takes trained specialists.",
+  "role": "Solo project",
+  "contribution": [
+    "Fine-tuned a pretrained ResNet18 on the Kermany pediatric chest X-ray dataset in PyTorch and built a web app where a user uploads an X-ray and sees the prediction."
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "FastAPI"
+  ],
+  "results": [
+    {
+      "label": "[[TODO: nama metrik]]",
+      "value": "[[TODO: recall, akurasi, atau AUC pada data uji dari notebook]]"
+    }
+  ],
+  "limits": [
+    "Trained on children's X-rays from one dataset, so it is not meant for adults or other hospitals.",
+    "A screening demo, not a diagnostic tool."
+  ],
+  "links": {
+    "repo": "https://github.com/Artadipura/pneumovision",
+    "live": "https://pneumovision-seven.vercel.app"
+  },
+  "badge": null,
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/pneumovision/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/pneumovision/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

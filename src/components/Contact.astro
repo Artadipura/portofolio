@@ -1,0 +1,124 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import ComingSoon from './ComingSoon.astro';
+import Icon from './Icon.astro';
+import { hasUrl } from '../lib/text';
+
+interface Props {
+  contact: { email: string; linkedin: string; github: string };
+}
+const { contact } = Astro.props;
+const display = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '');
+const channels = [
+  { label: 'Email', href: hasUrl(`mailto:${contact.email}`) && contact.email.includes('@') ? `mailto:${contact.email}` : undefined, text: contact.email, external: false },
+  { label: 'LinkedIn', href: hasUrl(contact.linkedin) ? contact.linkedin : undefined, text: display(contact.linkedin), external: true },
+  { label: 'GitHub', href: hasUrl(contact.github) ? contact.github : undefined, text: display(contact.github), external: true },
+];
+---
+<section class="section" aria-labelledby="contact">
+  <div class="container">
+    <div class="contact" data-reveal>
+      <SectionHeading id="contact" index="07" title="Let's Connect" />
+      <ul class="channels" role="list">
+        {channels.map((channel) => (
+          <li>
+            {channel.href ? (
+              <a
+                class="channel"
+                href={channel.href}
+                target={channel.external ? '_blank' : undefined}
+                rel={channel.external ? 'noopener' : undefined}
+              >
+                <span class="channel__label mono subtle">{channel.label}</span>
+                <span class="channel__value">{channel.text}</span>
+                <Icon name="arrow-up-right" class="channel__icon" />
+              </a>
+            ) : (
+              <div class="channel channel--pending">
+                <span class="channel__label mono subtle">{channel.label}</span>
+                <span class="channel__value"><ComingSoon /></span>
+              </div>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .contact {
+    position: relative;
+    overflow: hidden;
+    padding: var(--space-6) var(--space-5);
+    border: var(--hairline) solid var(--color-border);
+    border-radius: var(--radius-xl);
+    background:
+      radial-gradient(ellipse 60% 80% at 100% 0%, var(--color-glow), transparent 70%),
+      var(--color-surface);
+    box-shadow: var(--shadow-card);
+  }
+
+  .channels {
+    display: grid;
+    border-top: var(--hairline) solid var(--color-border);
+  }
+
+  .channel {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-1) var(--space-4);
+    align-items: center;
+    padding: var(--space-5) 0;
+    border-bottom: var(--hairline) solid var(--color-border);
+  }
+
+  .channel__label {
+    grid-column: 1 / -1;
+  }
+
+  .channel__value {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    font-size: var(--text-md);
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  a.channel .channel__value {
+    color: var(--color-text-muted);
+  }
+
+  a.channel:hover .channel__value {
+    color: var(--color-text);
+  }
+
+  .channel :global(.channel__icon) {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--color-text-subtle);
+    transition: transform var(--duration-base) var(--ease-out), color var(--duration-fast) var(--ease-out);
+  }
+
+  a.channel:hover :global(.channel__icon) {
+    color: var(--color-text);
+    transform: translate(2px, -2px);
+  }
+
+  @media (min-width: 768px) {
+    .contact {
+      padding: var(--space-8);
+    }
+
+    .channel {
+      grid-template-columns: 10rem 1fr auto;
+    }
+
+    .channel__label {
+      grid-column: auto;
+    }
+
+    .channel__value {
+      font-size: var(--text-lg);
+    }
+  }
+</style>

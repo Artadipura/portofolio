@@ -1,0 +1,89 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import MediaFrame from './MediaFrame.astro';
+import RichText from './RichText.astro';
+import Icon from './Icon.astro';
+import { getCertifications } from '../lib/content';
+import { formatMonth, hasUrl } from '../lib/text';
+
+const certifications = await getCertifications();
+---
+<section class="section" aria-labelledby="certifications">
+  <div class="container">
+    <SectionHeading id="certifications" index="06" title="Courses & Certifications" />
+    <ul class="certs" role="list">
+      {certifications.map((cert, index) => (
+        <li class="card cert" data-reveal style={`--reveal-index: ${index % 4}`}>
+          <MediaFrame image={cert.image} ratio="1.414 / 1" widths={[280, 420, 560]} sizes="(min-width: 1024px) 16rem, (min-width: 640px) 45vw, 90vw" zoomable />
+          <div class="cert__body">
+            <p class="cert__meta mono subtle">
+              <span>{cert.issuer}</span>
+              <span aria-hidden="true">·</span>
+              <span><RichText value={formatMonth(cert.date)} /></span>
+            </p>
+            <h3 class="cert__name">{cert.name}</h3>
+            <p class="cert__topic muted">{cert.topic}</p>
+            {hasUrl(cert.credential_url) && (
+              <a class="text-link cert__link" href={cert.credential_url} target="_blank" rel="noopener">
+                Show credential <Icon name="arrow-up-right" />
+              </a>
+            )}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .certs {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .cert {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    padding: var(--space-2);
+  }
+
+  .cert__body {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3) var(--space-3);
+  }
+
+  .cert__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .cert__name {
+    font-size: var(--text-base);
+    font-weight: var(--weight-medium);
+    letter-spacing: normal;
+  }
+
+  .cert__topic {
+    font-size: var(--text-sm);
+  }
+
+  .cert__link {
+    font-size: var(--text-sm);
+  }
+
+  @media (min-width: 640px) {
+    .certs {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .certs {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+</style>

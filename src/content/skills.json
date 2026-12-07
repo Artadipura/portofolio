@@ -1,0 +1,17 @@
+[
+  { "name": "Programming Languages", "items": [
+    { "name": "Python", "logo": "python.svg" }, { "name": "Go", "logo": "go.svg" }, { "name": "SQL" },
+    { "name": "[[TODO: JavaScript dipakai di SiagaGula; tampilkan atau tidak]]" } ] },
+  { "name": "Machine Learning & AI", "items": [
+    { "name": "scikit-learn", "logo": "scikitlearn.svg" }, { "name": "PyTorch", "logo": "pytorch.svg" },
+    { "name": "Hugging Face Transformers", "logo": "huggingface.svg" }, { "name": "Gemini API", "logo": "googlegemini.svg" },
+    { "name": "RAG" }, { "name": "NLP" }, { "name": "Computer Vision" } ] },
+  { "name": "Data & Database", "items": [
+    { "name": "Pandas", "logo": "pandas.svg" }, { "name": "MySQL", "logo": "mysql.svg" }, { "name": "Microsoft Excel", "logo": "microsoftexcel.svg" } ] },
+  { "name": "Backend & Deployment", "items": [
+    { "name": "FastAPI", "logo": "fastapi.svg" }, { "name": "Streamlit", "logo": "streamlit.svg" }, { "name": "Vercel", "logo": "vercel.svg" } ] },
+  { "name": "Development Tools", "items": [
+    { "name": "Git", "logo": "git.svg" }, { "name": "GitHub", "logo": "github.svg" } ] },
+  { "name": "Design & Productivity", "items": [
+    { "name": "[[TODO: misalnya Figma atau aplikasi edit foto yang dipakai di KlikKlikDadi, atau hapus kategori ini]]" } ] }
+]

@@ -1,0 +1,94 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import RichText from './RichText.astro';
+import { getSkills } from '../lib/content';
+import { findLogo } from '../lib/media';
+import { hasTodo } from '../lib/text';
+
+const skills = await getSkills();
+---
+<section class="section" aria-labelledby="skills">
+  <div class="container">
+    <SectionHeading id="skills" index="04" title="Skills & Technologies" />
+    <ul class="skills" role="list">
+      {skills.map((group, index) => (
+        <li class="card skill-group" data-reveal style={`--reveal-index: ${index % 3}`}>
+          <h3 class="skill-group__title">{hasTodo(group.name) ? <RichText value={group.name} /> : group.name}</h3>
+          <ul class="chip-list" role="list">
+            {group.items.map((item) => {
+              const logo = item.logo && !hasTodo(item.logo) ? findLogo(item.logo) : undefined;
+              const logoPending = Boolean(item.logo) && !logo;
+              return hasTodo(item.name) ? (
+                <li><RichText value={item.name} /></li>
+              ) : (
+                <li class="chip skill">
+                  {logo && <span class="skill__logo" set:html={logo} />}
+                  {logoPending && <span class="skill__logo skill__logo--pending" title="Logo coming soon" />}
+                  {item.name}
+                </li>
+              );
+            })}
+          </ul>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .skills {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .skill-group {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-5);
+    align-content: start;
+  }
+
+  .skill-group__title {
+    font-size: var(--text-md);
+  }
+
+  .skill {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-sm);
+    color: var(--color-text);
+    transition: border-color var(--duration-fast) var(--ease-out);
+  }
+
+  .skill:hover {
+    border-color: var(--color-border-strong);
+  }
+
+  .skill__logo {
+    display: inline-flex;
+    width: 1rem;
+    height: 1rem;
+    color: var(--color-text-subtle);
+    transition: color var(--duration-fast) var(--ease-out);
+  }
+
+  .skill:hover .skill__logo {
+    color: var(--color-text);
+  }
+
+  .skill__logo--pending {
+    border: var(--hairline) dashed var(--color-border-strong);
+    border-radius: var(--radius-sm);
+  }
+
+  @media (min-width: 640px) {
+    .skills {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .skills {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+</style>

@@ -1,0 +1,98 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import MediaFrame from './MediaFrame.astro';
+import EducationCard from './EducationCard.astro';
+import { getEducation } from '../lib/content';
+
+interface Props {
+  paragraphs: string[];
+  photo: { src: string; alt: string };
+}
+const { paragraphs, photo } = Astro.props;
+const education = await getEducation();
+---
+<section class="section" aria-labelledby="about">
+  <div class="container">
+    <SectionHeading id="about" index="01" title="About" />
+    <div class="about">
+      <div class="about__photo" data-reveal>
+        <MediaFrame image={photo} ratio="4 / 5" widths={[280, 420, 560]} sizes="(min-width: 1024px) 22rem, 17.5rem" />
+      </div>
+      <div class="about__body">
+        <div class="about__text" data-reveal>
+          {paragraphs.map((paragraph, index) => <p class:list={{ lead: index === 0 }}>{paragraph}</p>)}
+        </div>
+        <div class="about__education">
+          <h3 class="about__subheading" data-reveal>Education</h3>
+          <ul class="about__education-list" role="list">
+            {education.map((item, index) => (
+              <li data-reveal style={`--reveal-index: ${index}`}><EducationCard item={item} /></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .about {
+    display: grid;
+    gap: var(--space-7);
+  }
+
+  .about__photo {
+    width: min(100%, var(--photo-max-mobile));
+  }
+
+  .about__body {
+    display: grid;
+    gap: var(--space-7);
+  }
+
+  .about__text {
+    display: grid;
+    gap: var(--space-4);
+    max-width: var(--measure);
+    color: var(--color-text-muted);
+  }
+
+  .lead {
+    font-size: var(--text-md);
+    color: var(--color-text);
+  }
+
+  .about__education {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .about__subheading {
+    font-size: var(--text-lg);
+  }
+
+  .about__education-list {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  @media (min-width: 640px) {
+    .about__education-list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .about {
+      grid-template-columns: 4fr 8fr;
+      gap: var(--space-8);
+      align-items: start;
+    }
+
+    .about__photo {
+      width: 100%;
+      position: sticky;
+      top: calc(var(--nav-height) + var(--space-7));
+    }
+  }
+</style>

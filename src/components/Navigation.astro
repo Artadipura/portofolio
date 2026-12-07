@@ -1,0 +1,175 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  name: string;
+  cvAvailable: boolean;
+}
+const { name, cvAvailable } = Astro.props;
+const links = [
+  { href: '/#home', label: 'Home' },
+  { href: '/#about', label: 'About' },
+  { href: '/#experience', label: 'Experience' },
+  { href: '/#projects', label: 'Projects' },
+  { href: '/#skills', label: 'Skills' },
+  { href: '/#awards', label: 'Awards' },
+  { href: '/#certifications', label: 'Certifications' },
+  { href: '/#contact', label: 'Contact' },
+];
+---
+<header class="nav-shell">
+  <nav class="nav" aria-label="Main" data-nav>
+    <a class="nav__brand" href="/#home">{name}</a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>
+      <span class="sr-only" data-nav-label>Open menu</span>
+      <Icon name="menu" class="nav__icon nav__icon--open" />
+      <Icon name="close" class="nav__icon nav__icon--close" />
+    </button>
+    <ul class="nav__links" id="nav-links" role="list" data-nav-links>
+      {links.map((link) => (
+        <li><a href={link.href}>{link.label}</a></li>
+      ))}
+    </ul>
+    {cvAvailable && (
+      <a class="button button--primary button--small nav__cv" href="/cv.pdf" download>
+        CV <Icon name="download" />
+      </a>
+    )}
+  </nav>
+</header>
+
+<script>
+  import '../scripts/navigation';
+</script>
+
+<style>
+  .nav-shell {
+    position: sticky;
+    top: var(--space-3);
+    z-index: 50;
+    padding-inline: var(--gutter);
+  }
+
+  .nav {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    max-width: var(--container-max);
+    min-height: var(--nav-height);
+    margin-inline: auto;
+    padding: var(--space-2) var(--space-2) var(--space-2) var(--space-5);
+    border: var(--hairline) solid var(--color-border);
+    border-radius: var(--radius-full);
+    background: var(--color-nav-bg);
+    backdrop-filter: blur(var(--blur-nav));
+    -webkit-backdrop-filter: blur(var(--blur-nav));
+    box-shadow: var(--shadow-nav), var(--shadow-card);
+  }
+
+  .nav__brand {
+    font-weight: var(--weight-semibold);
+    letter-spacing: var(--tracking-heading);
+    white-space: nowrap;
+    margin-right: auto;
+  }
+
+  .nav__links {
+    display: flex;
+    gap: var(--space-1);
+  }
+
+  .nav__links a {
+    display: block;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    color: var(--color-text-muted);
+    transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+  }
+
+  .nav__links a:hover {
+    color: var(--color-text);
+    background: var(--color-surface-raised);
+  }
+
+  .nav__toggle {
+    display: none;
+    place-items: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    border: var(--hairline) solid var(--color-border-strong);
+    border-radius: var(--radius-full);
+    background: var(--color-surface-raised);
+    cursor: pointer;
+  }
+
+  .nav__toggle :global(.nav__icon) {
+    width: 1.125rem;
+    height: 1.125rem;
+    grid-area: 1 / 1;
+  }
+
+  .nav__toggle :global(.nav__icon--close),
+  .nav[data-open] .nav__toggle :global(.nav__icon--open) {
+    display: none;
+  }
+
+  .nav[data-open] .nav__toggle :global(.nav__icon--close) {
+    display: block;
+  }
+
+  @media (max-width: 1023px) {
+    .nav {
+      padding-left: var(--space-4);
+    }
+
+    /* Without JS the links stay reachable as a scrollable row inside the pill. */
+    :global(.no-js) .nav {
+      flex-wrap: wrap;
+      border-radius: var(--radius-lg);
+    }
+
+    :global(.no-js) .nav__links {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    :global(.js) .nav__toggle {
+      display: grid;
+      order: 2;
+    }
+
+    :global(.js) .nav__links {
+      position: absolute;
+      top: calc(100% + var(--space-2));
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      padding: var(--space-2);
+      border: var(--hairline) solid var(--color-border);
+      border-radius: var(--radius-lg);
+      background: var(--color-surface);
+      box-shadow: var(--shadow-nav);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(calc(var(--reveal-distance) * -0.5));
+      transition:
+        opacity var(--duration-base) var(--ease-out),
+        transform var(--duration-base) var(--ease-out),
+        visibility 0s linear var(--duration-base);
+    }
+
+    :global(.js) .nav[data-open] .nav__links {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      transition-delay: 0s;
+    }
+
+    :global(.js) .nav__links a {
+      padding: var(--space-3) var(--space-4);
+      font-size: var(--text-base);
+    }
+  }
+</style>

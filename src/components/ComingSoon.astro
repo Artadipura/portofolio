@@ -1,0 +1,25 @@
+---
+interface Props {
+  label?: string;
+}
+const { label = 'Coming soon' } = Astro.props;
+---
+<span class="coming-soon">{label}</span>
+
+<style>
+  .coming-soon {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem var(--space-2);
+    border: var(--hairline) dashed var(--color-border-strong);
+    border-radius: var(--radius-full);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    font-weight: var(--weight-regular);
+    letter-spacing: var(--tracking-mono);
+    line-height: 1.5;
+    color: var(--color-text-subtle);
+    white-space: nowrap;
+    vertical-align: middle;
+  }
+</style>

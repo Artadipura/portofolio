@@ -1,0 +1,58 @@
+{
+  "name": "S-Box for AES Image Encryption",
+  "order": 6,
+  "start": "2026-11",
+  "end": "2026-11",
+  "summary": "A new S-box found with Simulated Annealing and used for AES image encryption.",
+  "problem": "The S-box gives AES its resistance to cryptanalysis, and designing a good one is a search problem.",
+  "role": "Team of 4. I built the interactive Streamlit application.",
+  "contribution": [
+    "Built the app that applies the optimized S-box to AES-128 image encryption and shows the security metrics."
+  ],
+  "stack": [
+    "Python",
+    "Streamlit"
+  ],
+  "results": [
+    {
+      "label": "Nonlinearity",
+      "value": "104",
+      "note": "Standard AES: 112"
+    },
+    {
+      "label": "Differential uniformity",
+      "value": "8",
+      "note": "Standard AES: 4"
+    },
+    {
+      "label": "Encrypted image entropy",
+      "value": "about 7.999",
+      "note": "[[TODO: gambar uji yang dipakai untuk entropy dan NPCR]]"
+    },
+    {
+      "label": "NPCR",
+      "value": "about 99.6%",
+      "note": "[[TODO: gambar uji yang dipakai untuk entropy dan NPCR]]"
+    }
+  ],
+  "limits": [
+    "The S-box does not beat the standard AES S-box.",
+    "Its value is the optimization approach and image encryption statistics comparable to standard AES."
+  ],
+  "links": {
+    "repo": "https://github.com/Artadipura/kriptografi-sbox",
+    "live": "https://kriptografi-sbox.streamlit.app"
+  },
+  "badge": null,
+  "confidential": false,
+  "images": [
+    {
+      "src": "projects/s-box/01.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    },
+    {
+      "src": "projects/s-box/02.png",
+      "alt": "[[TODO: deskripsi tangkapan layar]]"
+    }
+  ]
+}

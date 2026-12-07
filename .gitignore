@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+.astro/
+
+# Third-party reference images and original certificate PDFs stay local; the site uses JPG renders.
+/*.jpg
+referensi/*.jpg
+src/assets/media/**/*.pdf
+# Zoom screenshot shows other participants' names and faces; not used on the site.
+src/assets/media/awards/senandika/1796569880999.jpg

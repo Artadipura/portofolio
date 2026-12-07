@@ -1,0 +1,99 @@
+# PROGRESS: Portofolio Syafiq Akmal Fauzan
+
+Diperbarui di akhir setiap sesi. Sesi baru mulai dengan membaca berkas ini.
+
+## Target
+
+Situs tayang sebelum lamaran magang Januari 2027. Kerangka jadi lebih dulu, lalu tautan dan foto menyusul. Bila waktu mepet, Fase 4 yang dipangkas, bukan Fase 2 dan 3.
+
+## Fase
+
+| Fase | Isi | Status |
+|---|---|---|
+| 0 | Perencanaan dan audit: baca semua dokumen, perbarui PRD, CONTENT, dan ARCHITECTURE bila perlu, laporan dan diff. Tanpa kode. | selesai (7 Des 2026) |
+| 1 | Desain: `DESIGN.md` dari `referensi/` (atau dari saya), lalu saya setujui. | DESIGN.md ditulis, menunggu penilaian dari tampilan |
+| 2 | Kerangka: setup Astro, skema konten, semua section dan sembilan halaman proyek dengan konten nyata dan placeholder gambar, menu ponsel, tombol bersyarat, deploy preview di Vercel. | dibangun tanpa deploy, menunggu penilaian |
+| 3 | Aset dan tautan: saya kirim foto, sertifikat, tangkapan layar, dan tautan. Placeholder diganti sampai `npm run check` lolos. | belum |
+| 4 | Poles: gerak sesuai `DESIGN.md`, performa, aksesibilitas, SEO dan Open Graph. | belum |
+| 5 | Audit akhir, cek tautan, Lighthouse, README, merge ke `main`, rilis production. | belum |
+
+Satu fase selesai bila pemeriksaannya lolos dan hasilnya sudah saya lihat.
+
+## Tugas saya
+
+Sebelum Fase 1:
+- Mengisi `referensi/` dengan tangkapan layar atau tautan referensi desain, dan satu kalimat tentang suasana yang saya inginkan.
+
+Sebelum Fase 3:
+- Gambar ke `src/assets/media/` sesuai struktur di ARCHITECTURE.md: tangkapan layar sembilan proyek (OJK dengan data yang sudah diubah), gambar sertifikat dan bukti penghargaan, foto kegiatan bila mau ditampilkan, dan foto profil bila desain memakainya. Ambil dari file asli, bukan dari PDF LinkedIn.
+- Tautan: email pribadi, repo GitHub yang belum tercatat, dan credential URL sertifikat.
+- Data volunteer, daftar sertifikat final, dan jawaban pertanyaan di bagian akhir CONTENT.md.
+
+Sebelum Fase 5:
+- `cv.pdf` versi situs, tanpa nomor telepon.
+- Memastikan semua repo yang ditautkan publik, README-nya rapi, dan bersih dari `.env`.
+
+## Selesai
+
+- Repo EduRemap dipublikasikan di https://github.com/Artadipura/EduRemap (tanpa demo).
+
+- Fase 0 (7 Des 2026): audit dokumen dan repo. PRD, ARCHITECTURE, dan CONTENT diperbarui (salinan di `/tmp/sebelum/`): format tanggal, cara skema menerima `[[TODO]]`, field `unit`/`location`/`description` di experience, `rank` opsional di awards, minimal dua gambar per proyek, URL situs untuk sitemap, serta `[[TODO]]` baru untuk penyelenggara lomba, konteks angka evaluasi, Java dan Pandas.
+
+- Sesi 2 (7 Des 2026), rencana diubah menjadi "bangun semua sekarang":
+  - `CONTENT (1).md` → `CONTENT.md`, `LINKS.md` → `referensi/LINKS.md`. git init, branch `dev`, `.gitignore`. Belum ada commit.
+  - Dokumen diperbarui (salinan di `/tmp/sebelum/sesi2/`): ARCHITECTURE-ESSENTIALS poin 13 (aturan modul 3D), catatan risiko tangkapan layar OJK dihapus dari AGENTS dan PRD, Java dihapus, Pandas jadi `[[TODO]]` di stack proyek, foto profil di About.
+  - DESIGN.md ditulis. Situs dibangun: Astro 7.4 + TypeScript strict, skema konten, beranda lengkap, 9 halaman proyek, 404, sitemap, robots.txt, `check-content.mjs`, `check-links.mjs`.
+  - Robot hero dibuat dengan Three.js dari geometri di kode. Gambar statisnya (`src/assets/decor/robot-still.png`) dirender dari scene yang sama lewat mode capture khusus dev (`/?robot-capture`, tidak ikut build).
+  - Ukuran: JS awal 1,3 KB gzip, modul 3D 133 KB gzip (110 KB brotli).
+
+- Sesi 3 (7 Des 2026), atas penilaian saya:
+  - Robot sempat dicoba dalam dua desain lain (antagonis bersudut, lalu robot tempur berlapis baja tebal), lalu dikembalikan ke robot pertama atas keputusan saya. Kode kedua desain itu disimpan di `/tmp/sebelum/sesi3/scene-antagonis.ts` dan `scene-heavy.ts`. Kemiripan dengan karakter film tidak dikejar karena hak cipta.
+  - Robot akhir sesi 3 (diganti di sesi 4): kepala bersudut close-up dengan satu pita mata yang menyatu dan armor tebal. Mengambil ciri umum dari poster yang saya kirim, tanpa meniru bentuk karakternya. Kode robot pertama disimpan di `/tmp/sebelum/sesi3/scene-pertama.ts`.
+  - Garis latar putih glossy yang tipis dan statis.
+  - Intro "PORTFOLIO" sekitar 3 detik, sekali per sesi, bisa dilewati. PRD, ARCHITECTURE, dan DESIGN.md diperbarui (salinan di `/tmp/sebelum/sesi3/`).
+
+- Sesi 4 (7 Des 2026): robot sempat diganti menjadi humanoid setengah badan (kepala krom oval, mata titik LED, torso rajut, lengan besar) berdasarkan tiga gambar referensi dari WhatsApp, lalu dibatalkan atas keputusan saya. Robot dikembalikan ke robot pertama (kepala oval hitam mengkilap, mata tiga garis, pod telinga, leher bersegmen) dari `/tmp/sebelum/sesi3/scene-pertama.ts`. `robot-still.png` dirender ulang, DESIGN.md §1 dan §3 kembali ke deskripsi robot pertama. Cadangan: versi humanoid di `/tmp/sebelum/sesi4/humanoid/`, versi kepala bersudut di `/tmp/sebelum/sesi4/bersudut/`.
+
+- Sesi 5 (7 Des 2026), sinkronisasi konten dan tautan:
+  - CONTENT.md versi terbaru tidak ditemukan, jadi atas keputusan saya dipakai CONTENT.md yang ada. 11 peran organisasi sudah ada di situ, tetapi tanpa periode per peran. Webinar Merdeka Siber dan pelatihan DPM KM memang tidak tercatat, jadi tidak ada yang dihapus.
+  - Tautan dari `referensi/TAUTAN.md` dipasang: repo CreditIntelligence, SiagaGula, PneumoVision, S-Box, KRS Online, rekap OJK; email; berita BIESA (field baru `news` di experience); credential URL lima sertifikat Dicoding. Oracle dan Huawei tanpa credential URL.
+  - Repo `laporan-otomatis` diperiksa: tanpa file laporan, nama perusahaan, atau jalur internal. `ojk-report-automation` menjadi `confidential: false` dengan tautan repo. Dashboard Financial Highlight tetap confidential. AGENTS, PRD, dan ARCHITECTURE diperbarui.
+  - Coding Camp 3.0 dihapus dari Awards, tetap disebut di paragraf About.
+  - Gambar dipasang dengan alt dan caption: foto profil, 12 gambar penghargaan (gambar pertama besar, sisanya baris thumbnail), lima sertifikat Dicoding yang dirender dari PDF lewat WinRT ke JPG. Tangkapan Zoom SENANDIKA tidak dipakai dan tidak di-commit karena memuat nama dan wajah peserta lain.
+  - Experience di bawah 640 px: monogram sebaris dengan kepala entri, peran memakai lebar penuh kartu.
+  - `.gitignore` menambah poster referensi, `referensi/*.jpg`, PDF sertifikat asli, dan tangkapan Zoom.
+  - Salinan dokumen sebelum sesi ada di `/tmp/sebelum/sesi5/`.
+
+## Sedang dikerjakan
+
+- Menunggu penilaian dan CONTENT.md terbaru (periode tiap peran organisasi, daftar sertifikat final).
+- Preview Vercel dari branch `dev`.
+
+## Bug dan kendala
+
+- `npm run check` lolos dalam mode biasa: 67 nilai `[[TODO]]` dan 32 masalah (sebagian besar gambar belum ada). Mode ketat (`--strict`, otomatis di production Vercel) masih gagal, dan memang seharusnya begitu.
+- Tangkapan layar halaman penuh di headless Edge rusak di atas tinggi sekitar 8.000 px (batas tekstur SwiftShader). Ini masalah alat, bukan halaman.
+- Lighthouse belum dijalankan (baru wajib mulai Fase 4).
+
+## Langkah berikutnya
+
+1. Saya menilai tampilan di http://localhost:4321.
+2. Revisi desain atau robot sesuai penilaian, lalu commit pertama di `dev`.
+3. Fase 3: aset dan tautan.
+
+## Keputusan penting
+
+- Situs berbahasa Inggris, konsisten dengan LinkedIn.
+- Stack: Astro + TypeScript + CSS biasa, deploy di Vercel, tanpa backend. Alasannya di ARCHITECTURE-ESSENTIALS.md.
+- Beranda satu halaman ditambah halaman detail untuk tiap proyek.
+- Sembilan proyek tampil setara, termasuk dua proyek OJK sebagai proyek `confidential` tanpa tautan. Tidak ada kartu unggulan. Urutan diatur lewat field `order`.
+- Experience dibagi Work, Organization, dan Volunteer. Education menjadi subbagian About.
+- Awards & Achievements terpisah dari Courses & Certifications.
+- Kontak hanya email, LinkedIn, dan GitHub. Tanpa telepon dan WhatsApp.
+- Kerangka boleh tayang sebagai preview dengan placeholder. Production hanya setelah pemeriksaan konten lolos.
+- EduRemap hanya tautan GitHub, tanpa demo.
+- Ayat untuk Hati dan proyek layanan pelanggan ditambahkan nanti sebagai berkas proyek baru.
+- Domain awal subdomain Vercel. Domain kustom opsional.
+- Hiasan hero: kepala robot Three.js dari kode, dimuat setelah load, maksimal 200 KB terkompresi, gambar statis di layar < 768 px, saat reduced-motion, atau tanpa WebGL.
+- Font: Geist dan Geist Mono (OFL) lewat Fontsource. Logo: Simple Icons v16.40.0 (CC0).
+- Foto profil tampil di About.

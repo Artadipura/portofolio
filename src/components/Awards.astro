@@ -1,0 +1,109 @@
+---
+import SectionHeading from './SectionHeading.astro';
+import MediaFrame from './MediaFrame.astro';
+import RichText from './RichText.astro';
+import { getAwards } from '../lib/content';
+import { formatMonth } from '../lib/text';
+
+const awards = await getAwards();
+---
+<section class="section" aria-labelledby="awards">
+  <div class="container">
+    <SectionHeading id="awards" index="05" title="Awards & Achievements" />
+    <ul class="awards" role="list">
+      {awards.map((award, index) => (
+        <li class="card award" data-reveal style={`--reveal-index: ${index % 2}`}>
+          <div class="award__media">
+            <MediaFrame image={award.images[0]} ratio="4 / 3" widths={[320, 480, 640]} sizes="(min-width: 1024px) 14rem, (min-width: 640px) 40vw, 90vw" zoomable />
+            {award.images.length > 1 && (
+              <ul class="award__thumbs" role="list">
+                {award.images.slice(1).map((image) => (
+                  <li>
+                    <MediaFrame image={image} ratio="4 / 3" widths={[160, 320]} sizes="(min-width: 640px) 7rem, 30vw" zoomable />
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <div class="award__body">
+            <p class="mono subtle"><RichText value={formatMonth(award.date)} /></p>
+            <h3 class="award__title">{award.title}</h3>
+            <p class="award__event">{award.event}</p>
+            <p class="award__organizer mono subtle"><RichText value={award.organizer} /></p>
+            {award.description && <p class="award__text muted"><RichText value={award.description} /></p>}
+            {award.project && <a class="text-link award__project" href={`/projects/${award.project}/`}>Related project</a>}
+          </div>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .awards {
+    display: grid;
+    gap: var(--space-4);
+  }
+
+  .award {
+    display: grid;
+    gap: var(--space-4);
+    padding: var(--space-2);
+    align-content: start;
+  }
+
+  .award__media {
+    display: grid;
+    gap: var(--space-3);
+    align-content: start;
+    min-width: 0;
+  }
+
+  .award__thumbs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-2);
+  }
+
+  .award__thumbs > li {
+    min-width: 0;
+  }
+
+  .award__body {
+    display: grid;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3) var(--space-3);
+    align-content: start;
+  }
+
+  .award__title {
+    font-size: var(--text-lg);
+  }
+
+  .award__event {
+    font-weight: var(--weight-medium);
+  }
+
+  .award__text {
+    margin-top: var(--space-1);
+  }
+
+  .award__project {
+    margin-top: var(--space-1);
+    font-size: var(--text-sm);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  @media (min-width: 640px) {
+    .award {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .awards {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

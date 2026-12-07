@@ -1,0 +1,100 @@
+[
+  {
+    "category": "work",
+    "org": "Financial Services Authority (OJK)",
+    "unit": "Department of Financial Sector Technology Innovation Supervision, Digital Financial Assets and Crypto Assets",
+    "location": "Central Jakarta, Indonesia",
+    "start": "2026-07",
+    "end": "2026-07",
+    "roles": [
+      {
+        "title": "Data Analyst Intern",
+        "bullets": [
+          "Built a Python desktop application that automates the daily recap of crypto company reports from Excel and ZIP files.",
+          "Built a Financial Highlight dashboard summarizing the financial condition and key indicators of crypto companies.",
+          "Built supervision indicators from data-quality checks to flag potential risks and anomalies."
+        ]
+      }
+    ]
+  },
+  {
+    "category": "work",
+    "org": "KlikKlikDadi",
+    "start": "2026-02",
+    "end": "2026-04",
+    "roles": [
+      {
+        "title": "Photo Editor"
+      }
+    ]
+  },
+  {
+    "category": "organization",
+    "org": "UKM Rekayasa Ilmu Pengetahuan dan Teknologi (RIPTEK) UNNES",
+    "start": "[[TODO: tanggal mulai Januari (CV) atau Februari 2025 (LinkedIn)]]",
+    "end": "2025-12",
+    "roles": [
+      {
+        "title": "Expert Staff, Indonesian Flying Robot Contest (KRTI) Division",
+        "description": "Designed simulation and hardware preparation workflows for new team members and mentored the team through the online selection phase. The team qualified for the national stage."
+      },
+      {
+        "title": "Project Officer, KRTI Grand Launching",
+        "description": "Coordinated cross-division work to deliver the kickoff event before the national tournament."
+      },
+      {
+        "title": "Vice Head of Hackathon Competition Division, TECHNODAY",
+        "description": "Recruited the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators."
+      },
+      {
+        "title": "Master of Ceremonies, Annual General Meeting"
+      },
+      {
+        "title": "Public Relations Staff, Robotics School"
+      },
+      {
+        "title": "Consumption & Catering Staff, Robotics Orientation"
+      },
+      {
+        "title": "Logistics & Equipment Staff, Figma Design Workshop"
+      }
+    ]
+  },
+  {
+    "category": "organization",
+    "org": "I-SECRET Computer Science UNNES",
+    "start": "[[TODO: tanggal mulai Januari (CV) atau Februari 2025 (LinkedIn)]]",
+    "end": "2025-12",
+    "roles": [
+      {
+        "title": "Expert Staff, Networking",
+        "description": "Managed communication with partner institutions and facilitated knowledge sharing between student technology communities."
+      },
+      {
+        "title": "Project Officer, Comparative Study with OmahTI UGM",
+        "description": "Led the online comparative study with about 40 participants, from choosing the partner to running the event."
+      },
+      {
+        "title": "Public Relations Coordinator, LARUT for Maba",
+        "description": "Led outreach campaigns that increased freshman attendance in the regular training program."
+      },
+      {
+        "title": "Logistics & Equipment Staff, Connective Link"
+      }
+    ]
+  },
+  {
+    "category": "volunteer",
+    "org": "BIESA Community Service Program, Universitas Negeri Semarang",
+    "location": "SD IT Mutiara Hati, Semarang",
+    "start": "2025-07",
+    "end": "2025-07",
+    "roles": [
+      {
+        "title": "Robotics & Technical Support Volunteer",
+        "description": "Supported an interdisciplinary community service program by Computer Science and Medical faculty members that taught elementary students about personal safety. I built, calibrated, and demonstrated a line follower robot to keep students engaged, and helped with event logistics."
+      }
+    ],
+    "news": "https://www.kompasiana.com/rinta53795/6891bc8fed64154d4c4406a2/unnes-kenalkan-biesa-edukasi-seksual-interaktif-ramah-anak-di-semarang----"
+  }
+]

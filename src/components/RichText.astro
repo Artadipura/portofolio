@@ -1,0 +1,14 @@
+---
+import ComingSoon from './ComingSoon.astro';
+import { splitTodo } from '../lib/text';
+
+interface Props {
+  value: string;
+}
+const parts = splitTodo(Astro.props.value);
+---
+{parts.map((part, index) => (
+  part.kind === 'todo'
+    ? <>{index > 0 && ' '}<ComingSoon /></>
+    : <>{index > 0 && ' '}{part.value}</>
+))}

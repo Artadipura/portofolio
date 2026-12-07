@@ -1,0 +1,86 @@
+---
+// Decorative hairlines; vector-effect keeps them 1px wide however the viewBox is scaled.
+---
+<div class="lines" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <defs>
+      <linearGradient id="line-sheen" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="stop-clear" />
+        <stop offset="0.35" class="stop-soft" />
+        <stop offset="0.62" class="stop-shine" />
+        <stop offset="0.8" class="stop-soft" />
+        <stop offset="1" class="stop-clear" />
+      </linearGradient>
+      <linearGradient id="line-sheen-reverse" x1="1440" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+        <stop offset="0" class="stop-clear" />
+        <stop offset="0.3" class="stop-shine" />
+        <stop offset="0.55" class="stop-soft" />
+        <stop offset="1" class="stop-clear" />
+      </linearGradient>
+    </defs>
+    <g fill="none">
+      <path class="halo" d="M-80 640 C 320 560 760 210 1520 130" />
+      <path class="line" stroke="url(#line-sheen)" d="M-80 640 C 320 560 760 210 1520 130" />
+      <path class="line line--thin" stroke="url(#line-sheen)" d="M-80 690 C 340 600 790 260 1520 190" />
+      <path class="line" stroke="url(#line-sheen-reverse)" d="M560 980 C 860 760 1180 700 1520 740" />
+      <path class="line line--thin line--wide-only" stroke="url(#line-sheen-reverse)" d="M1080 -40 C 1200 120 1330 240 1520 300" />
+    </g>
+  </svg>
+</div>
+
+<style>
+  .lines {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: var(--lines-opacity-mobile);
+  }
+
+  .lines svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .stop-clear {
+    stop-color: var(--line-stroke);
+    stop-opacity: 0;
+  }
+
+  .stop-soft {
+    stop-color: var(--line-stroke-soft);
+  }
+
+  .stop-shine {
+    stop-color: var(--line-shine);
+  }
+
+  .line {
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .line--thin {
+    opacity: 0.6;
+  }
+
+  .halo {
+    stroke: var(--line-halo);
+    stroke-width: 8;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .line--wide-only {
+    display: none;
+  }
+
+  @media (min-width: 768px) {
+    .lines {
+      opacity: var(--lines-opacity);
+    }
+
+    .line--wide-only {
+      display: inline;
+    }
+  }
+</style>
