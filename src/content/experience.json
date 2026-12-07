@@ -15,86 +15,123 @@
           "Built supervision indicators from data-quality checks to flag potential risks and anomalies."
         ]
       }
-    ]
+    ],
+    "images": []
   },
   {
     "category": "work",
     "org": "KlikKlikDadi",
+    "location": "Semarang, Indonesia",
     "start": "2026-02",
     "end": "2026-04",
     "roles": [
       {
         "title": "Photo Editor"
       }
-    ]
+    ],
+    "images": []
   },
   {
     "category": "organization",
     "org": "UKM Rekayasa Ilmu Pengetahuan dan Teknologi (RIPTEK) UNNES",
-    "start": "[[TODO: tanggal mulai Januari (CV) atau Februari 2025 (LinkedIn)]]",
+    "location": "Semarang, Indonesia",
+    "start": "2025-02",
     "end": "2025-12",
     "roles": [
       {
+        "title": "Master of Ceremonies, Annual General Meeting",
+        "start": "2025-12",
+        "end": "2025-12",
+        "description": "Kept the assembly on schedule from opening to ratification by coordinating transitions between the presidium and the committee."
+      },
+      {
+        "title": "Public Relations Staff, Robotics School",
+        "start": "2025-11",
+        "end": "2025-11",
+        "description": "Handled external communication, participant outreach, and event publications."
+      },
+      {
         "title": "Expert Staff, Indonesian Flying Robot Contest (KRTI) Division",
+        "start": "2025-02",
+        "end": "2025-12",
         "description": "Designed simulation and hardware preparation workflows for new team members and mentored the team through the online selection phase. The team qualified for the national stage."
       },
       {
-        "title": "Project Officer, KRTI Grand Launching",
+        "title": "Vice Head of Hackathon Competition Division, TECHNODAY",
+        "start": "2025-04",
+        "end": "2025-11",
+        "description": "Selected the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators."
+      },
+      {
+        "title": "Consumption & Catering Staff, Robotics Orientation",
+        "start": "2025-09",
+        "end": "2025-10",
+        "description": "Managed vendor delivery schedules so meals were on time and within budget across multiple sessions."
+      },
+      {
+        "title": "Project Officer, KRTI Grand Launching & Prayer Event",
+        "start": "2025-08",
+        "end": "2025-09",
         "description": "Coordinated cross-division work to deliver the kickoff event before the national tournament."
       },
       {
-        "title": "Vice Head of Hackathon Competition Division, TECHNODAY",
-        "description": "Recruited the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators."
-      },
-      {
-        "title": "Master of Ceremonies, Annual General Meeting"
-      },
-      {
-        "title": "Public Relations Staff, Robotics School"
-      },
-      {
-        "title": "Consumption & Catering Staff, Robotics Orientation"
-      },
-      {
-        "title": "Logistics & Equipment Staff, Figma Design Workshop"
+        "title": "Logistics & Equipment Staff, Figma Design Workshop",
+        "start": "2025-04",
+        "end": "2025-04",
+        "description": "Prepared audiovisual equipment and workstations before the hands-on session."
       }
-    ]
+    ],
+    "images": []
   },
   {
     "category": "organization",
-    "org": "I-SECRET Computer Science UNNES",
-    "start": "[[TODO: tanggal mulai Januari (CV) atau Februari 2025 (LinkedIn)]]",
+    "org": "I-SECRET ILKOM UNNES",
+    "location": "Semarang, Indonesia",
+    "start": "2025-02",
     "end": "2025-12",
     "roles": [
       {
         "title": "Expert Staff, Networking",
-        "description": "Managed communication with partner institutions and facilitated knowledge sharing between student technology communities."
-      },
-      {
-        "title": "Project Officer, Comparative Study with OmahTI UGM",
-        "description": "Led the online comparative study with about 40 participants, from choosing the partner to running the event."
+        "start": "2025-02",
+        "end": "2025-12",
+        "description": "Managed outreach and communication with partner institutions and facilitated knowledge sharing between student technology communities."
       },
       {
         "title": "Public Relations Coordinator, LARUT for Maba",
-        "description": "Led outreach campaigns that increased freshman attendance in the regular training program."
+        "start": "2025-09",
+        "end": "2025-10",
+        "description": "Led outreach to incoming Computer Science students and coordinated the PR team, which increased freshman attendance in the regular training program."
       },
       {
-        "title": "Logistics & Equipment Staff, Connective Link"
+        "title": "Project Officer, Comparative Study Program with OmahTI UGM",
+        "start": "2025-06",
+        "end": "2025-11",
+        "description": "Led the online comparative study between the two student technology communities, from scheduling and committee coordination to knowledge-sharing sessions."
+      },
+      {
+        "title": "Logistics & Equipment Staff, Connective Link (First General Assembly)",
+        "start": "2025-03",
+        "end": "2025-04",
+        "description": "Prepared equipment, room layout, and logistics for the organization's first member assembly."
       }
-    ]
+    ],
+    "images": []
   },
   {
     "category": "volunteer",
     "org": "BIESA Community Service Program, Universitas Negeri Semarang",
-    "location": "SD IT Mutiara Hati, Semarang",
+    "location": "Semarang, Indonesia",
     "start": "2025-07",
     "end": "2025-07",
     "roles": [
       {
         "title": "Robotics & Technical Support Volunteer",
-        "description": "Supported an interdisciplinary community service program by Computer Science and Medical faculty members that taught elementary students about personal safety. I built, calibrated, and demonstrated a line follower robot to keep students engaged, and helped with event logistics."
+        "description": "Supported an interdisciplinary community service program by Computer Science and Medical faculty members that taught elementary students at SD IT Mutiara Hati about personal safety. Built, calibrated, and demonstrated a line follower robot to keep students engaged, and helped with event logistics."
       }
     ],
-    "news": "https://www.kompasiana.com/rinta53795/6891bc8fed64154d4c4406a2/unnes-kenalkan-biesa-edukasi-seksual-interaktif-ramah-anak-di-semarang----"
+    "links": {
+      "news": "https://www.kompasiana.com/rinta53795/6891bc8fed64154d4c4406a2/unnes-kenalkan-biesa-edukasi-seksual-interaktif-ramah-anak-di-semarang"
+    },
+    "images": []
   }
 ]

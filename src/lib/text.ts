@@ -39,16 +39,17 @@ const MONTHS = [
   'July', 'August', 'September', 'October', 'November', 'December',
 ];
 
-export function formatMonth(value: string): string {
+export function formatMonth(value: string, short = false): string {
   if (isTodo(value)) return value;
   const [year, month] = value.split('-');
-  return `${MONTHS[Number(month) - 1]} ${year}`;
+  const name = MONTHS[Number(month) - 1] ?? '';
+  return `${short ? name.slice(0, 3) : name} ${year}`;
 }
 
 /** Returns a string that may still hold a TODO marker, so RichText can show the chip. */
-export function formatPeriod(start: string, end: string | null | undefined): string {
-  const from = formatMonth(start);
+export function formatPeriod(start: string, end: string | null | undefined, short = false): string {
+  const from = formatMonth(start, short);
   if (end === null) return `${from} – Present`;
   if (end === undefined || end === start) return from;
-  return `${from} – ${formatMonth(end)}`;
+  return `${from} – ${formatMonth(end, short)}`;
 }
