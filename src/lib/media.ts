@@ -7,6 +7,12 @@ const mediaFiles = import.meta.glob<{ default: ImageMetadata }>(
   { eager: true },
 );
 
+// Experience photos are picked up from each role's folder, so adding a file is enough to show it.
+const altFiles = import.meta.glob<Record<string, string>>('/src/assets/media/**/alt.json', {
+  eager: true,
+  import: 'default',
+});
+
 const logoFiles = import.meta.glob<string>('/src/assets/logos/*.svg', {
   eager: true,
   query: '?raw',
@@ -19,6 +25,25 @@ const decorFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/dec
 
 export function findMedia(src: string): ImageMetadata | undefined {
   return mediaFiles[`/src/assets/media/${src}`]?.default;
+}
+
+export interface FolderImage {
+  file: string;
+  asset: ImageMetadata;
+  alt: string | undefined;
+}
+
+/** Images directly inside a media folder, sorted by file name, with alt text from the folder's alt.json. */
+export function listFolderImages(folder: string): FolderImage[] {
+  const prefix = `/src/assets/media/${folder.replace(/^\/+|\/+$/g, '')}/`;
+  const alts = altFiles[`${prefix}alt.json`] ?? {};
+  return Object.entries(mediaFiles)
+    .filter(([path]) => path.startsWith(prefix) && !path.slice(prefix.length).includes('/'))
+    .map(([path, module]) => {
+      const file = path.slice(prefix.length);
+      return { file, asset: module.default, alt: alts[file] };
+    })
+    .sort((a, b) => a.file.localeCompare(b.file, 'en', { numeric: true }));
 }
 
 export function findLogo(fileName: string | undefined): string | undefined {

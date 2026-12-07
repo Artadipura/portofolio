@@ -67,8 +67,10 @@ const role = z.object({
   title: z.string(),
   start: month.optional(),
   end: month.nullable().optional(),
+  location: z.string().optional(),
   description: z.string().optional(),
   bullets: z.array(z.string()).optional(),
+  media: z.string().optional(),
 });
 
 const experience = defineCollection({
@@ -135,6 +137,7 @@ const certifications = defineCollection({
     issuer: z.string(),
     date: month,
     topic: z.string(),
+    valid_until: month.optional(),
     image: image.optional(),
     credential_url: url.optional(),
   }),

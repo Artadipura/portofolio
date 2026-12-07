@@ -36,7 +36,7 @@ Recruiter, hiring manager, engineer di perusahaan yang saya lamar (contohnya Bot
 3. **About Me.** Foto profil, ringkasan latar belakang, bidang, minat, fokus keahlian, dan cara saya membangun solusi. Tanpa biografi panjang atau informasi pribadi yang tidak relevan. Selama foto belum ada, tampil placeholder "Coming soon".
    - **Education** (subbagian About): Universitas Negeri Semarang (Teknik Informatika, periode, IPK) dan SMA Negeri 2 Kota Cirebon (IPA, periode, nilai akhir). Istilah IPK atau GPA hanya untuk perguruan tinggi.
 4. **Experience**, dibagi tiga kategori yang terpisah dan tidak saling duplikat:
-   - **Work Experience:** OJK dengan 2 sampai 3 baris pendek (aplikasi rekap otomatis, dashboard Financial Highlight, indikator pengawasan). KlikKlikDadi hanya nama tempat, peran, dan periode.
+   - **Work Experience:** OJK dengan 2 sampai 3 baris pendek (aplikasi rekap otomatis, dashboard Financial Highlight, indikator pengawasan). KlikKlikDadi dengan 2 baris pendek tentang pekerjaan edit foto. Setiap peran bisa menampilkan foto kegiatan sebagai thumbnail kecil.
    - **Organization Experience:** organisasi, posisi, periode, dan kontribusi bila ada.
    - **Volunteer Experience:** kegiatan, penyelenggara, peran, periode, dan deskripsi singkat.
 5. **Projects.** Sembilan proyek dengan kedudukan setara: RansomwareIQ, CreditIntelligence, EduRemap, SiagaGula, PneumoVision, S-Box, KRS Online, dan dua proyek OJK. Satu komponen kartu dan satu template detail untuk semua. Tiap proyek memuat nama, ringkasan, masalah, peran dan kontribusi, teknologi, periode, minimal dua tangkapan layar, serta tombol GitHub dan Live demo bila ada. Proyek tidak disembunyikan karena tidak punya demo atau repo.

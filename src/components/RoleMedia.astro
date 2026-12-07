@@ -1,0 +1,60 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { listFolderImages } from '../lib/media';
+
+interface Props {
+  folder: string;
+  label: string;
+}
+
+const { folder, label } = Astro.props;
+const images = await Promise.all(
+  listFolderImages(folder).map(async (image, index) => ({
+    ...image,
+    alt: image.alt ?? `Photo ${index + 1} from ${label}`,
+    large: await getImage({ src: image.asset, width: Math.min(1600, image.asset.width), format: 'webp' }),
+  })),
+);
+---
+{images.length > 0 && (
+  <ul class="role-media" role="list">
+    {images.map((image) => (
+      <li>
+        <a class="role-media__link" href={image.large.src} aria-label={`Open larger image: ${image.alt}`}>
+          <Image src={image.asset} alt={image.alt} widths={[96, 192]} sizes="5rem" loading="lazy" class="role-media__img" />
+        </a>
+      </li>
+    ))}
+  </ul>
+)}
+
+<style>
+  .role-media {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+  }
+
+  .role-media__link {
+    display: block;
+    width: 5rem;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    border: var(--hairline) solid var(--color-border);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface-raised);
+    transition: border-color var(--duration-fast) var(--ease-out);
+  }
+
+  .role-media__link:hover,
+  .role-media__link:focus-visible {
+    border-color: var(--color-border-strong);
+  }
+
+  .role-media :global(.role-media__img) {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+</style>

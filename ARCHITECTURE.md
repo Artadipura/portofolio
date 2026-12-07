@@ -72,9 +72,9 @@ Education ditampilkan sebagai subbagian About, bukan section sendiri. Label `GPA
 
 ### experience.json
 
-Daftar objek dengan `category` bernilai `work`, `organization`, atau `volunteer`, lalu `org`, `unit` opsional, `location` opsional, `start`, `end`, dan `roles`. Tiap role berisi `title`, `start` dan `end` opsional, `description` opsional (satu paragraf, dipakai Organization dan Volunteer), serta `bullets` opsional (dipakai Work). `news` opsional berisi URL liputan kegiatan, tampil sebagai tautan "News coverage". `images` opsional. Satu pengalaman hanya muncul di satu kategori.
+Daftar objek dengan `category` bernilai `work`, `organization`, atau `volunteer`, lalu `org`, `unit` opsional, `location` opsional, `start`, `end`, dan `roles`. Tiap role berisi `title`, `start` dan `end` opsional, `location` opsional (misalnya `Remote`, tampil di samping periode), `description` opsional (satu paragraf, dipakai Organization dan Volunteer), `bullets` opsional (dipakai Work), dan `media` opsional berisi folder gambar peran relatif terhadap `src/assets/media/` (misalnya `experience/riptek/krti`). Semua gambar di folder itu tampil otomatis sebagai thumbnail kecil di bawah deskripsi peran, urut menurut nama file; alt text dibaca dari `alt.json` di folder yang sama. Folder kosong berarti tanpa gambar dan tanpa placeholder. Peran ditampilkan sesuai urutan di berkas. `news` opsional berisi URL liputan kegiatan, tampil sebagai tautan "News coverage". `images` opsional. Satu pengalaman hanya muncul di satu kategori.
 
-Pemeriksaan konten memastikan KlikKlikDadi tidak punya `bullets` maupun `description`, dan OJK punya dua sampai tiga `bullets`.
+Pemeriksaan konten memastikan OJK punya dua sampai tiga `bullets`, folder `media` tiap peran ada, dan setiap gambar di folder itu punya alt text di `alt.json`.
 
 ### projects/<slug>.json
 
@@ -106,7 +106,7 @@ Daftar objek: `title`, `event`, `organizer`, `rank` opsional (tidak semua pengha
 
 ### certifications.json
 
-Daftar objek: `name`, `issuer`, `date`, `topic`, `image` opsional, dan `credential_url` opsional. Hanya untuk kursus, pelatihan, dan sertifikasi pembelajaran.
+Daftar objek: `name`, `issuer`, `date`, `topic`, `valid_until` opsional (tampil sebagai "Valid until ..."), `image` opsional, dan `credential_url` opsional. Urutan tampil mengikuti urutan di berkas. Hanya untuk kursus, pelatihan, dan sertifikasi pembelajaran.
 
 Pemeriksaan konten menolak berkas gambar yang dirujuk lebih dari sekali di `awards.json` dan `certifications.json`.
 
@@ -161,6 +161,6 @@ Detail gerak mengikuti `DESIGN.md`. Batasan teknisnya:
 ## 8. Pemeriksaan
 
 - `astro check`: tipe dan skema.
-- `scripts/check-content.mjs`: daftar `[[TODO]]`, gambar yang dirujuk tapi tidak ada, gambar tanpa alt, duplikasi gambar antara awards dan certifications, proyek `confidential` dengan tautan, aturan bullet OJK dan KlikKlikDadi, dan kontak di luar tiga kanal.
+- `scripts/check-content.mjs`: daftar `[[TODO]]`, gambar yang dirujuk tapi tidak ada, gambar tanpa alt, duplikasi gambar antara awards dan certifications, proyek `confidential` dengan tautan, aturan bullet OJK, folder dan alt text gambar peran Experience, dan kontak di luar tiga kanal.
 - `scripts/check-links.mjs`: meminta semua tautan keluar dan melaporkan status. Dijalankan manual sebelum mengirim lamaran.
 - Manual: tampilan di lebar 360, 768, dan 1280 px, navigasi keyboard, dan Lighthouse mobile.

@@ -1,6 +1,7 @@
 ---
 import RichText from './RichText.astro';
 import Icon from './Icon.astro';
+import RoleMedia from './RoleMedia.astro';
 import { formatPeriod, hasUrl } from '../lib/text';
 
 interface Props {
@@ -10,20 +11,21 @@ interface Props {
     location?: string | undefined;
     start: string;
     end: string | null;
-    roles: { title: string; start?: string | undefined; end?: string | null | undefined; description?: string | undefined; bullets?: string[] | undefined }[];
+    roles: {
+      title: string;
+      start?: string | undefined;
+      end?: string | null | undefined;
+      location?: string | undefined;
+      description?: string | undefined;
+      bullets?: string[] | undefined;
+      media?: string | undefined;
+    }[];
     news?: string | undefined;
   };
 }
 const { entry } = Astro.props;
 const monogram = entry.org.trim().charAt(0).toUpperCase();
 const singleRole = entry.roles.length === 1;
-// Newest first: latest end month, then latest start. Open-ended roles count as current.
-const recency = (role: (typeof entry.roles)[number]) => [role.end === null ? '9999-12' : (role.end ?? role.start ?? ''), role.start ?? ''];
-const roles = [...entry.roles].sort((a, b) => {
-  const [aEnd, aStart] = recency(a);
-  const [bEnd, bStart] = recency(b);
-  return bEnd.localeCompare(aEnd) || bStart.localeCompare(aStart);
-});
 ---
 <article class="card entry">
   <div class="entry__mark" aria-hidden="true">{monogram}</div>
@@ -37,16 +39,21 @@ const roles = [...entry.roles].sort((a, b) => {
       <p class="entry__period mono subtle"><RichText value={formatPeriod(entry.start, entry.end, true)} /></p>
     </header>
     <ol class:list={['entry__roles', { 'entry__roles--single': singleRole }]} role="list">
-      {roles.map((role) => (
+      {entry.roles.map((role) => (
         <li class="role">
           <p class="role__title">{role.title}</p>
-          {role.start && <p class="mono subtle"><RichText value={formatPeriod(role.start, role.end, true)} /></p>}
+          {role.start && (
+            <p class="mono subtle">
+              <RichText value={formatPeriod(role.start, role.end, true)} />{role.location && ` · ${role.location}`}
+            </p>
+          )}
           {role.description && <p class="role__text muted">{role.description}</p>}
           {role.bullets && (
             <ul class="prose-list role__bullets">
               {role.bullets.map((bullet) => <li>{bullet}</li>)}
             </ul>
           )}
+          {role.media && <RoleMedia folder={role.media} label={`${role.title}, ${entry.org}`} />}
         </li>
       ))}
     </ol>

@@ -61,53 +61,60 @@ Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
 - Unit: Department of Financial Sector Technology Innovation Supervision, Digital Financial Assets and Crypto Assets
 - Period: July 2026
 - Location: Central Jakarta, Indonesia
-- Bullets (maksimal tiga):
+- Bullets:
   - Built a Python desktop application that automates the daily recap of crypto company reports from Excel and ZIP files.
   - Built a Financial Highlight dashboard summarizing the financial condition and key indicators of crypto companies.
   - Built supervision indicators from data-quality checks to flag potential risks and anomalies.
+- Folder gambar: `experience/ojk/magang/`
 - Proyek terkait: `ojk-report-automation`, `ojk-financial-highlight`.
-- Sumber: `referensi/experience.json` (7 Desember 2026).
-- Status: lengkap.
+- Sumber: instruksi saya, 8 Desember 2026.
+- Foto OJK hanya tanpa dokumen internal atau data asli.
+- Status: teks lengkap; foto menyusul (folder kosong berarti tanpa gambar).
 
 ### KlikKlikDadi
 
 - Role: Photo Editor
 - Period: February 2026 to April 2026
 - Location: Semarang, Indonesia
-- Tanpa deskripsi.
-- Sumber: `referensi/experience.json` (7 Desember 2026).
-- Status: lengkap.
+- Bullets:
+  - Completed custom photo-editing orders, including photo restoration, merging photos, and face replacement.
+  - Combined AI-based image editing with manual retouching in Adobe Photoshop so results looked natural and matched each customer's theme.
+- Folder gambar: `experience/klikklikdadi/photo-editor/`
+- Sumber: instruksi saya, 8 Desember 2026.
+- Status: teks lengkap; foto menyusul (folder kosong berarti tanpa gambar).
 
 ---
 
 ## 5. Organization Experience
 
+Dikelompokkan per organisasi, urut dari yang terbaru.
+
 ### UKM Rekayasa Ilmu Pengetahuan dan Teknologi (RIPTEK) UNNES
 
 - Period: February 2025 to December 2025
 - Location: Semarang, Indonesia
-- Roles (urutan sesuai file; situs menampilkan dari yang terbaru):
-  - Master of Ceremonies, Annual General Meeting (December 2025): Kept the assembly on schedule from opening to ratification by coordinating transitions between the presidium and the committee.
-  - Public Relations Staff, Robotics School (November 2025): Handled external communication, participant outreach, and event publications.
-  - Expert Staff, Indonesian Flying Robot Contest (KRTI) Division (February 2025 to December 2025): Designed simulation and hardware preparation workflows for new team members and mentored the team through the online selection phase. The team qualified for the national stage.
-  - Vice Head of Hackathon Competition Division, TECHNODAY (April 2025 to November 2025): Selected the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators.
-  - Consumption & Catering Staff, Robotics Orientation (September 2025 to October 2025): Managed vendor delivery schedules so meals were on time and within budget across multiple sessions.
-  - Project Officer, KRTI Grand Launching & Prayer Event (August 2025 to September 2025): Coordinated cross-division work to deliver the kickoff event before the national tournament.
-  - Logistics & Equipment Staff, Figma Design Workshop (April 2025): Prepared audiovisual equipment and workstations before the hands-on session.
-- Sumber: `referensi/experience.json` (7 Desember 2026).
-- Status: lengkap.
+- Roles (urutan tampil sama dengan urutan ini):
+  - Master of Ceremonies, Annual General Meeting (December 2025): Kept the assembly on schedule from opening to ratification by coordinating transitions between the presidium and the committee. Folder: `experience/riptek/mc-musyawarah/`
+  - Public Relations Staff, Robotics School (November 2025): Handled external communication, participant outreach, and event publications. Folder: `experience/riptek/humas-robotics-school/`
+  - Expert Staff, Indonesian Flying Robot Contest (KRTI) Division (February 2025 to December 2025): Designed simulation and hardware preparation workflows for new team members and mentored the team through the online selection phase. The team qualified for the national stage. Folder: `experience/riptek/krti/`
+  - Vice Head of Hackathon Competition Division, TECHNODAY (April 2025 to November 2025): Selected the division committee, clarified competition rules in technical briefings, and coordinated judging with faculty evaluators. Folder: `experience/riptek/hackathon-technoday/`
+  - Consumption & Catering Staff, Robotics Orientation (September 2025 to October 2025): Managed vendor delivery schedules so meals were on time and within budget across multiple sessions. Folder: `experience/riptek/konsumsi-orientasi/`
+  - Project Officer, KRTI Grand Launching & Prayer Event (August 2025 to September 2025): Coordinated cross-division work to deliver the kickoff event before the national tournament. Folder: `experience/riptek/grand-launching-krti/`
+  - Logistics & Equipment Staff, Figma Design Workshop (April 2025): Prepared audiovisual equipment and workstations before the hands-on session. Folder: `experience/riptek/workshop-figma/`
+- Sumber: instruksi saya, 8 Desember 2026.
+- Status: teks lengkap; foto menyusul (folder kosong berarti tanpa gambar).
 
 ### I-SECRET ILKOM UNNES
 
 - Period: February 2025 to December 2025
 - Location: Semarang, Indonesia
-- Roles (urutan sesuai file; situs menampilkan dari yang terbaru):
-  - Expert Staff, Networking (February 2025 to December 2025): Managed outreach and communication with partner institutions and facilitated knowledge sharing between student technology communities.
-  - Public Relations Coordinator, LARUT for Maba (September 2025 to October 2025): Led outreach to incoming Computer Science students and coordinated the PR team, which increased freshman attendance in the regular training program.
-  - Project Officer, Comparative Study Program with OmahTI UGM (June 2025 to November 2025): Led the online comparative study between the two student technology communities, from scheduling and committee coordination to knowledge-sharing sessions.
-  - Logistics & Equipment Staff, Connective Link (First General Assembly) (March 2025 to April 2025): Prepared equipment, room layout, and logistics for the organization's first member assembly.
-- Sumber: `referensi/experience.json` (7 Desember 2026).
-- Status: lengkap.
+- Roles (urutan tampil sama dengan urutan ini):
+  - Expert Staff, Networking (February 2025 to December 2025): Managed outreach and communication with partner institutions and facilitated knowledge sharing between student technology communities. Folder: `experience/isecret/networking/`
+  - Public Relations Coordinator, LARUT for Maba (September 2025 to October 2025): Led outreach to incoming Computer Science students and coordinated the PR team, which increased freshman attendance in the regular training program. Folder: `experience/isecret/larut-maba/`
+  - Project Officer, Comparative Study Program with OmahTI UGM (June 2025 to November 2025, Remote): Led the online comparative study between the two student technology communities, from scheduling and committee coordination to knowledge-sharing sessions. Folder: `experience/isecret/studi-banding-ugm/`
+  - Logistics & Equipment Staff, Connective Link, First General Assembly (March 2025 to April 2025): Prepared equipment, room layout, and logistics for the organization's first member assembly. Folder: `experience/isecret/connective-link/`
+- Sumber: instruksi saya, 8 Desember 2026.
+- Status: teks lengkap; foto menyusul (folder kosong berarti tanpa gambar).
 
 ---
 
@@ -119,10 +126,11 @@ Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
 - Period: July 2025
 - Location: Semarang, Indonesia
 - Description: Supported an interdisciplinary community service program by Computer Science and Medical faculty members that taught elementary students at SD IT Mutiara Hati about personal safety. Built, calibrated, and demonstrated a line follower robot to keep students engaged, and helped with event logistics.
+- Folder gambar: `experience/biesa/biesa/`
 - News: https://www.kompasiana.com/rinta53795/6891bc8fed64154d4c4406a2/unnes-kenalkan-biesa-edukasi-seksual-interaktif-ramah-anak-di-semarang
-- Sumber: `referensi/experience.json` (7 Desember 2026).
-- Aset: `[[TODO: foto kegiatan tanpa wajah anak-anak yang bisa dikenali, atau tanpa foto]]`
-- Status: kurang foto (opsional).
+- Sumber: instruksi saya, 8 Desember 2026.
+- Foto hanya tanpa wajah anak-anak yang bisa dikenali.
+- Status: teks lengkap; foto menyusul (folder kosong berarti tanpa gambar).
 
 ---
 
@@ -267,7 +275,7 @@ Logo SVG dipakai bila ada sumber berlisensi jelas. Konsep tanpa logo ditampilkan
 - Data & Database: Pandas, MySQL, Microsoft Excel (Pandas menunggu konfirmasi di stack proyek)
 - Backend & Deployment: FastAPI, Streamlit, Vercel
 - Development Tools: Git, GitHub
-- Design & Productivity: `[[TODO: misalnya Figma atau aplikasi edit foto yang dipakai di KlikKlikDadi, atau hapus kategori ini]]`
+- Design & Productivity: `[[TODO: misalnya Figma atau Adobe Photoshop (dipakai di KlikKlikDadi), atau hapus kategori ini]]`
 - Sumber: CV, stack proyek.
 - Status: kurang dua konfirmasi.
 
@@ -275,12 +283,12 @@ Logo SVG dipakai bila ada sumber berlisensi jelas. Konsep tanpa logo ditampilkan
 
 ## 9. Awards & Achievements
 
-Hanya prestasi dan penghargaan. Gambar di `src/assets/media/awards/<slug>/`.
+Hanya prestasi dan penghargaan: PKM-GFT, DIMAS-TI, ALEC, SENANDIKA. Coding Camp 3.0 Intermediate Awardee cukup disebut di About. Gambar di `src/assets/media/awards/<slug>/`.
 
-1. **pkm-gft-2026**: 3rd Place Overall and Gold Medal, PKM-GFT, AMLI 2026 (November 2026). Ranked 3rd overall among 405 participants with KAMPUNG LESTARI, an adaptive settlement concept. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara dan gambar.
-2. **dimas-ti-2026**: Honorable Mention (3rd), Data Mining Division, DIMAS-TI AMLI 2026 (November 2026). `[[TODO: nama kategori persis sesuai sertifikat, misalnya Applied Analytics in Education]]` With EduRemap, among about 200 participants. Organizer: `[[TODO: penyelenggara]]`. Proyek terkait: eduremap. Status: kurang nama kategori, penyelenggara, dan gambar.
-3. **alec-2026**: 3rd Place (Bronze Medal), AMPHI Law Essay Competition Vol. 3, national level (October 2026). Sub-theme: cyber security and digital forensics. Also won Best Team, Best Policy Recommendation, Best Poster, and Favorite Poster. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara dan gambar.
-4. **senandika-2026**: Presenter and First Author, 3rd SENANDIKA National Seminar & Call for Papers (October 2026). Presented "KAMPUNG LESTARI: An Integrated Adaptive Settlement Concept Based on Zero Resource Loss to Support Golden Indonesia 2045". Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara dan gambar.
+1. **pkm-gft-2026**: 3rd Place Overall and Gold Medal, PKM-GFT, AMLI 2026 (November 2026). Ranked 3rd overall among 405 participants with KAMPUNG LESTARI, an adaptive settlement concept. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
+2. **dimas-ti-2026**: Honorable Mention (3rd), Data Mining Division, DIMAS-TI AMLI 2026 (November 2026). `[[TODO: nama kategori persis sesuai sertifikat, misalnya Applied Analytics in Education]]` With EduRemap, among about 200 participants. Organizer: `[[TODO: penyelenggara]]`. Proyek terkait: eduremap. Status: kurang nama kategori dan penyelenggara.
+3. **alec-2026**: 3rd Place (Bronze Medal), AMPHI Law Essay Competition Vol. 3, national level (October 2026). Sub-theme: cyber security and digital forensics. Also won Best Team, Best Policy Recommendation, Best Poster, and Favorite Poster. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
+4. **senandika-2026**: Presenter and First Author, 3rd SENANDIKA National Seminar & Call for Papers (October 2026). Presented "KAMPUNG LESTARI: An Integrated Adaptive Settlement Concept Based on Zero Resource Loss to Support Golden Indonesia 2045". Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
 
 `[[TODO: penghargaan lain yang belum tercatat]]`
 
@@ -290,21 +298,23 @@ Hanya prestasi dan penghargaan. Gambar di `src/assets/media/awards/<slug>/`.
 
 Hanya kursus, pelatihan, dan sertifikasi. Gambar di `src/assets/media/certifications/`. Satu sertifikat hanya muncul sekali.
 
-| Name | Issuer | Date | Topic | Credential |
-|---|---|---|---|---|
-| Belajar Machine Learning untuk Pemula | Dicoding | September 2026 | Machine learning | https://www.dicoding.com/certificates/81P2K37QQXOY |
-| Memulai Pemrograman dengan Python | Dicoding | September 2026 | Python | https://www.dicoding.com/certificates/N9ZO0653YXG5 |
-| Belajar Dasar AI | Dicoding | August 2026 | AI fundamentals | https://www.dicoding.com/certificates/ERZR7GK9NZYV |
-| Belajar Dasar Git dengan GitHub | Dicoding | April 2025 | Git and GitHub | https://www.dicoding.com/certificates/4EXGV8RGDXRL |
-| Belajar Dasar SQL | Dicoding | December 2024 | SQL | https://www.dicoding.com/certificates/0LZ0RO160P65 |
-| Memulai Pemrograman dengan C | Dicoding | December 2024 | C | https://www.dicoding.com/certificates/2VX34GYD3ZYQ |
-| Belajar Dasar Data Science | Dicoding | November 2024 | Data science | https://www.dicoding.com/certificates/53XEQ1N8KXRN |
+| # | Name | Issuer | Date | Topic | Gambar | Credential |
+|---|---|---|---|---|---|---|
+| 1 | Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate | Oracle University | October 2025 (valid until October 2027) | AI fundamentals | `oracle-oci-ai-foundations.png` | tidak ada |
+| 2 | HCIA-AI V3.5 Course | Huawei Talent Online | May 2025 | AI fundamentals | `huawei-hcia-ai-course.png` | tidak ada |
+| 3 | Belajar Dasar AI | Dicoding Indonesia | August 2026 | AI fundamentals | `dicoding-dasar-ai.jpg` | https://www.dicoding.com/certificates/ERZR7GK9NZYV |
+| 4 | Memulai Pemrograman dengan Python | Dicoding Indonesia | September 2026 | Python | `dicoding-python.jpg` | https://www.dicoding.com/certificates/N9ZO0653YXG5 |
+| 5 | Belajar Machine Learning untuk Pemula | Dicoding Indonesia | September 2026 | Machine learning | `dicoding-ml-pemula.jpg` | https://www.dicoding.com/certificates/81P2K37QQXOY |
+| 6 | Belajar Dasar Git dengan GitHub | Dicoding Indonesia | April 2025 | Git and GitHub | `dicoding-git.jpg` | https://www.dicoding.com/certificates/4EXGV8RGDXRL |
+| 7 | Belajar Dasar Structured Query Language (SQL) | Dicoding Indonesia | December 2024 | SQL | `dicoding-sql.jpg` | https://www.dicoding.com/certificates/0LZ0RO160P65 |
+| 8 | Memulai Pemrograman dengan C | Dicoding Indonesia | December 2024 | C | `dicoding-c.jpg` | https://www.dicoding.com/certificates/2VX34GYD3ZYQ |
+| 9 | Belajar Dasar Data Science | Dicoding Indonesia | November 2024 | Data science | `dicoding-data-science.jpg` | https://www.dicoding.com/certificates/53XEQ1N8KXRN |
 
-Tanggal dari sertifikat PDF Dicoding. Belajar Dasar AI sebelumnya tertulis September 2026, sertifikatnya 30 Agustus 2026. Gambar dirender dari PDF ke `src/assets/media/certifications/dicoding-*.jpg`. Status: lengkap.
+Urutan tampil sama dengan tabel. HCIA-AI V3.5 Course adalah sertifikat kelulusan kursus dari Huawei Talent Online, bukan sertifikasi HCIA. Gambar Oracle dan Huawei dirender dari halaman pertama PDF; PDF-nya dihapus dari root. Status: lengkap.
 
-Untuk sementara tidak ditampilkan: Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (Oracle, October 2025), AI Foundation (Huawei, May 2025), Belajar Fundamental Deep Learning (Dicoding). Webinar Merdeka Siber dan pelatihan DPM KM hanya tampil di LinkedIn.
+Tidak ditampilkan: webinar Merdeka Siber, pelatihan DPM KM, Belajar Fundamental Deep Learning.
 
-Sumber: TAUTAN.md, sertifikat PDF, dan keputusan saya.
+Sumber: instruksi saya, 8 Desember 2026.
 
 ---
 
@@ -329,10 +339,11 @@ Sumber: TAUTAN.md, sertifikat PDF, dan keputusan saya.
 | Aset | Lokasi | Status |
 |---|---|---|
 | Foto profil (tampil di About) | `src/assets/media/profile/` | ada |
-| Tangkapan layar 7 proyek, minimal 2 per proyek | `src/assets/media/projects/<slug>/` | `1.png` halaman depan demo ada untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, S-Box; gambar kedua dan EduRemap, KRS Online belum |
+| Tangkapan layar 7 proyek, `1.png` dan `2.png` | `src/assets/media/projects/<slug>/` | `1.png` halaman depan demo (1280 px, 8 Desember 2026) ada untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, S-Box; `2.png` dan EduRemap, KRS Online belum |
 | Tangkapan layar 2 proyek OJK, data sudah diubah | `src/assets/media/projects/ojk-*/` | belum |
-| Gambar bukti 4 penghargaan | `src/assets/media/awards/<folder>/` | ada, 12 gambar dipakai |
-| Gambar 7 sertifikat Dicoding | `src/assets/media/certifications/` | ada (dirender dari PDF) |
+| Gambar bukti 4 penghargaan | `src/assets/media/awards/<slug>/` | ada, 12 gambar dipakai |
+| Gambar 9 sertifikat | `src/assets/media/certifications/` | ada (dirender dari PDF) |
+| Foto tiap peran Experience | `src/assets/media/experience/<organisasi>/<peran>/` + `alt.json` | folder siap, foto belum |
 | Logo SVG teknologi | `src/assets/logos/` | diambil agent dari sumber berlisensi jelas |
 | `cv.pdf` tanpa nomor telepon | `public/cv.pdf` | menyusul |
 | Referensi desain dan tautan | `referensi/` | ada: `robot.jpg`, `LINKS.md`, `TAUTAN.md` |
@@ -345,15 +356,15 @@ Sumber: TAUTAN.md, sertifikat PDF, dan keputusan saya.
 | GitHub profil | ada |
 | RansomwareIQ repo dan live | ada |
 | CreditIntelligence repo dan live | ada |
-| EduRemap repo | ada |
+| EduRemap repo (live tidak ada) | ada |
 | SiagaGula repo dan live | ada |
 | PneumoVision repo dan live | ada |
 | S-Box repo dan live | ada |
-| KRS Online repo | ada |
-| Rekap laporan OJK repo | ada |
+| KRS Online repo (live tidak ada) | ada |
+| Rekap laporan OJK repo (diperiksa bersih; Financial Highlight tanpa tautan) | ada |
 | Berita BIESA | ada |
 | Email | ada |
-| Credential URL sertifikat | 7 Dicoding ada |
+| Credential URL sertifikat | 7 Dicoding ada; Oracle dan Huawei tidak ada (tombol tidak tampil) |
 | URL situs final (untuk canonical, sitemap, Open Graph) | otomatis dari Vercel saat build |
 
 ## 15. Pertanyaan yang perlu saya jawab

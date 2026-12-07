@@ -113,7 +113,7 @@ Dua kolom di desktop: teks di kiri (7/12), robot di kanan (5/12). Label mono ber
 Kiri: foto profil rasio 4:5 (placeholder "Coming soon" sampai foto ada). Kanan: empat paragraf About, lalu subjudul Education dengan dua kartu berdampingan (institusi, program, periode mono, skor). Di ponsel foto di atas dengan lebar maksimal 280 px.
 
 ### Experience
-Gaya daftar LinkedIn. Tiga grup berurutan: Work, Organization, Volunteer. Di desktop judul grup ada di kolom kiri (3/12) dan entri di kanan (9/12). Tiap entri berisi kotak monogram huruf pertama, nama organisasi, unit dan lokasi, periode mono, lalu peran dalam garis waktu tipis vertikal dengan judul peran dan deskripsi. Di bawah 640 px monogram hanya sebaris dengan kepala entri, dan garis waktu peran memakai lebar penuh kartu. Bila ada `news`, tautan kecil "News coverage" tampil di bawah peran.
+Gaya daftar LinkedIn. Tiga grup berurutan: Work, Organization, Volunteer. Di desktop judul grup ada di kolom kiri (3/12) dan entri di kanan (9/12). Tiap entri berisi kotak monogram huruf pertama, nama organisasi, unit dan lokasi, periode mono, lalu peran dalam garis waktu tipis vertikal dengan judul peran dan deskripsi. Di bawah 640 px monogram hanya sebaris dengan kepala entri, dan garis waktu peran memakai lebar penuh kartu. Bila ada `news`, tautan kecil "News coverage" tampil di bawah peran. Periode memakai bulan singkat (`Dec 2025`, `Feb 2025 – Dec 2025`). Foto tiap peran tampil sebagai deretan thumbnail kecil 4:3 (lebar 5rem, sudut kecil, garis tipis) di bawah deskripsi, membungkus ke baris berikutnya di ponsel; klik membuka gambar besar lewat tautan biasa.
 ```
 Work          | [F] Financial Services Authority (OJK)        July 2026
               |     Department ... · Central Jakarta

@@ -1,31 +1,30 @@
 [
   {
-    "name": "Belajar Machine Learning untuk Pemula",
-    "issuer": "Dicoding",
-    "date": "2026-09",
-    "topic": "Machine learning",
+    "name": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+    "issuer": "Oracle University",
+    "date": "2025-10",
+    "topic": "AI fundamentals",
+    "valid_until": "2027-10",
     "image": {
-      "src": "certifications/dicoding-ml-pemula.jpg",
-      "alt": "Dicoding certificate of completion for Belajar Machine Learning untuk Pemula, awarded to Syafiq Akmal Fauzan",
-      "caption": "Dicoding certificate of completion"
-    },
-    "credential_url": "https://www.dicoding.com/certificates/81P2K37QQXOY"
+      "src": "certifications/oracle-oci-ai-foundations.png",
+      "alt": "Oracle University certificate of recognition naming Syafiq Akmal Fauzan an Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate, dated October 30, 2025 and valid until October 30, 2027",
+      "caption": "Oracle certificate of recognition"
+    }
   },
   {
-    "name": "Memulai Pemrograman dengan Python",
-    "issuer": "Dicoding",
-    "date": "2026-09",
-    "topic": "Python",
+    "name": "HCIA-AI V3.5 Course",
+    "issuer": "Huawei Talent Online",
+    "date": "2025-05",
+    "topic": "AI fundamentals",
     "image": {
-      "src": "certifications/dicoding-python.jpg",
-      "alt": "Dicoding certificate of completion for Memulai Pemrograman dengan Python, awarded to Syafiq Akmal Fauzan",
-      "caption": "Dicoding certificate of completion"
-    },
-    "credential_url": "https://www.dicoding.com/certificates/N9ZO0653YXG5"
+      "src": "certifications/huawei-hcia-ai-course.png",
+      "alt": "Huawei Talent Online course certificate stating that Syafiq Akmal Fauzan completed and passed the HCIA-AI V3.5 Course, issued May 4, 2025",
+      "caption": "Course completion certificate, not a Huawei certification exam"
+    }
   },
   {
     "name": "Belajar Dasar AI",
-    "issuer": "Dicoding",
+    "issuer": "Dicoding Indonesia",
     "date": "2026-08",
     "topic": "AI fundamentals",
     "image": {
@@ -36,8 +35,32 @@
     "credential_url": "https://www.dicoding.com/certificates/ERZR7GK9NZYV"
   },
   {
+    "name": "Memulai Pemrograman dengan Python",
+    "issuer": "Dicoding Indonesia",
+    "date": "2026-09",
+    "topic": "Python",
+    "image": {
+      "src": "certifications/dicoding-python.jpg",
+      "alt": "Dicoding certificate of completion for Memulai Pemrograman dengan Python, awarded to Syafiq Akmal Fauzan",
+      "caption": "Dicoding certificate of completion"
+    },
+    "credential_url": "https://www.dicoding.com/certificates/N9ZO0653YXG5"
+  },
+  {
+    "name": "Belajar Machine Learning untuk Pemula",
+    "issuer": "Dicoding Indonesia",
+    "date": "2026-09",
+    "topic": "Machine learning",
+    "image": {
+      "src": "certifications/dicoding-ml-pemula.jpg",
+      "alt": "Dicoding certificate of completion for Belajar Machine Learning untuk Pemula, awarded to Syafiq Akmal Fauzan",
+      "caption": "Dicoding certificate of completion"
+    },
+    "credential_url": "https://www.dicoding.com/certificates/81P2K37QQXOY"
+  },
+  {
     "name": "Belajar Dasar Git dengan GitHub",
-    "issuer": "Dicoding",
+    "issuer": "Dicoding Indonesia",
     "date": "2025-04",
     "topic": "Git and GitHub",
     "image": {
@@ -48,20 +71,20 @@
     "credential_url": "https://www.dicoding.com/certificates/4EXGV8RGDXRL"
   },
   {
-    "name": "Belajar Dasar SQL",
-    "issuer": "Dicoding",
+    "name": "Belajar Dasar Structured Query Language (SQL)",
+    "issuer": "Dicoding Indonesia",
     "date": "2024-12",
     "topic": "SQL",
     "image": {
       "src": "certifications/dicoding-sql.jpg",
-      "alt": "Dicoding certificate of completion for Belajar Dasar SQL, awarded to Syafiq Akmal Fauzan",
+      "alt": "Dicoding certificate of completion for Belajar Dasar Structured Query Language (SQL), awarded to Syafiq Akmal Fauzan",
       "caption": "Dicoding certificate of completion"
     },
     "credential_url": "https://www.dicoding.com/certificates/0LZ0RO160P65"
   },
   {
     "name": "Memulai Pemrograman dengan C",
-    "issuer": "Dicoding",
+    "issuer": "Dicoding Indonesia",
     "date": "2024-12",
     "topic": "C",
     "image": {
@@ -73,7 +96,7 @@
   },
   {
     "name": "Belajar Dasar Data Science",
-    "issuer": "Dicoding",
+    "issuer": "Dicoding Indonesia",
     "date": "2024-11",
     "topic": "Data science",
     "image": {

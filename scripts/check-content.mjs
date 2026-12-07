@@ -60,8 +60,25 @@ for (const file of files.filter((name) => name.startsWith('projects/'))) {
 
 for (const entry of data['experience.json']) {
   const roles = entry.roles ?? [];
-  if (entry.org === 'KlikKlikDadi' && roles.some((role) => role.bullets || role.description)) {
-    errors.push('KlikKlikDadi must not have bullets or a description');
+  for (const role of roles.filter((item) => item.media)) {
+    const folder = join(mediaDir, role.media);
+    if (!existsSync(folder)) {
+      errors.push(`Missing media folder ${role.media} (${role.title})`);
+      continue;
+    }
+    const photos = readdirSync(folder).filter((name) => /\.(png|jpe?g|webp|avif)$/i.test(name));
+    const altFile = join(folder, 'alt.json');
+    let alts = {};
+    if (existsSync(altFile)) {
+      try {
+        alts = JSON.parse(readFileSync(altFile, 'utf8'));
+      } catch {
+        errors.push(`${role.media}/alt.json is not valid JSON`);
+      }
+    }
+    for (const photo of photos) {
+      if (typeof alts[photo] !== 'string' || !alts[photo].trim()) errors.push(`No alt text for ${role.media}/${photo} in alt.json`);
+    }
   }
   if (entry.org.includes('OJK')) {
     const bullets = roles.flatMap((role) => role.bullets ?? []);

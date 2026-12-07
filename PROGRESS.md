@@ -67,9 +67,20 @@ Sebelum Fase 5:
   - Tangkapan layar halaman depan demo 1280×800 dipasang sebagai `1.png` untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, dan S-Box. CreditIntelligence diambil dengan reduced-motion karena animasi pembukanya tidak selesai di browser headless.
   - Experience: `src/content/experience.json` diganti dengan isi `referensi/experience.json` (file itu sendiri tidak ada di `referensi/`, isinya sudah tersalin ke `src/content/`). Field `links.news` disesuaikan menjadi `news` sesuai skema; teks, tanggal, dan urutan tidak diubah. CONTENT.md §4–6 disamakan. Data lama pun sebenarnya sudah tampil di build dan di Chrome; yang kurang adalah periode tiap peran dan deskripsi. Tanggal di Experience kini disingkat ("Dec 2025", "Feb 2025 – Dec 2025"), dan peran dalam satu organisasi diurutkan di komponen dari yang terbaru (bulan selesai, lalu bulan mulai).
 
+- Sesi 6 (8 Desember 2026):
+  - `referensi/TAUTAN.md` ditulis ulang sesuai daftar tautan terbaru. Semua tautan proyek dan kontak sudah cocok dengan konten. Repo `laporan-otomatis` belum berubah sejak diperiksa (HEAD `516ebb7`), jadi tautannya dipertahankan.
+  - Courses & Certifications berisi sembilan entri sesuai urutan instruksi: Oracle (dengan "Valid until October 2027", field baru `valid_until`), HCIA-AI V3.5 Course dari Huawei Talent Online (ditulis sebagai sertifikat kursus), lalu tujuh Dicoding Indonesia. Gambar Oracle dan Huawei dirender dari PDF ke PNG; kedua PDF dihapus dari root.
+  - Experience diganti dengan data terbaru: KlikKlikDadi kini punya dua bullet, I-SECRET Studi Banding diberi `Remote`, judul Connective Link mengikuti instruksi. Peran tampil sesuai urutan di berkas (pengurutan otomatis di komponen dihapus). Aturan "KlikKlikDadi tanpa bullet" dihapus dari ARCHITECTURE, PRD, dan `check-content`.
+  - Foto peran Experience: field `media` per peran menunjuk ke folder di `src/assets/media/experience/`. Komponen `RoleMedia` menampilkan semua gambar di folder sebagai thumbnail 4:3 lebar 5rem yang membuka gambar besar lewat tautan biasa. Alt text dari `alt.json`; `check-content` memperingatkan gambar tanpa alt. Diuji dengan gambar sementara di 360 dan 1280 px, lalu gambar uji dihapus.
+  - Folder media dibuat dengan `.gitkeep` (14 folder peran, 9 proyek, 4 penghargaan, profil) dan `src/assets/media/README.md` menjelaskan isi tiap folder. Folder penghargaan diganti ke nama slug (`pkm-gft-2026`, `dimas-ti-2026`, `alec-2026`, `senandika-2026`). Placeholder gambar proyek memakai `1.png` dan `2.png`.
+  - Tangkapan demo diambil ulang di 1280×800. S-Box dipotret langsung dari bingkai aplikasinya (`/~/+/`) karena halaman pembungkus Streamlit berhenti di layar loading di browser otomatis.
+  - `check-links`: 23 tautan, 8 ditandai gagal tapi bukan tautan rusak (Dicoding 403 untuk skrip, 200 dengan user-agent browser; Streamlit mengalihkan skrip ke login tapi terbuka di browser).
+  - Salinan dokumen sebelum sesi ada di `/tmp/sebelum/sesi6/`.
+
 ## Sedang dikerjakan
 
-- Menunggu penilaian. Periode tiap peran organisasi dan daftar sertifikat sudah terisi.
+- Menunggu foto kegiatan untuk folder Experience, tangkapan layar EduRemap, KRS Online, dua proyek OJK (data diubah), dan `2.png` tiap proyek.
+- Push ke GitHub menunggu repo `Artadipura/portfolio` dibuat (GitHub CLI tidak terpasang).
 - Preview Vercel dari branch `dev`.
 
 ## Bug dan kendala

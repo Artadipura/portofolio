@@ -23,6 +23,7 @@ const certifications = await getCertifications();
             </p>
             <h3 class="cert__name">{cert.name}</h3>
             <p class="cert__topic muted">{cert.topic}</p>
+            {cert.valid_until && <p class="cert__valid mono subtle">Valid until {formatMonth(cert.valid_until)}</p>}
             {hasUrl(cert.credential_url) && (
               <a class="text-link cert__link" href={cert.credential_url} target="_blank" rel="noopener">
                 Show credential <Icon name="arrow-up-right" />
@@ -69,6 +70,10 @@ const certifications = await getCertifications();
 
   .cert__topic {
     font-size: var(--text-sm);
+  }
+
+  .cert__valid {
+    font-size: var(--text-xs);
   }
 
   .cert__link {
