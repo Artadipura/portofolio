@@ -342,7 +342,7 @@ Sumber: instruksi saya, 8 Desember 2026.
 | Foto profil (tampil di About) | `src/assets/media/profile/` | ada |
 | Tangkapan layar 7 proyek, `1.png` dan `2.png` | `src/assets/media/projects/<slug>/` | `1.png` ada untuk tujuh proyek (lima dari demo live 1280 px; EduRemap dan KRS Online dari tangkapan saya); `2.png` belum |
 | Tangkapan layar 2 proyek OJK, data sudah diubah | `src/assets/media/projects/ojk-*/` | belum |
-| Gambar bukti 4 penghargaan | `src/assets/media/awards/<slug>/` | ada, 12 gambar dipakai |
+| Gambar bukti 4 penghargaan | `src/assets/media/awards/<slug>/` | ada, 13 gambar dipakai (SENANDIKA: foto presentasi lalu sertifikat) |
 | Gambar 9 sertifikat | `src/assets/media/certifications/` | ada (dirender dari PDF) |
 | Foto tiap peran Experience | `src/assets/media/experience/<organisasi>/<peran>/` + `alt.json` | 14 foto terpasang dengan alt; I-SECRET LARUT for Maba, RIPTEK Konsumsi, dan KlikKlikDadi belum ada foto. Dua foto ditahan di `referensi/ditahan/` (tidak di-commit): foto bersama siswa SD BIESA (wajah anak terlihat) dan formulir penilaian magang OJK (dokumen internal) |
 | Logo organisasi | `src/assets/logos/orgs/` | OJK, UNNES (Education dan BIESA), RIPTEK, I-SECRET ada; SMA Negeri 2 Kota Cirebon dan KlikKlikDadi memakai kotak inisial |

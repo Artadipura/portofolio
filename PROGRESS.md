@@ -88,7 +88,7 @@ Sebelum Fase 5:
   - Ukuran thumbnail Experience (5rem) dan Awards (3 kolom di kolom gambar) dikembalikan. Thumbnail peran dirender 80×60 px pada 1x/2x/3x, thumbnail Awards sampai 330 px untuk 3x. Klik di Experience, Awards, sertifikat, dan galeri proyek kini membuka berkas asli beresolusi penuh, bukan versi WebP 1600 px.
   - Logo organisasi dibuat ulang dari file asli (hanya margin putih dan bingkai dipangkas, tanpa padding tertanam, JPEG kualitas 95 tanpa chroma subsampling) dan dirender PNG 40 px pada 1x/2x/3x. Kotak logo diubah dari grid menjadi block bertinggi tetap supaya `object-fit: contain` dengan padding seragam memuat seluruh logo; sebelumnya bagian bawah logo UNNES dan RIPTEK terpotong.
   - Logo kecil: I-SECRET dan RIPTEK aslinya 200×200 px; setelah margin dipangkas isinya 126×132 dan 177×200 px.
-  - Foto presentasi SENANDIKA belum dipasang: `senandika-presentation.jpg` tidak ada. Di folder hanya ada `acara.jpg` (tangkapan Zoom dengan wajah dan nama peserta lain, diabaikan Git).
+  - Foto presentasi SENANDIKA: `acara.jpg` dikonfirmasi pemilik sebagai fotonya, diganti nama menjadi `senandika-presentation.jpg`, dikeluarkan dari `.gitignore`, dan tampil sebelum sertifikat. Foto memuat wajah dan nama peserta lain; dipakai karena dipilih pemilik.
 
 ## Sedang dikerjakan
 

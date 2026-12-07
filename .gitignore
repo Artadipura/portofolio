@@ -8,7 +8,5 @@ dist/
 /*.jpg
 referensi/*.jpg
 src/assets/media/**/*.pdf
-# Zoom screenshot shows other participants' names and faces; not used on the site.
-src/assets/media/awards/senandika-2026/acara.jpg
 # Photos held back from the site: identifiable children or internal documents.
 referensi/ditahan/
