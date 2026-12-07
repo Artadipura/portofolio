@@ -34,8 +34,9 @@
   "confidential": false,
   "images": [
     {
-      "src": "projects/creditintelligence/01.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
+      "src": "projects/creditintelligence/1.png",
+      "alt": "CreditIntelligence home page with the headline about checking default risk before a loan is processed, and buttons to start a risk check or read the limitations",
+      "caption": "Home page of the live demo"
     },
     {
       "src": "projects/creditintelligence/02.png",

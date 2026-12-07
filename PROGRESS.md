@@ -63,6 +63,8 @@ Sebelum Fase 5:
   - Experience di bawah 640 px: monogram sebaris dengan kepala entri, peran memakai lebar penuh kartu.
   - `.gitignore` menambah poster referensi, `referensi/*.jpg`, PDF sertifikat asli, dan tangkapan Zoom.
   - Salinan dokumen sebelum sesi ada di `/tmp/sebelum/sesi5/`.
+  - Lanjutan: Courses & Certifications kini hanya tujuh sertifikat Dicoding (tanggal dan credential dari PDF dan TAUTAN.md). Oracle, Huawei, dan Fundamental Deep Learning disembunyikan sementara. Belajar Dasar AI memakai tanggal sertifikat (Agustus 2026).
+  - Tangkapan layar halaman depan demo 1280×800 dipasang sebagai `1.png` untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, dan S-Box. CreditIntelligence diambil dengan reduced-motion karena animasi pembukanya tidak selesai di browser headless.
 
 ## Sedang dikerjakan
 

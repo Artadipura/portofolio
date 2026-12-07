@@ -35,8 +35,9 @@
   "confidential": false,
   "images": [
     {
-      "src": "projects/siagagula/01.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
+      "src": "projects/siagagula/1.png",
+      "alt": "SiagaGula home page asking how likely your blood sugar is already high, over an illustration of a red blood drop and a glucose meter",
+      "caption": "Home page of the live demo"
     },
     {
       "src": "projects/siagagula/02.png",

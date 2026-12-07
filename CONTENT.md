@@ -287,20 +287,21 @@ Hanya prestasi dan penghargaan. Gambar di `src/assets/media/awards/<slug>/`.
 
 Hanya kursus, pelatihan, dan sertifikasi. Gambar di `src/assets/media/certifications/`. Satu sertifikat hanya muncul sekali.
 
-| Name | Issuer | Date | Topic | Status |
+| Name | Issuer | Date | Topic | Credential |
 |---|---|---|---|---|
-| Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate | Oracle | October 2025 | AI fundamentals | kurang gambar; tanpa credential URL |
-| AI Foundation | Huawei | May 2025 | AI fundamentals | kurang gambar; tanpa credential URL |
-| Belajar Dasar AI | Dicoding | September 2026 | AI fundamentals | lengkap, https://www.dicoding.com/certificates/ERZR7GK9NZYV |
-| Belajar Machine Learning untuk Pemula | Dicoding | September 2026 | Machine learning | lengkap, https://www.dicoding.com/certificates/81P2K37QQXOY |
-| Memulai Pemrograman dengan Python | Dicoding | September 2026 | Python | lengkap, https://www.dicoding.com/certificates/N9ZO0653YXG5 |
-| Belajar Dasar SQL | Dicoding | `[[TODO: tanggal]]` | SQL | kurang tanggal; https://www.dicoding.com/certificates/0LZ0RO160P65 |
-| Belajar Dasar Data Science | Dicoding | `[[TODO: tanggal]]` | Data science | kurang tanggal; https://www.dicoding.com/certificates/53XEQ1N8KXRN |
-| Belajar Fundamental Deep Learning | Dicoding | `[[TODO: tanggal lulus, bila sudah]]` | Deep learning | kurang semua |
+| Belajar Machine Learning untuk Pemula | Dicoding | September 2026 | Machine learning | https://www.dicoding.com/certificates/81P2K37QQXOY |
+| Memulai Pemrograman dengan Python | Dicoding | September 2026 | Python | https://www.dicoding.com/certificates/N9ZO0653YXG5 |
+| Belajar Dasar AI | Dicoding | August 2026 | AI fundamentals | https://www.dicoding.com/certificates/ERZR7GK9NZYV |
+| Belajar Dasar Git dengan GitHub | Dicoding | April 2025 | Git and GitHub | https://www.dicoding.com/certificates/4EXGV8RGDXRL |
+| Belajar Dasar SQL | Dicoding | December 2024 | SQL | https://www.dicoding.com/certificates/0LZ0RO160P65 |
+| Memulai Pemrograman dengan C | Dicoding | December 2024 | C | https://www.dicoding.com/certificates/2VX34GYD3ZYQ |
+| Belajar Dasar Data Science | Dicoding | November 2024 | Data science | https://www.dicoding.com/certificates/53XEQ1N8KXRN |
 
-`[[TODO: sertifikat lain dari LinkedIn yang belum tercatat]]`
+Tanggal dari sertifikat PDF Dicoding. Belajar Dasar AI sebelumnya tertulis September 2026, sertifikatnya 30 Agustus 2026. Gambar dirender dari PDF ke `src/assets/media/certifications/dicoding-*.jpg`. Status: lengkap.
 
-Sumber: CV dan LinkedIn. Daftar di atas adalah gabungan keduanya.
+Untuk sementara tidak ditampilkan: Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate (Oracle, October 2025), AI Foundation (Huawei, May 2025), Belajar Fundamental Deep Learning (Dicoding). Webinar Merdeka Siber dan pelatihan DPM KM hanya tampil di LinkedIn.
+
+Sumber: TAUTAN.md, sertifikat PDF, dan keputusan saya.
 
 ---
 
@@ -325,10 +326,10 @@ Sumber: CV dan LinkedIn. Daftar di atas adalah gabungan keduanya.
 | Aset | Lokasi | Status |
 |---|---|---|
 | Foto profil (tampil di About) | `src/assets/media/profile/` | ada |
-| Tangkapan layar 7 proyek, minimal 2 per proyek | `src/assets/media/projects/<slug>/` | belum |
+| Tangkapan layar 7 proyek, minimal 2 per proyek | `src/assets/media/projects/<slug>/` | `1.png` halaman depan demo ada untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, S-Box; gambar kedua dan EduRemap, KRS Online belum |
 | Tangkapan layar 2 proyek OJK, data sudah diubah | `src/assets/media/projects/ojk-*/` | belum |
 | Gambar bukti 4 penghargaan | `src/assets/media/awards/<folder>/` | ada, 12 gambar dipakai |
-| Gambar 8 sertifikat | `src/assets/media/certifications/` | 5 dari 8 ada (dirender dari PDF Dicoding); Oracle, Huawei, Deep Learning belum |
+| Gambar 7 sertifikat Dicoding | `src/assets/media/certifications/` | ada (dirender dari PDF) |
 | Logo SVG teknologi | `src/assets/logos/` | diambil agent dari sumber berlisensi jelas |
 | `cv.pdf` tanpa nomor telepon | `public/cv.pdf` | menyusul |
 | Referensi desain dan tautan | `referensi/` | ada: `robot.jpg`, `LINKS.md`, `TAUTAN.md` |
@@ -349,7 +350,7 @@ Sumber: CV dan LinkedIn. Daftar di atas adalah gabungan keduanya.
 | Rekap laporan OJK repo | ada |
 | Berita BIESA | ada |
 | Email | ada |
-| Credential URL sertifikat | 5 Dicoding ada; Oracle dan Huawei tidak ada |
+| Credential URL sertifikat | 7 Dicoding ada |
 | URL situs final (untuk canonical, sitemap, Open Graph) | otomatis dari Vercel saat build |
 
 ## 15. Pertanyaan yang perlu saya jawab

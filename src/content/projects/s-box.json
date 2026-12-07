@@ -47,8 +47,9 @@
   "confidential": false,
   "images": [
     {
-      "src": "projects/s-box/01.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
+      "src": "projects/s-box/1.png",
+      "alt": "S-Box Streamlit app on the S-box evaluation tab, with a table comparing nonlinearity, SAC, and other criteria against the standard AES S-box",
+      "caption": "S-box evaluation tab of the live app"
     },
     {
       "src": "projects/s-box/02.png",

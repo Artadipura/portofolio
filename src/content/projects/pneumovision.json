@@ -32,8 +32,9 @@
   "confidential": false,
   "images": [
     {
-      "src": "projects/pneumovision/01.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
+      "src": "projects/pneumovision/1.png",
+      "alt": "PneumoVision home page describing a research demo that groups pneumonia risk from children's chest X-rays, next to a lung illustration",
+      "caption": "Home page of the live demo"
     },
     {
       "src": "projects/pneumovision/02.png",

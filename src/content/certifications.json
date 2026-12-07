@@ -1,37 +1,5 @@
 [
   {
-    "name": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
-    "issuer": "Oracle",
-    "date": "2025-10",
-    "topic": "AI fundamentals",
-    "image": {
-      "src": "certifications/oracle-oci-ai-foundations.jpg",
-      "alt": "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate certificate"
-    }
-  },
-  {
-    "name": "AI Foundation",
-    "issuer": "Huawei",
-    "date": "2025-05",
-    "topic": "AI fundamentals",
-    "image": {
-      "src": "certifications/huawei-ai-foundation.jpg",
-      "alt": "Huawei AI Foundation certificate"
-    }
-  },
-  {
-    "name": "Belajar Dasar AI",
-    "issuer": "Dicoding",
-    "date": "2026-09",
-    "topic": "AI fundamentals",
-    "image": {
-      "src": "certifications/dicoding-dasar-ai.jpg",
-      "alt": "Dicoding certificate of completion for Belajar Dasar AI, awarded to Syafiq Akmal Fauzan",
-      "caption": "Dicoding certificate of completion"
-    },
-    "credential_url": "https://www.dicoding.com/certificates/ERZR7GK9NZYV"
-  },
-  {
     "name": "Belajar Machine Learning untuk Pemula",
     "issuer": "Dicoding",
     "date": "2026-09",
@@ -56,9 +24,33 @@
     "credential_url": "https://www.dicoding.com/certificates/N9ZO0653YXG5"
   },
   {
+    "name": "Belajar Dasar AI",
+    "issuer": "Dicoding",
+    "date": "2026-08",
+    "topic": "AI fundamentals",
+    "image": {
+      "src": "certifications/dicoding-dasar-ai.jpg",
+      "alt": "Dicoding certificate of completion for Belajar Dasar AI, awarded to Syafiq Akmal Fauzan",
+      "caption": "Dicoding certificate of completion"
+    },
+    "credential_url": "https://www.dicoding.com/certificates/ERZR7GK9NZYV"
+  },
+  {
+    "name": "Belajar Dasar Git dengan GitHub",
+    "issuer": "Dicoding",
+    "date": "2025-04",
+    "topic": "Git and GitHub",
+    "image": {
+      "src": "certifications/dicoding-git.jpg",
+      "alt": "Dicoding certificate of completion for Belajar Dasar Git dengan GitHub, awarded to Syafiq Akmal Fauzan",
+      "caption": "Dicoding certificate of completion"
+    },
+    "credential_url": "https://www.dicoding.com/certificates/4EXGV8RGDXRL"
+  },
+  {
     "name": "Belajar Dasar SQL",
     "issuer": "Dicoding",
-    "date": "[[TODO: tanggal]]",
+    "date": "2024-12",
     "topic": "SQL",
     "image": {
       "src": "certifications/dicoding-sql.jpg",
@@ -68,9 +60,21 @@
     "credential_url": "https://www.dicoding.com/certificates/0LZ0RO160P65"
   },
   {
+    "name": "Memulai Pemrograman dengan C",
+    "issuer": "Dicoding",
+    "date": "2024-12",
+    "topic": "C",
+    "image": {
+      "src": "certifications/dicoding-c.jpg",
+      "alt": "Dicoding certificate of completion for Memulai Pemrograman dengan C, awarded to Syafiq Akmal Fauzan",
+      "caption": "Dicoding certificate of completion"
+    },
+    "credential_url": "https://www.dicoding.com/certificates/2VX34GYD3ZYQ"
+  },
+  {
     "name": "Belajar Dasar Data Science",
     "issuer": "Dicoding",
-    "date": "[[TODO: tanggal]]",
+    "date": "2024-11",
     "topic": "Data science",
     "image": {
       "src": "certifications/dicoding-data-science.jpg",
@@ -78,16 +82,5 @@
       "caption": "Dicoding certificate of completion"
     },
     "credential_url": "https://www.dicoding.com/certificates/53XEQ1N8KXRN"
-  },
-  {
-    "name": "Belajar Fundamental Deep Learning",
-    "issuer": "Dicoding",
-    "date": "[[TODO: tanggal lulus, bila sudah]]",
-    "topic": "Deep learning",
-    "image": {
-      "src": "certifications/dicoding-deep-learning.jpg",
-      "alt": "Dicoding Belajar Fundamental Deep Learning certificate"
-    },
-    "credential_url": "[[TODO: credential URL]]"
   }
 ]
