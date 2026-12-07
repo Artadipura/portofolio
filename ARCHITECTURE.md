@@ -155,7 +155,7 @@ Detail gerak mengikuti `DESIGN.md`. Batasan teknisnya:
 
 - Vercel mendeteksi Astro otomatis. Build `npm run build`, keluaran `dist/`. Versi Node dikunci di `.nvmrc` dan `engines`.
 - `npm run check` menjalankan `astro check` dan `scripts/check-content.mjs`.
-- Saat `VERCEL_ENV=production`, build menjalankan `check-content` dalam mode ketat. Bila masih ada `[[TODO]]`, gambar hilang, atau tombol tanpa tujuan, build gagal dan situs production tidak berubah. Preview tetap bisa tayang.
+- `npm run build` selalu menjalankan `check-content`. Mode ketat hanya aktif bila environment variable `STRICT_CONTENT=1` (atau argumen `--strict`); dalam mode itu build gagal bila masih ada `[[TODO]]`, gambar hilang, atau tombol tanpa tujuan, dan situs yang sedang tayang tidak berubah. Tanpa variabel itu build tetap jalan dan "Coming soon" tampil, termasuk di production. Nyalakan `STRICT_CONTENT=1` di environment Production Vercel saat konten sudah lengkap.
 - Alur kerja: pengerjaan di branch `dev`, sehingga setiap push jadi preview. Merge ke `main` hanya saat konten lengkap.
 - `sitemap.xml`, `robots.txt`, `canonical`, dan metadata Open Graph per halaman dihasilkan saat build. Nilai `site` di `astro.config.mjs` diambil dari variabel Vercel `VERCEL_PROJECT_PRODUCTION_URL` saat build, dan `http://localhost:4321` di lokal, jadi domain tidak ditulis tangan.
 

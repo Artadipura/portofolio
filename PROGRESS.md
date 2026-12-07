@@ -90,6 +90,8 @@ Sebelum Fase 5:
   - Logo kecil: I-SECRET dan RIPTEK aslinya 200×200 px; setelah margin dipangkas isinya 126×132 dan 177×200 px.
   - Foto presentasi SENANDIKA: `acara.jpg` dikonfirmasi pemilik sebagai fotonya, diganti nama menjadi `senandika-presentation.jpg`, dikeluarkan dari `.gitignore`, dan tampil sebelum sertifikat. Foto memuat wajah dan nama peserta lain; dipakai karena dipilih pemilik.
 
+- Sesi 8 (8 Desember 2026): mode ketat `check-content` kini dipicu `STRICT_CONTENT=1`, bukan `VERCEL_ENV=production`. Tanpa variabel itu build selalu jalan dan "Coming soon" tetap tampil, termasuk di production Vercel. ARCHITECTURE-ESSENTIALS.md dan ARCHITECTURE.md diperbarui.
+
 ## Sedang dikerjakan
 
 - Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek; logo SMA Negeri 2 Kota Cirebon bila ingin dipasang.
@@ -98,7 +100,7 @@ Sebelum Fase 5:
 
 ## Bug dan kendala
 
-- `npm run check` lolos dalam mode biasa: 67 nilai `[[TODO]]` dan 32 masalah (sebagian besar gambar belum ada). Mode ketat (`--strict`, otomatis di production Vercel) masih gagal, dan memang seharusnya begitu.
+- `npm run check` lolos dalam mode biasa: 67 nilai `[[TODO]]` dan 32 masalah (sebagian besar gambar belum ada). Mode ketat (`--strict` atau `STRICT_CONTENT=1`) masih gagal, dan memang seharusnya begitu.
 - Tangkapan layar halaman penuh di headless Edge rusak di atas tinggi sekitar 8.000 px (batas tekstur SwiftShader). Ini masalah alat, bukan halaman.
 - Lighthouse belum dijalankan (baru wajib mulai Fase 4).
 

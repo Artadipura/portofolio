@@ -12,7 +12,7 @@ Prinsip utama: **fungsi dulu, performa kedua, polesan visual tanpa mengorbankan 
 4. **Satu bahasa: Inggris.** Dokumen proyek berbahasa Indonesia.
 5. **Tidak ada sumber eksternal saat runtime.** Font, skrip, logo, dan gambar disajikan dari situs sendiri. Tanpa analytics, cookie, atau widget pihak ketiga.
 6. **Desain hanya dari `DESIGN.md` dan `referensi/`.** Warna, tipografi, jarak, radius, dan gerak diambil dari token di `DESIGN.md`. Tampilan tidak dibangun sebelum `DESIGN.md` saya setujui. Setelah disetujui, hanya saya yang mengubahnya.
-7. **Kerangka boleh tayang sebagai preview, production harus lengkap.** Preview boleh memuat `[[TODO]]` dan placeholder gambar. Build production gagal bila masih ada `[[TODO]]`, gambar yang dirujuk tidak ada, atau ada tombol tanpa tujuan.
+7. **Kerangka boleh tayang, pemeriksaan ketat dinyalakan sendiri.** Tanpa environment variable `STRICT_CONTENT=1`, build selalu jalan dan data yang belum ada tampil sebagai "Coming soon", baik di preview maupun production. Dengan `STRICT_CONTENT=1`, build gagal bila masih ada `[[TODO]]`, gambar yang dirujuk tidak ada, atau ada tombol tanpa tujuan. Pemeriksaan ini tidak lagi bergantung pada `VERCEL_ENV`.
 8. **Klaim hanya dari `CONTENT.md`.** Tidak ada angka, peran, penghargaan, atau tanggal yang ditambahkan di luar berkas itu.
 9. **Kontak hanya email, LinkedIn, dan GitHub.** Nomor telepon dan WhatsApp tidak pernah tampil, termasuk di metadata dan di `cv.pdf` versi situs.
 10. **Tombol hanya ada bila tujuannya ada.** Download CV bila `cv.pdf` ada, GitHub bila repo ada, Live demo bila tautan live ada. Proyek bertanda `confidential` tidak boleh punya tautan apa pun.

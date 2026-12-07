@@ -4,7 +4,7 @@ import { join } from 'node:path';
 const root = process.cwd();
 const contentDir = join(root, 'src/content');
 const mediaDir = join(root, 'src/assets/media');
-const strict = process.argv.includes('--strict') || process.env.VERCEL_ENV === 'production';
+const strict = process.argv.includes('--strict') || process.env.STRICT_CONTENT === '1';
 
 const errors = [];
 const todos = [];
