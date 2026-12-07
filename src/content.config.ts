@@ -51,6 +51,7 @@ const education = defineCollection({
   loader: file('src/content/education.json', { parser: withIndex }),
   schema: z.object({
     institution: z.string(),
+    logo: z.string().optional(),
     program: z.string(),
     start: month,
     end: month.nullable(),
@@ -78,6 +79,7 @@ const experience = defineCollection({
   schema: z.object({
     category: z.enum(['work', 'organization', 'volunteer']),
     org: z.string(),
+    logo: z.string().optional(),
     unit: z.string().optional(),
     location: z.string().optional(),
     start: month,

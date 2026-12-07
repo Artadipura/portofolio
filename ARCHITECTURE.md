@@ -21,7 +21,7 @@ portfolio/
 │   │   ├── media/experience/<slug>/
 │   │   ├── media/profile/        # foto profil di About
 │   │   ├── decor/                # gambar statis robot hero, hasil render kode sendiri
-│   │   └── logos/                # SVG logo teknologi
+│   │   └── logos/                # SVG logo teknologi; orgs/ berisi logo organisasi
 │   ├── components/
 │   ├── layouts/
 │   ├── pages/
@@ -66,13 +66,13 @@ Nilai `[[TODO: ...]]` dari CONTENT.md disalin apa adanya. Skema menerimanya seba
 
 ### education.json
 
-Daftar objek: `institution`, `program`, `start`, `end` (boleh `null` untuk "present"), `score` (`type` bernilai `gpa` atau `final_grade`, `value`, `scale`), `note`.
+Daftar objek: `institution`, `logo` opsional (nama berkas di `src/assets/logos/orgs/`), `program`, `start`, `end` (boleh `null` untuk "present"), `score` (`type` bernilai `gpa` atau `final_grade`, `value`, `scale`), `note`.
 
 Education ditampilkan sebagai subbagian About, bukan section sendiri. Label `GPA` hanya dipakai untuk `type: gpa`. SMA memakai `final_grade`.
 
 ### experience.json
 
-Daftar objek dengan `category` bernilai `work`, `organization`, atau `volunteer`, lalu `org`, `unit` opsional, `location` opsional, `start`, `end`, dan `roles`. Tiap role berisi `title`, `start` dan `end` opsional, `location` opsional (misalnya `Remote`, tampil di samping periode), `description` opsional (satu paragraf, dipakai Organization dan Volunteer), `bullets` opsional (dipakai Work), dan `media` opsional berisi folder gambar peran relatif terhadap `src/assets/media/` (misalnya `experience/riptek/krti`). Semua gambar di folder itu tampil otomatis sebagai thumbnail kecil di bawah deskripsi peran, urut menurut nama file; alt text dibaca dari `alt.json` di folder yang sama. Folder kosong berarti tanpa gambar dan tanpa placeholder. Peran ditampilkan sesuai urutan di berkas. `news` opsional berisi URL liputan kegiatan, tampil sebagai tautan "News coverage". `images` opsional. Satu pengalaman hanya muncul di satu kategori.
+Daftar objek dengan `category` bernilai `work`, `organization`, atau `volunteer`, lalu `org`, `logo` opsional (nama berkas di `src/assets/logos/orgs/`), `unit` opsional, `location` opsional, `start`, `end`, dan `roles`. Tiap role berisi `title`, `start` dan `end` opsional, `location` opsional (misalnya `Remote`, tampil di samping periode), `description` opsional (satu paragraf, dipakai Organization dan Volunteer), `bullets` opsional (dipakai Work), dan `media` opsional berisi folder gambar peran relatif terhadap `src/assets/media/` (misalnya `experience/riptek/krti`). Semua gambar di folder itu tampil otomatis sebagai thumbnail kecil di bawah deskripsi peran, urut menurut nama file; alt text dibaca dari `alt.json` di folder yang sama. Folder kosong berarti tanpa gambar dan tanpa placeholder. Peran ditampilkan sesuai urutan di berkas. `news` opsional berisi URL liputan kegiatan, tampil sebagai tautan "News coverage". `images` opsional. Satu pengalaman hanya muncul di satu kategori.
 
 Pemeriksaan konten memastikan OJK punya dua sampai tiga `bullets`, folder `media` tiap peran ada, dan setiap gambar di folder itu punya alt text di `alt.json`.
 
@@ -134,6 +134,7 @@ Navigasi beranda memakai anchor ke tiap section: Home, About, Experience, Projec
 - Semua gambar konten diproses saat build menjadi WebP atau AVIF dengan `width` dan `height` eksplisit. Metadata (EXIF, termasuk lokasi GPS) dibuang.
 - Gambar di bawah layar pertama memakai lazy loading. Gambar di layar pertama tidak ditunda.
 - Gambar penghargaan dan sertifikat tampil sebagai thumbnail di grid. Klik membuka versi besar (lebar maksimal 1600 px) lewat tautan biasa ke berkas gambar, tanpa pustaka lightbox.
+- Logo organisasi di Experience dan Education (`logo` opsional, berkas di `src/assets/logos/orgs/`) tampil di kotak 48 px berlatar terang; tanpa logo, kotak inisial.
 - Logo teknologi berupa SVG lokal di `src/assets/logos/`, hanya dari sumber yang lisensinya jelas, seperti Simple Icons (CC0) atau kit pers resmi. Bila tidak ada logo yang boleh dipakai, item ditampilkan sebagai teks.
 - Font di-host sendiri, hanya subset dan bobot yang dipakai, dengan `font-display: swap`.
 

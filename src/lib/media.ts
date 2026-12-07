@@ -19,6 +19,10 @@ const logoFiles = import.meta.glob<string>('/src/assets/logos/*.svg', {
   import: 'default',
 });
 
+const orgLogoFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/logos/orgs/*.{png,jpg,jpeg,webp}', {
+  eager: true,
+});
+
 const decorFiles = import.meta.glob<{ default: ImageMetadata }>('/src/assets/decor/*.{png,webp}', {
   eager: true,
 });
@@ -50,6 +54,11 @@ export function findLogo(fileName: string | undefined): string | undefined {
   if (!fileName) return undefined;
   const raw = logoFiles[`/src/assets/logos/${fileName}`];
   return raw?.replace(/<title>.*?<\/title>/, '').replace('<svg ', '<svg fill="currentColor" aria-hidden="true" focusable="false" ');
+}
+
+export function findOrgLogo(fileName: string | undefined): ImageMetadata | undefined {
+  if (!fileName) return undefined;
+  return orgLogoFiles[`/src/assets/logos/orgs/${fileName}`]?.default;
 }
 
 export function findDecor(fileName: string): ImageMetadata | undefined {

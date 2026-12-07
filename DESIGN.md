@@ -42,7 +42,7 @@ Palet ini berasal dari skala abu-abu netral yang dipakai polar.sh dalam mode gel
 | `--text-base` | `1rem` | teks isi |
 | `--text-md` | `1.125rem` | intro, ringkasan |
 | `--text-lg` | `1.375rem` | judul kartu |
-| `--text-xl` | `clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem)` | judul section (h2) |
+| `--text-xl` | `clamp(1.75rem, 1.2rem + 2.2vw, 2.75rem)` | judul section (h2), tanpa nomor urut di depannya |
 | `--text-display` | `clamp(2.75rem, 1.4rem + 6vw, 5.75rem)` | nama di hero (h1) |
 | `--tracking-display` | `-0.04em` | h1 |
 | `--tracking-heading` | `-0.025em` | h2, h3 |
@@ -113,7 +113,7 @@ Dua kolom di desktop: teks di kiri (7/12), robot di kanan (5/12). Label mono ber
 Kiri: foto profil rasio 4:5 (placeholder "Coming soon" sampai foto ada). Kanan: empat paragraf About, lalu subjudul Education dengan dua kartu berdampingan (institusi, program, periode mono, skor). Di ponsel foto di atas dengan lebar maksimal 280 px.
 
 ### Experience
-Gaya daftar LinkedIn. Tiga grup berurutan: Work, Organization, Volunteer. Di desktop judul grup ada di kolom kiri (3/12) dan entri di kanan (9/12). Tiap entri berisi kotak monogram huruf pertama, nama organisasi, unit dan lokasi, periode mono, lalu peran dalam garis waktu tipis vertikal dengan judul peran dan deskripsi. Di bawah 640 px monogram hanya sebaris dengan kepala entri, dan garis waktu peran memakai lebar penuh kartu. Bila ada `news`, tautan kecil "News coverage" tampil di bawah peran. Periode memakai bulan singkat (`Dec 2025`, `Feb 2025 – Dec 2025`). Foto tiap peran tampil sebagai deretan thumbnail kecil 4:3 (lebar 5rem, sudut kecil, garis tipis) di bawah deskripsi, membungkus ke baris berikutnya di ponsel; klik membuka gambar besar lewat tautan biasa.
+Gaya daftar LinkedIn. Tiga grup berurutan: Work, Organization, Volunteer. Di desktop judul grup ada di kolom kiri (3/12) dan entri di kanan (9/12). Tiap entri berisi logo organisasi di kotak 48 px bersudut sedikit membulat dengan latar terang (`--color-logo-bg`) supaya logo berwarna terlihat di tema gelap; organisasi tanpa logo memakai kotak inisial gelap berukuran sama, nama organisasi, unit dan lokasi, periode mono, lalu peran dalam garis waktu tipis vertikal dengan judul peran dan deskripsi. Di bawah 640 px monogram hanya sebaris dengan kepala entri, dan garis waktu peran memakai lebar penuh kartu. Bila ada `news`, tautan kecil "News coverage" tampil di bawah peran. Periode memakai bulan singkat (`Dec 2025`, `Feb 2025 – Dec 2025`). Foto tiap peran tampil sebagai thumbnail 4:3 (200–240 px di desktop, dua kolom di ponsel, sudut kecil, garis tipis) di bawah deskripsi; klik membuka gambar besar lewat tautan biasa.
 ```
 Work          | [F] Financial Services Authority (OJK)        July 2026
               |     Department ... · Central Jakarta
@@ -130,7 +130,7 @@ Kolom tunggal 48rem dengan galeri lebih lebar. Tautan kembali, h1 nama, ringkasa
 Grid kartu kategori: 3 kolom (≥1024), 2 (≥640), 1. Tiap item berupa chip dengan logo SVG monokrom abu-abu (berubah putih saat hover) dan nama. Konsep tanpa logo hanya teks.
 
 ### Awards & Achievements
-Grid 2 kolom di desktop. Kartu horizontal: thumbnail bukti 4:3 di kiri, teks di kanan (tanggal mono, judul, kegiatan, penyelenggara, deskripsi). Di ponsel thumbnail di atas. Thumbnail menuju gambar besar lewat tautan biasa. Gambar pertama tampil besar dengan caption kecil. Gambar lain tampil sebagai baris thumbnail 3 kolom dengan caption masing-masing.
+Grid 2 kolom di desktop. Kartu horizontal: thumbnail bukti 4:3 di kiri, teks di kanan (tanggal mono, judul, kegiatan, penyelenggara, deskripsi). Di ponsel thumbnail di atas. Thumbnail menuju gambar besar lewat tautan biasa. Gambar pertama tampil besar dengan caption kecil. Gambar lain tampil di bawah kartu selebar kartu sebagai thumbnail 4:3 (200–240 px di desktop, dua kolom di ponsel) dengan caption masing-masing.
 
 ### Courses & Certifications
 Grid 4 kolom (≥1024), 2 (≥640), 1. Kartu berisi gambar sertifikat rasio 1,414:1, nama, penerbit, tanggal mono, topik, dan tautan credential bila ada.

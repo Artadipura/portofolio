@@ -42,7 +42,8 @@
   "images": [
     {
       "src": "projects/eduremap/1.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
+      "alt": "EduRemap Streamlit app on the model evidence page, with comment and video counts and a table comparing baseline and candidate classifiers by precision, recall, and F1",
+      "caption": "Model evidence page of the EduRemap app"
     },
     {
       "src": "projects/eduremap/2.png",

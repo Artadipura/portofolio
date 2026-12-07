@@ -270,14 +270,15 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 
 Logo SVG dipakai bila ada sumber berlisensi jelas. Konsep tanpa logo ditampilkan sebagai teks.
 
-- Programming Languages: Python, Go, SQL `[[TODO: JavaScript dipakai di SiagaGula; tampilkan atau tidak]]`
+- Programming Languages: Python, Go, SQL, JavaScript
 - Machine Learning & AI: scikit-learn, PyTorch, Hugging Face Transformers, Gemini API, RAG, NLP, Computer Vision
 - Data & Database: Pandas, MySQL, Microsoft Excel (Pandas menunggu konfirmasi di stack proyek)
 - Backend & Deployment: FastAPI, Streamlit, Vercel
 - Development Tools: Git, GitHub
-- Design & Productivity: `[[TODO: misalnya Figma atau Adobe Photoshop (dipakai di KlikKlikDadi), atau hapus kategori ini]]`
+- Design & Productivity: Adobe Photoshop, Figma
 - Sumber: CV, stack proyek.
-- Status: kurang dua konfirmasi.
+- Logo: JavaScript dan Figma dari Simple Icons (CC0). Adobe Photoshop tampil sebagai teks karena tidak ada logo berlisensi jelas.
+- Status: lengkap.
 
 ---
 
@@ -339,11 +340,12 @@ Sumber: instruksi saya, 8 Desember 2026.
 | Aset | Lokasi | Status |
 |---|---|---|
 | Foto profil (tampil di About) | `src/assets/media/profile/` | ada |
-| Tangkapan layar 7 proyek, `1.png` dan `2.png` | `src/assets/media/projects/<slug>/` | `1.png` halaman depan demo (1280 px, 8 Desember 2026) ada untuk RansomwareIQ, CreditIntelligence, SiagaGula, PneumoVision, S-Box; `2.png` dan EduRemap, KRS Online belum |
+| Tangkapan layar 7 proyek, `1.png` dan `2.png` | `src/assets/media/projects/<slug>/` | `1.png` ada untuk tujuh proyek (lima dari demo live 1280 px; EduRemap dan KRS Online dari tangkapan saya); `2.png` belum |
 | Tangkapan layar 2 proyek OJK, data sudah diubah | `src/assets/media/projects/ojk-*/` | belum |
 | Gambar bukti 4 penghargaan | `src/assets/media/awards/<slug>/` | ada, 12 gambar dipakai |
 | Gambar 9 sertifikat | `src/assets/media/certifications/` | ada (dirender dari PDF) |
-| Foto tiap peran Experience | `src/assets/media/experience/<organisasi>/<peran>/` + `alt.json` | folder siap, foto belum |
+| Foto tiap peran Experience | `src/assets/media/experience/<organisasi>/<peran>/` + `alt.json` | 14 foto terpasang dengan alt; I-SECRET LARUT for Maba, RIPTEK Konsumsi, dan KlikKlikDadi belum ada foto. Dua foto ditahan di `referensi/ditahan/` (tidak di-commit): foto bersama siswa SD BIESA (wajah anak terlihat) dan formulir penilaian magang OJK (dokumen internal) |
+| Logo organisasi | `src/assets/logos/orgs/` | OJK, UNNES (Education dan BIESA), RIPTEK, I-SECRET ada; SMA Negeri 2 Kota Cirebon dan KlikKlikDadi memakai kotak inisial |
 | Logo SVG teknologi | `src/assets/logos/` | diambil agent dari sumber berlisensi jelas |
 | `cv.pdf` tanpa nomor telepon | `public/cv.pdf` | menyusul |
 | Referensi desain dan tautan | `referensi/` | ada: `robot.jpg`, `LINKS.md`, `TAUTAN.md` |

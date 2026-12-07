@@ -9,7 +9,7 @@ const skills = await getSkills();
 ---
 <section class="section" aria-labelledby="skills">
   <div class="container">
-    <SectionHeading id="skills" index="04" title="Skills & Technologies" />
+    <SectionHeading id="skills" title="Skills & Technologies" />
     <ul class="skills" role="list">
       {skills.map((group, index) => (
         <li class="card skill-group" data-reveal style={`--reveal-index: ${index % 3}`}>

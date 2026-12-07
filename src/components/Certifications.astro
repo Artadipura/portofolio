@@ -10,7 +10,7 @@ const certifications = await getCertifications();
 ---
 <section class="section" aria-labelledby="certifications">
   <div class="container">
-    <SectionHeading id="certifications" index="06" title="Courses & Certifications" />
+    <SectionHeading id="certifications" title="Courses & Certifications" />
     <ul class="certs" role="list">
       {certifications.map((cert, index) => (
         <li class="card cert" data-reveal style={`--reveal-index: ${index % 4}`}>

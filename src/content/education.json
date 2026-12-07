@@ -1,10 +1,15 @@
 [
   {
     "institution": "Universitas Negeri Semarang",
+    "logo": "unnes.jpg",
     "program": "Bachelor's degree, Informatics Engineering (Teknik Informatika)",
     "start": "2024-08",
     "end": null,
-    "score": { "type": "gpa", "value": "3.84", "scale": "4.00" },
+    "score": {
+      "type": "gpa",
+      "value": "3.84",
+      "scale": "4.00"
+    },
     "note": "5th semester"
   },
   {
@@ -12,7 +17,11 @@
     "program": "Natural Sciences (IPA)",
     "start": "2021-07",
     "end": "2024-05",
-    "score": { "type": "final_grade", "value": "89.61", "scale": "100" },
+    "score": {
+      "type": "final_grade",
+      "value": "89.61",
+      "scale": "100"
+    },
     "note": "[[TODO: pastikan ini rata-rata nilai ijazah atau rata-rata rapor, lalu sesuaikan labelnya]]"
   }
 ]

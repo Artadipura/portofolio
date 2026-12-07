@@ -77,9 +77,16 @@ Sebelum Fase 5:
   - `check-links`: 23 tautan, 8 ditandai gagal tapi bukan tautan rusak (Dicoding 403 untuk skrip, 200 dengan user-agent browser; Streamlit mengalihkan skrip ke login tapi terbuka di browser).
   - Salinan dokumen sebelum sesi ada di `/tmp/sebelum/sesi6/`.
 
+- Sesi 7 (8 Desember 2026):
+  - Skills: JavaScript ditambahkan ke Programming Languages; Design & Productivity berisi Adobe Photoshop (teks, tanpa logo berlisensi jelas) dan Figma. Logo JavaScript dan Figma dari Simple Icons v16.40.0, dicatat di `src/assets/logos/SOURCES.md`.
+  - Logo organisasi di Experience dan Education (field `logo` baru di kedua skema, komponen `OrgLogo`): kotak 48 px, sudut 8 px, latar terang `--color-logo-bg`. OJK dipotong ke lambangnya dan UNNES dibersihkan dari bingkai abu-abu supaya terbaca di 48 px; aslinya di `/tmp/sebelum/sesi7/orgs/`. SMA Negeri 2 Kota Cirebon dan KlikKlikDadi memakai kotak inisial.
+  - Thumbnail Experience dan Awards diperbesar: 200–240 px di desktop, dua kolom di ponsel, rasio 4:3. Thumbnail Awards pindah ke bawah kartu selebar kartu.
+  - Nomor di depan judul section dihapus.
+  - Foto Experience dari pemilik dipasang dengan `alt.json` (14 foto). Foto BIESA bersama siswa SD dan formulir penilaian magang OJK ditahan di `referensi/ditahan/` (diabaikan Git). Tangkapan EduRemap dan KRS Online dipasang sebagai `1.png`.
+
 ## Sedang dikerjakan
 
-- Menunggu foto kegiatan untuk folder Experience, tangkapan layar EduRemap, KRS Online, dua proyek OJK (data diubah), dan `2.png` tiap proyek.
+- Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek; logo SMA Negeri 2 Kota Cirebon bila ingin dipasang.
 - Push ke GitHub menunggu repo `Artadipura/portfolio` dibuat (GitHub CLI tidak terpasang).
 - Preview Vercel dari branch `dev`.
 

@@ -1,0 +1,50 @@
+---
+import { Image } from 'astro:assets';
+import { findOrgLogo } from '../lib/media';
+
+interface Props {
+  name: string;
+  logo?: string | undefined;
+}
+
+const { name, logo } = Astro.props;
+const asset = findOrgLogo(logo);
+const initial = name.trim().charAt(0).toUpperCase();
+---
+{asset ? (
+  <div class="org-logo org-logo--image">
+    <Image src={asset} alt={`${name} logo`} widths={[48, 96]} sizes="3rem" class="org-logo__img" />
+  </div>
+) : (
+  <div class="org-logo org-logo--initial" aria-hidden="true">{initial}</div>
+)}
+
+<style>
+  .org-logo {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: var(--logo-size);
+    height: var(--logo-size);
+    overflow: hidden;
+    border-radius: var(--radius-sm);
+  }
+
+  .org-logo--image {
+    padding: var(--space-1);
+    background: var(--color-logo-bg);
+  }
+
+  .org-logo--image :global(.org-logo__img) {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .org-logo--initial {
+    border: var(--hairline) solid var(--color-border-strong);
+    background: var(--color-surface-raised);
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-muted);
+  }
+</style>

@@ -9,21 +9,12 @@ const awards = await getAwards();
 ---
 <section class="section" aria-labelledby="awards">
   <div class="container">
-    <SectionHeading id="awards" index="05" title="Awards & Achievements" />
+    <SectionHeading id="awards" title="Awards & Achievements" />
     <ul class="awards" role="list">
       {awards.map((award, index) => (
         <li class="card award" data-reveal style={`--reveal-index: ${index % 2}`}>
           <div class="award__media">
             <MediaFrame image={award.images[0]} ratio="4 / 3" widths={[320, 480, 640]} sizes="(min-width: 1024px) 14rem, (min-width: 640px) 40vw, 90vw" zoomable />
-            {award.images.length > 1 && (
-              <ul class="award__thumbs" role="list">
-                {award.images.slice(1).map((image) => (
-                  <li>
-                    <MediaFrame image={image} ratio="4 / 3" widths={[160, 320]} sizes="(min-width: 640px) 7rem, 30vw" zoomable />
-                  </li>
-                ))}
-              </ul>
-            )}
           </div>
           <div class="award__body">
             <p class="mono subtle"><RichText value={formatMonth(award.date)} /></p>
@@ -33,6 +24,15 @@ const awards = await getAwards();
             {award.description && <p class="award__text muted"><RichText value={award.description} /></p>}
             {award.project && <a class="text-link award__project" href={`/projects/${award.project}/`}>Related project</a>}
           </div>
+          {award.images.length > 1 && (
+            <ul class="award__thumbs" role="list">
+              {award.images.slice(1).map((image) => (
+                <li>
+                  <MediaFrame image={image} ratio="4 / 3" widths={[240, 480]} sizes="(min-width: 640px) 15rem, 45vw" zoomable />
+                </li>
+              ))}
+            </ul>
+          )}
         </li>
       ))}
     </ul>
@@ -61,8 +61,9 @@ const awards = await getAwards();
 
   .award__thumbs {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: var(--space-2);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+    padding: 0 var(--space-2) var(--space-2);
   }
 
   .award__thumbs > li {
@@ -98,6 +99,11 @@ const awards = await getAwards();
   @media (min-width: 640px) {
     .award {
       grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    }
+
+    .award__thumbs {
+      grid-column: 1 / -1;
+      grid-template-columns: repeat(auto-fill, minmax(var(--thumb-min), var(--thumb-max)));
     }
   }
 

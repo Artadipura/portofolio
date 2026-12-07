@@ -30,7 +30,8 @@
   "images": [
     {
       "src": "projects/krs-online/1.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
+      "alt": "KRS Online lecturer view listing advised students with their study plan status, credit load, and GPA",
+      "caption": "Lecturer view of advised students"
     },
     {
       "src": "projects/krs-online/2.png",

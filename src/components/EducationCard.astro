@@ -1,10 +1,12 @@
 ---
 import RichText from './RichText.astro';
+import OrgLogo from './OrgLogo.astro';
 import { formatPeriod } from '../lib/text';
 
 interface Props {
   item: {
     institution: string;
+    logo?: string | undefined;
     program: string;
     start: string;
     end: string | null;
@@ -17,8 +19,13 @@ const scoreLabel = item.score.type === 'gpa' ? 'GPA' : 'Final grade';
 ---
 <article class="card education">
   <p class="mono subtle"><RichText value={formatPeriod(item.start, item.end)} /></p>
-  <h4>{item.institution}</h4>
-  <p class="muted">{item.program}</p>
+  <div class="education__head">
+    <OrgLogo name={item.institution} logo={item.logo} />
+    <div class="education__name">
+      <h4>{item.institution}</h4>
+      <p class="muted">{item.program}</p>
+    </div>
+  </div>
   <dl class="education__score">
     <dt class="mono subtle">{scoreLabel}</dt>
     <dd class="mono">{item.score.value}<span class="subtle">/{item.score.scale}</span></dd>
@@ -33,6 +40,18 @@ const scoreLabel = item.score.type === 'gpa' ? 'GPA' : 'Final grade';
     height: 100%;
     padding: var(--space-5);
     align-content: start;
+  }
+
+  .education__head {
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-start;
+  }
+
+  .education__name {
+    display: grid;
+    gap: var(--space-1);
+    min-width: 0;
   }
 
   h4 {

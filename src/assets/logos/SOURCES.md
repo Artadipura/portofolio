@@ -20,3 +20,18 @@ Merek tetap milik pemiliknya masing-masing. Logo hanya dipakai untuk menandai te
 | vercel.svg | Vercel |
 | git.svg | Git |
 | github.svg | GitHub |
+| javascript.svg | JavaScript (diambil 8 Desember 2026, sumber dan versi sama) |
+| figma.svg | Figma (diambil 8 Desember 2026, sumber dan versi sama) |
+
+Adobe Photoshop tidak tersedia di Simple Icons (Adobe meminta logonya dihapus), jadi ditampilkan sebagai teks tanpa logo.
+
+## Logo organisasi (`orgs/`)
+
+Disediakan oleh pemilik situs pada 8 Desember 2026, bukan diunduh agent. Dipakai hanya untuk menandai organisasi tempat pemilik situs bekerja, berorganisasi, atau belajar.
+
+| Berkas | Organisasi |
+|---|---|
+| orgs/ojk.jpg | Otoritas Jasa Keuangan (OJK) |
+| orgs/unnes.jpg | Universitas Negeri Semarang (Education dan BIESA) |
+| orgs/riptek.jpg | UKM RIPTEK UNNES |
+| orgs/isecret.jpg | I-SECRET ILKOM UNNES |

@@ -1,7 +1,7 @@
 [
   { "name": "Programming Languages", "items": [
     { "name": "Python", "logo": "python.svg" }, { "name": "Go", "logo": "go.svg" }, { "name": "SQL" },
-    { "name": "[[TODO: JavaScript dipakai di SiagaGula; tampilkan atau tidak]]" } ] },
+    { "name": "JavaScript", "logo": "javascript.svg" } ] },
   { "name": "Machine Learning & AI", "items": [
     { "name": "scikit-learn", "logo": "scikitlearn.svg" }, { "name": "PyTorch", "logo": "pytorch.svg" },
     { "name": "Hugging Face Transformers", "logo": "huggingface.svg" }, { "name": "Gemini API", "logo": "googlegemini.svg" },
@@ -13,5 +13,5 @@
   { "name": "Development Tools", "items": [
     { "name": "Git", "logo": "git.svg" }, { "name": "GitHub", "logo": "github.svg" } ] },
   { "name": "Design & Productivity", "items": [
-    { "name": "[[TODO: misalnya Figma atau aplikasi edit foto yang dipakai di KlikKlikDadi, atau hapus kategori ini]]" } ] }
+    { "name": "Adobe Photoshop" }, { "name": "Figma", "logo": "figma.svg" } ] }
 ]

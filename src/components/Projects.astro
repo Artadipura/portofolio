@@ -7,7 +7,7 @@ const projects = await getProjects();
 ---
 <section class="section" aria-labelledby="projects">
   <div class="container">
-    <SectionHeading id="projects" index="03" title="Projects" />
+    <SectionHeading id="projects" title="Projects" />
     <ul class="projects" role="list">
       {projects.map((project, index) => (
         <li data-reveal style={`--reveal-index: ${index % 3}`}><ProjectCard project={project} /></li>
