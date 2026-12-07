@@ -95,7 +95,7 @@ Sebelum Fase 5:
 ## Sedang dikerjakan
 
 - Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek; logo SMA Negeri 2 Kota Cirebon bila ingin dipasang.
-- Push ke GitHub menunggu repo `Artadipura/portfolio` dibuat (GitHub CLI tidak terpasang).
+- Branch `dev` sudah di-push ke https://github.com/Artadipura/portofolio (8 Desember 2026). Berikutnya: import repo di Vercel untuk preview.
 - Preview Vercel dari branch `dev`.
 
 ## Bug dan kendala
