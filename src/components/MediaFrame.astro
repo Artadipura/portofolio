@@ -1,5 +1,5 @@
 ---
-import { Image, getImage } from 'astro:assets';
+import { Image } from 'astro:assets';
 import { findMedia } from '../lib/media';
 import { hasTodo } from '../lib/text';
 
@@ -17,7 +17,8 @@ interface Props {
 const { image, ratio, sizes, widths, eager = false, zoomable = false, showCaption = true, class: className } = Astro.props;
 const asset = image ? findMedia(image.src) : undefined;
 const alt = image && !hasTodo(image.alt) ? image.alt : '';
-const large = asset && zoomable ? await getImage({ src: asset, width: Math.min(1600, asset.width), format: 'webp' }) : undefined;
+// The zoom link points at the original file so the large view keeps its full resolution.
+const large = asset && zoomable ? asset : undefined;
 const caption = asset && showCaption && image?.caption && !hasTodo(image.caption) ? image.caption : undefined;
 ---
 <figure class:list={['figure', className]}>

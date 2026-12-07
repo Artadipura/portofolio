@@ -13,7 +13,7 @@ const initial = name.trim().charAt(0).toUpperCase();
 ---
 {asset ? (
   <div class="org-logo org-logo--image">
-    <Image src={asset} alt={`${name} logo`} widths={[48, 96]} sizes="3rem" class="org-logo__img" />
+    <Image src={asset} alt={`${name} logo`} width={40} densities={[1, 2, 3]} format="png" class="org-logo__img" />
   </div>
 ) : (
   <div class="org-logo org-logo--initial" aria-hidden="true">{initial}</div>
@@ -30,15 +30,20 @@ const initial = name.trim().charAt(0).toUpperCase();
     border-radius: var(--radius-sm);
   }
 
+  /* A fixed-height block, not a grid cell, so the image's 100% height is the padded box and contain keeps the whole logo visible. */
   .org-logo--image {
+    display: block;
+    box-sizing: border-box;
     padding: var(--space-1);
     background: var(--color-logo-bg);
   }
 
   .org-logo--image :global(.org-logo__img) {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: contain;
+    object-position: center;
   }
 
   .org-logo--initial {

@@ -84,6 +84,12 @@ Sebelum Fase 5:
   - Nomor di depan judul section dihapus.
   - Foto Experience dari pemilik dipasang dengan `alt.json` (14 foto). Foto BIESA bersama siswa SD dan formulir penilaian magang OJK ditahan di `referensi/ditahan/` (diabaikan Git). Tangkapan EduRemap dan KRS Online dipasang sebagai `1.png`.
 
+- Sesi 7, lanjutan:
+  - Ukuran thumbnail Experience (5rem) dan Awards (3 kolom di kolom gambar) dikembalikan. Thumbnail peran dirender 80×60 px pada 1x/2x/3x, thumbnail Awards sampai 330 px untuk 3x. Klik di Experience, Awards, sertifikat, dan galeri proyek kini membuka berkas asli beresolusi penuh, bukan versi WebP 1600 px.
+  - Logo organisasi dibuat ulang dari file asli (hanya margin putih dan bingkai dipangkas, tanpa padding tertanam, JPEG kualitas 95 tanpa chroma subsampling) dan dirender PNG 40 px pada 1x/2x/3x. Kotak logo diubah dari grid menjadi block bertinggi tetap supaya `object-fit: contain` dengan padding seragam memuat seluruh logo; sebelumnya bagian bawah logo UNNES dan RIPTEK terpotong.
+  - Logo kecil: I-SECRET dan RIPTEK aslinya 200×200 px; setelah margin dipangkas isinya 126×132 dan 177×200 px.
+  - Foto presentasi SENANDIKA belum dipasang: `senandika-presentation.jpg` tidak ada. Di folder hanya ada `acara.jpg` (tangkapan Zoom dengan wajah dan nama peserta lain, diabaikan Git).
+
 ## Sedang dikerjakan
 
 - Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek; logo SMA Negeri 2 Kota Cirebon bila ingin dipasang.

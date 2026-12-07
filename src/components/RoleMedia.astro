@@ -1,5 +1,5 @@
 ---
-import { Image, getImage } from 'astro:assets';
+import { Image } from 'astro:assets';
 import { listFolderImages } from '../lib/media';
 
 interface Props {
@@ -8,20 +8,17 @@ interface Props {
 }
 
 const { folder, label } = Astro.props;
-const images = await Promise.all(
-  listFolderImages(folder).map(async (image, index) => ({
-    ...image,
-    alt: image.alt ?? `Photo ${index + 1} from ${label}`,
-    large: await getImage({ src: image.asset, width: Math.min(1600, image.asset.width), format: 'webp' }),
-  })),
-);
+const images = listFolderImages(folder).map((image, index) => ({
+  ...image,
+  alt: image.alt ?? `Photo ${index + 1} from ${label}`,
+}));
 ---
 {images.length > 0 && (
   <ul class="role-media" role="list">
     {images.map((image) => (
       <li>
-        <a class="role-media__link" href={image.large.src} aria-label={`Open larger image: ${image.alt}`}>
-          <Image src={image.asset} alt={image.alt} widths={[240, 480]} sizes="(min-width: 640px) 15rem, 45vw" loading="lazy" class="role-media__img" />
+        <a class="role-media__link" href={image.asset.src} aria-label={`Open larger image: ${image.alt}`}>
+          <Image src={image.asset} alt={image.alt} width={80} height={60} densities={[1, 2, 3]} quality={90} loading="lazy" class="role-media__img" />
         </a>
       </li>
     ))}
@@ -30,14 +27,15 @@ const images = await Promise.all(
 
 <style>
   .role-media {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: var(--space-2);
     margin-top: var(--space-2);
   }
 
   .role-media__link {
     display: block;
+    width: 5rem;
     aspect-ratio: 4 / 3;
     overflow: hidden;
     border: var(--hairline) solid var(--color-border);
@@ -55,12 +53,5 @@ const images = await Promise.all(
     width: 100%;
     height: 100%;
     object-fit: cover;
-  }
-
-  @media (min-width: 640px) {
-    .role-media {
-      grid-template-columns: repeat(auto-fill, minmax(var(--thumb-min), var(--thumb-max)));
-      gap: var(--space-3);
-    }
   }
 </style>

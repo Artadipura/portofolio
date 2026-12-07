@@ -133,7 +133,7 @@ Navigasi beranda memakai anchor ke tiap section: Home, About, Experience, Projec
 
 - Semua gambar konten diproses saat build menjadi WebP atau AVIF dengan `width` dan `height` eksplisit. Metadata (EXIF, termasuk lokasi GPS) dibuang.
 - Gambar di bawah layar pertama memakai lazy loading. Gambar di layar pertama tidak ditunda.
-- Gambar penghargaan dan sertifikat tampil sebagai thumbnail di grid. Klik membuka versi besar (lebar maksimal 1600 px) lewat tautan biasa ke berkas gambar, tanpa pustaka lightbox.
+- Gambar penghargaan dan sertifikat tampil sebagai thumbnail di grid. Thumbnail dirender untuk densitas 1x, 2x, dan 3x. Klik membuka berkas asli beresolusi penuh lewat tautan biasa, tanpa pustaka lightbox.
 - Logo organisasi di Experience dan Education (`logo` opsional, berkas di `src/assets/logos/orgs/`) tampil di kotak 48 px berlatar terang; tanpa logo, kotak inisial.
 - Logo teknologi berupa SVG lokal di `src/assets/logos/`, hanya dari sumber yang lisensinya jelas, seperti Simple Icons (CC0) atau kit pers resmi. Bila tidak ada logo yang boleh dipakai, item ditampilkan sebagai teks.
 - Font di-host sendiri, hanya subset dan bobot yang dipakai, dengan `font-display: swap`.
