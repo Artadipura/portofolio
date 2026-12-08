@@ -10,12 +10,13 @@ interface Props {
     program: string;
     start: string;
     end: string | null;
-    score: { type: 'gpa' | 'final_grade'; value: string; scale: string };
+    score: { type: 'gpa' | 'final_grade' | 'average_grade'; value: string; scale: string };
     note?: string | undefined;
   };
 }
 const { item } = Astro.props;
-const scoreLabel = item.score.type === 'gpa' ? 'GPA' : 'Final grade';
+const scoreLabels = { gpa: 'GPA', final_grade: 'Final grade', average_grade: 'Average grade' } as const;
+const scoreLabel = scoreLabels[item.score.type];
 ---
 <article class="card education">
   <p class="mono subtle"><RichText value={formatPeriod(item.start, item.end)} /></p>

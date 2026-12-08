@@ -3,7 +3,7 @@
     "slug": "pkm-gft-2026",
     "title": "3rd Place Overall and Gold Medal",
     "event": "PKM-GFT, AMLI 2026",
-    "organizer": "[[TODO: penyelenggara]]",
+    "organizer": "AMLI (Asosiasi MIPA LPTK Indonesia)",
     "date": "2026-11",
     "description": "Led the team that designed KAMPUNG LESTARI, an adaptive settlement concept based on zero resource loss that combines water resilience, a circular bio system, solar energy, and IoT and Digital Twin governance.",
     "images": [
@@ -28,7 +28,7 @@
     "slug": "dimas-ti-2026",
     "title": "Honorable Mention (3rd), Best Applied Analytics EduTech",
     "event": "DIMAS-TI AMLI 2026, Data Mining Division",
-    "organizer": "[[TODO: penyelenggara]]",
+    "organizer": "AMLI (Asosiasi MIPA LPTK Indonesia)",
     "date": "2026-11",
     "description": "Led the team that built EduRemap, combining text mining (IndoBERT and LaBSE) with four-tier diagnostic assessment to help teachers map student learning difficulties in limits of functions.",
     "project": "eduremap",
@@ -49,10 +49,9 @@
     "slug": "alec-2026",
     "title": "3rd Place (Bronze Medal)",
     "event": "AMPHI Law Essay Competition Vol. 3, national level",
-    "organizer": "[[TODO: penyelenggara]]",
+    "organizer": "AMPHI (Asosiasi Mahasiswa Peneliti Hukum Indonesia)",
     "date": "2026-10",
     "honors": [
-      "3rd Place (Bronze Medal)",
       "Best Team",
       "Best Policy Recommendation",
       "Best Poster",
@@ -96,7 +95,7 @@
     "slug": "senandika-2026",
     "title": "Presenter and First Author",
     "event": "3rd SENANDIKA National Seminar & Call for Papers",
-    "organizer": "[[TODO: penyelenggara]]",
+    "organizer": "Public Administration Study Program, Faculty of Social and Political Sciences, Universitas Sultan Ageng Tirtayasa",
     "date": "2026-10",
     "description": "Presented \"KAMPUNG LESTARI: An Integrated Adaptive Settlement Concept Based on Zero Resource Loss to Support Golden Indonesia 2045\".",
     "images": [

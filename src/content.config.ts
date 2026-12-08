@@ -56,7 +56,7 @@ const education = defineCollection({
     start: month,
     end: month.nullable(),
     score: z.object({
-      type: z.enum(['gpa', 'final_grade']),
+      type: z.enum(['gpa', 'final_grade', 'average_grade']),
       value: z.string(),
       scale: z.string(),
     }),
