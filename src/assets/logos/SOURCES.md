@@ -35,3 +35,4 @@ Disediakan oleh pemilik situs pada 8 Desember 2026, bukan diunduh agent. Dipakai
 | orgs/unnes.jpg | Universitas Negeri Semarang (Education dan BIESA) |
 | orgs/riptek.jpg | UKM RIPTEK UNNES |
 | orgs/isecret.jpg | I-SECRET ILKOM UNNES |
+| orgs/sman2-cirebon.png | SMA Negeri 2 Kota Cirebon (disediakan pemilik situs pada 8 Desember 2026 sebagai `SMA 2 CRB.png`, 1308 x 1600 px, lalu diganti namanya) |
