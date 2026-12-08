@@ -55,7 +55,8 @@ for (const [src, count] of counts) if (count > 1) errors.push(`Image ${src} is r
 for (const file of files.filter((name) => name.startsWith('projects/'))) {
   const project = data[file];
   if (project.confidential && (project.links?.repo || project.links?.live)) errors.push(`${file}: confidential project has links`);
-  if ((project.images ?? []).length < 2) errors.push(`${file}: needs at least two images`);
+  // Second images are hidden until they exist; confidential projects fall back to a generated cover.
+  if (!project.confidential && (project.images ?? []).length < 1) errors.push(`${file}: needs a main image`);
 }
 
 for (const entry of data['experience.json']) {
