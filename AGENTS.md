@@ -25,7 +25,7 @@ Dibaca di awal setiap sesi, bersama PRD.md, ARCHITECTURE.md, ARCHITECTURE-ESSENT
 - Semua teks, angka, tanggal, peran, dan penghargaan hanya dari CONTENT.md. Jangan menambah atau membulatkan apa pun. Bila perlu informasi baru, tanyakan.
 - Wording yang sudah dikunci tidak boleh dilunakkan atau dilebih-lebihkan. S-Box tidak boleh disebut lebih kuat dari AES. RansomwareIQ tidak boleh disebut akurasi 100%. SiagaGula dan PneumoVision tidak boleh disebut mendiagnosis.
 - Setiap angka evaluasi disertai konteksnya (jumlah data uji atau dataset).
-- Proyek OJK: tangkapan layar hanya dengan data yang sudah diubah, tanpa nama perusahaan atau angka asli. Dashboard Financial Highlight tanpa tautan apa pun. Aplikasi rekap laporan boleh menautkan repo publiknya (`laporan-otomatis`), yang sudah diperiksa bersih dari laporan asli, nama perusahaan, dan jalur internal. Setiap perubahan repo itu diperiksa ulang sebelum tautannya dipertahankan.
+- Proyek OJK: tangkapan layar hanya dengan data yang sudah diubah, tanpa nama perusahaan atau angka asli. Kedua proyek OJK (aplikasi rekap laporan dan dashboard Financial Highlight) bersifat confidential dan tanpa tautan apa pun: tanpa repo, tanpa demo. Repo `laporan-otomatis` sudah private dan tidak boleh ditautkan.
 - Jangan menyalin teks, merek, atau gambar dari situs referensi.
 
 ## Aturan gambar

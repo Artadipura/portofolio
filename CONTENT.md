@@ -2,7 +2,7 @@
 
 Seluruh isi situs dalam bahasa Inggris, disusun per section. Catatan untuk agent ditulis dalam bahasa Indonesia. Isi ini disalin ke `src/content/` tanpa mengubah klaim, angka, atau tanggal.
 
-Sumber: CV (Desember 2026), profil LinkedIn (PDF, 7 Desember 2026), README repo proyek, dan keputusan saya. `[[TODO: ...]]` berarti informasi belum ada dan tidak boleh diisi tebakan.
+Sumber: CV (Desember 2026), profil LinkedIn (PDF, 7 Desember 2026), README repo proyek, dan keputusan saya. `[[TODO: ...]]` berarti informasi belum ada dan tidak boleh diisi tebakan. Di situs, data yang belum ada disembunyikan, bukan ditampilkan sebagai "Coming soon". Pengecualian: penyelenggara, periode, dan gambar utama proyek. Gambar kedua proyek yang belum ada juga disembunyikan.
 
 Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
 
@@ -47,9 +47,9 @@ Status: **lengkap** berarti siap tayang. **Kurang** diikuti hal yang belum ada.
 
 - Program: Natural Sciences (IPA)
 - Period: July 2021 to May 2024
-- Final grade: 89.61/100 `[[TODO: pastikan ini rata-rata nilai ijazah atau rata-rata rapor, lalu sesuaikan labelnya]]`
+- Average grade: 89.61/100
 - Sumber: CV.
-- Status: kurang konfirmasi label nilai.
+- Status: lengkap.
 
 ---
 
@@ -162,11 +162,12 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Problem: A lender needs to know how likely a borrower is to default, and that probability is only useful if it can be trusted.
 - Role: Solo project
 - Contribution: Trained a Random Forest model on 28,000+ records, calibrated its probabilities, and served it through an API and a web interface.
-- Stack: Python, scikit-learn, FastAPI `[[TODO: Pandas dipakai atau tidak]]`
-- Results: Brier score improved from 0.1215 to 0.0922 after calibration (lower is better). `[[TODO: jumlah data uji tempat Brier score diukur]]`
-- Limits: Trained on a single dataset `[[TODO: nama dataset]]`. A modelling project, not a production credit-scoring system.
+- Stack: Python, scikit-learn, FastAPI, Pandas
+- Results: Brier score 0.12152 → 0.09217, before and after isotonic calibration, 5-fold cross-validation on the training set (25,927 rows); lower is better. Brier score on the test set 0.0901, calibrated model on 6,482 held-out rows; lower is better. Sumber: `model/model_metadata.json` baris 20–23, 52–53, 62 di repo credit-intelligence.
+- Limits: Trained on a single dataset, the Credit Risk Dataset from Kaggle (README baris 84). A modelling project, not a production credit-scoring system.
 - Links: repo https://github.com/Artadipura/credit-intelligence, live https://credit-intelligence-beta.vercel.app
-- Status: kurang nama dataset dan tangkapan layar.
+- Status: kurang `2.png` (disembunyikan sampai ada).
+- Catatan: Contribution menyebut "28,000+ records", sedangkan repo mencatat 32,409 baris setelah dibersihkan, 25,927 untuk latih dan 6,482 untuk uji. `[[TODO: konfirmasi angka 28,000+]]`
 
 ### 3. eduremap
 
@@ -174,14 +175,14 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Period: November 2026
 - Summary: Finding what holds students back, from thousands of YouTube comments.
 - Problem: Lesson videos collect many comments, but most are noise, and the few that show where students struggle are hard to find.
-- Role: Team lead `[[TODO: jumlah anggota tim]]`
+- Role: Team lead
 - Contribution: Led the team from problem definition to the final application. The system separates meaningful comments from noise, then maps the type of learning barrier, using 4,071 comments from 30 YouTube lessons on limits of functions. Delivered as a Streamlit app for teachers.
-- Stack: Python, IndoBERT, LaBSE, scikit-learn, Streamlit `[[TODO: Pandas dipakai atau tidak]]`
-- Results: Stage 1 macro-F1 0.958. Stage 2 macro-F1 0.764 on the test set (cross-validation 0.709). `[[TODO: jumlah komentar di data uji, dan pastikan tahap 1 juga diukur di data uji]]`
+- Stack: Python, IndoBERT, LaBSE, scikit-learn, Streamlit, Pandas
+- Results: Stage 1 macro-F1 0.958, test set of 634 comments from 5 held-out videos. Stage 2 macro-F1 0.764, test set of 72 comments (cross-validation 0.709). Sumber: README baris 4, 17–18, 127; `results/metrics.json` baris 291–310; `results/analisis_uji_final.json` baris 4, 12, 45.
 - Limits: Stage 2 is harder because the barrier types overlap, so its scores are lower.
 - Badge: lihat Awards, DIMAS-TI AMLI 2026.
 - Links: repo https://github.com/Artadipura/EduRemap. Tanpa demo.
-- Status: kurang jumlah anggota dan tangkapan layar. `[[TODO: cocokkan angka tahap 2 dengan makalah]]`
+- Status: kurang `2.png` (disembunyikan sampai ada). Jumlah anggota tim tidak ditampilkan.
 
 ### 4. siagagula
 
@@ -191,7 +192,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Problem: Many people at risk of diabetes never get tested, and most risk tools ask for lab values people do not have at home.
 - Role: Solo project
 - Contribution: Trained a logistic regression model on 6,816 adults from the NHANES survey and built a web app that returns a risk estimate, the factors behind it, and lifestyle suggestions.
-- Stack: Python, scikit-learn, FastAPI, JavaScript `[[TODO: Pandas dipakai atau tidak]]`
+- Stack: Python, scikit-learn, FastAPI, JavaScript, Pandas
 - Results: ROC-AUC 0.725 on 1,364 held-out adults.
 - Limits: A screening aid that estimates risk, not a diagnosis. Moderate performance is expected with a few self-reported inputs.
 - Links: repo https://github.com/Artadipura/deteksi-dini-diabetes, live https://deteksi-dini-diabetes1.vercel.app
@@ -206,10 +207,10 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Role: Solo project
 - Contribution: Fine-tuned a pretrained ResNet18 on the Kermany pediatric chest X-ray dataset in PyTorch and built a web app where a user uploads an X-ray and sees the prediction.
 - Stack: Python, PyTorch, FastAPI
-- Results: `[[TODO: recall, akurasi, atau AUC pada data uji dari notebook]]`
+- Results: ROC-AUC 0.967, sensitivity (recall) 98%, specificity 78%, on 624 held-out test images, shipped model (v2). Sumber: README baris 23; `api/artefacts/evaluation.csv` baris 3 (tn 183, fp 51, fn 8, tp 382).
 - Limits: Trained on children's X-rays from one dataset, so it is not meant for adults or other hospitals. A screening demo, not a diagnostic tool.
 - Links: repo https://github.com/Artadipura/pneumovision, live https://pneumovision-seven.vercel.app
-- Status: kurang metrik dan tangkapan layar.
+- Status: kurang `2.png` (disembunyikan sampai ada).
 
 ### 6. s-box
 
@@ -220,7 +221,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Role: Team of 4. I built the interactive Streamlit application.
 - Contribution: Built the app that applies the optimized S-box to AES-128 image encryption and shows the security metrics.
 - Stack: Python, Streamlit
-- Results: Nonlinearity 104 (standard AES: 112). Differential uniformity 8 (standard AES: 4). Encrypted image entropy about 7.999. NPCR about 99.6%. `[[TODO: gambar uji yang dipakai untuk entropy dan NPCR, misalnya nama dan ukurannya]]`
+- Results: Nonlinearity 104 (standard AES: 112). Differential uniformity 8 (standard AES: 4). Encrypted image entropy about 7.999. NPCR about 99.6%. Both across 9 test images: astronaut, chelsea, coffee, and mandril_color in color and grayscale, plus cameraman in grayscale. Sumber: `hasil_sbox/sbox_hasil.json` mulai baris 742 (`uji_citra`, S-box SA-hibrid: entropi 7.998566–7.999363, NPCR 99.59844–99.631929%).
 - Limits: The S-box does not beat the standard AES S-box. Its value is the optimization approach and image encryption statistics comparable to standard AES.
 - Links: repo https://github.com/Artadipura/kriptografi-sbox, live https://kriptografi-sbox.streamlit.app
 - Status: kurang tangkapan layar.
@@ -241,21 +242,21 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 
 ### 8. ojk-report-automation
 
-- Name: `[[TODO: nama final, usulan: Crypto Report Consolidator]]`
+- Name: Automated Crypto Daily Report Recapitulation Tool
 - Period: July 2026
 - Summary: A desktop application that consolidates daily reports from crypto asset companies into one standardized recap.
 - Problem: The daily recap of reports from crypto companies was done by hand, from many Excel files and ZIP archives.
-- Role: Data Analyst Intern at OJK `[[TODO: dikerjakan sendiri atau bersama tim]]`
+- Role: Data Analyst Intern at OJK
 - Contribution: Built the application from scratch. It replaced the manual workflow and is used by staff in the unit.
-- Stack: Python `[[TODO: Pandas dipakai atau tidak]]` `[[TODO: library lain yang dipakai, misalnya openpyxl, Tkinter]]`
+- Stack: Python, Pandas
 - Confidential: true. Tanpa repo dan demo (repo dijadikan private pada 8 Desember 2026).
 - Catatan di bawah judul halaman detail (kedua proyek OJK): "This project was built during my internship at OJK. The code and original data are confidential; screenshots use altered data."
-- Images: tangkapan layar dengan data yang sudah diubah, tanpa nama perusahaan asli.
-- Status: kurang nama, stack, peran, dan tangkapan layar.
+- Images: tangkapan layar dengan data yang sudah diubah, tanpa nama perusahaan asli. Selama belum ada, kartu dan halaman detail memakai sampul dari kode: logo OJK, ikon gembok, dan tulisan "Confidential" (teks alt: "OJK logo with a lock and the word Confidential").
+- Status: kurang tangkapan layar (sampul dipakai sementara).
 
 ### 9. ojk-financial-highlight
 
-- Name: Financial Highlight Dashboard
+- Name: Financial Highlight Executive Dashboard
 - Period: July 2026
 - Summary: An Excel dashboard that summarizes the financial condition, trends, and key indicators of crypto companies for supervision.
 - Problem: Supervisors needed a quick view of each company's financial condition without opening every report.
@@ -263,8 +264,8 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Contribution: Designed and built the dashboard.
 - Stack: Microsoft Excel
 - Confidential: true. Tanpa repo dan demo. Data di tangkapan layar sudah diubah.
-- Catatan di bawah judul halaman detail: sama dengan proyek 8.
-- Status: kurang tangkapan layar.
+- Catatan di bawah judul halaman detail dan sampul sementara: sama dengan proyek 8.
+- Status: kurang tangkapan layar (sampul dipakai sementara).
 
 ---
 
@@ -288,10 +289,10 @@ Logo SVG dipakai bila ada sumber berlisensi jelas. Konsep tanpa logo ditampilkan
 
 Hanya prestasi dan penghargaan: PKM-GFT, DIMAS-TI, ALEC, SENANDIKA. Coding Camp 3.0 Intermediate Awardee cukup disebut di About. Gambar di `src/assets/media/awards/<slug>/`.
 
-1. **pkm-gft-2026**: 3rd Place Overall and Gold Medal, PKM-GFT, AMLI 2026 (November 2026). Led the team that designed KAMPUNG LESTARI, an adaptive settlement concept based on zero resource loss that combines water resilience, a circular bio system, solar energy, and IoT and Digital Twin governance. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
-2. **dimas-ti-2026**: Honorable Mention (3rd), Best Applied Analytics EduTech, DIMAS-TI AMLI 2026, Data Mining Division (November 2026). Led the team that built EduRemap, combining text mining (IndoBERT and LaBSE) with four-tier diagnostic assessment to help teachers map student learning difficulties in limits of functions. Organizer: `[[TODO: penyelenggara]]`. Proyek terkait: eduremap. Status: kurang penyelenggara.
-3. **alec-2026**: 3rd Place (Bronze Medal), AMPHI Law Essay Competition Vol. 3, national level (October 2026). Penghargaan (daftar terpisah): 3rd Place (Bronze Medal), Best Team, Best Policy Recommendation, Best Poster, Favorite Poster. TRACE TO PROVE: a blockchain-based digital forensics standard that turns crypto asset traces into valid evidence for money laundering cases, using a TRACE, LINK, ATTRIBUTE, PROVE workflow. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
-4. **senandika-2026**: Presenter and First Author, 3rd SENANDIKA National Seminar & Call for Papers (October 2026). Presented "KAMPUNG LESTARI: An Integrated Adaptive Settlement Concept Based on Zero Resource Loss to Support Golden Indonesia 2045". Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
+1. **pkm-gft-2026**: 3rd Place Overall and Gold Medal, PKM-GFT, AMLI 2026 (November 2026). Led the team that designed KAMPUNG LESTARI, an adaptive settlement concept based on zero resource loss that combines water resilience, a circular bio system, solar energy, and IoT and Digital Twin governance. Organizer: AMLI (Asosiasi MIPA LPTK Indonesia). Status: lengkap.
+2. **dimas-ti-2026**: Honorable Mention (3rd), Best Applied Analytics EduTech, DIMAS-TI AMLI 2026, Data Mining Division (November 2026). Led the team that built EduRemap, combining text mining (IndoBERT and LaBSE) with four-tier diagnostic assessment to help teachers map student learning difficulties in limits of functions. Organizer: AMLI (Asosiasi MIPA LPTK Indonesia). Proyek terkait: eduremap. Status: lengkap.
+3. **alec-2026**: 3rd Place (Bronze Medal), AMPHI Law Essay Competition Vol. 3, national level (October 2026). Penghargaan lain (daftar chip; 3rd Place sudah jadi judul): Best Team, Best Policy Recommendation, Best Poster, Favorite Poster. TRACE TO PROVE: a blockchain-based digital forensics standard that turns crypto asset traces into valid evidence for money laundering cases, using a TRACE, LINK, ATTRIBUTE, PROVE workflow. Organizer: AMPHI (Asosiasi Mahasiswa Peneliti Hukum Indonesia). Status: lengkap.
+4. **senandika-2026**: Presenter and First Author, 3rd SENANDIKA National Seminar & Call for Papers (October 2026). Presented "KAMPUNG LESTARI: An Integrated Adaptive Settlement Concept Based on Zero Resource Loss to Support Golden Indonesia 2045". Organizer: Public Administration Study Program, Faculty of Social and Political Sciences, Universitas Sultan Ageng Tirtayasa. Status: lengkap.
 
 `[[TODO: penghargaan lain yang belum tercatat]]`
 
@@ -342,8 +343,8 @@ Sumber: instruksi saya, 8 Desember 2026.
 | Aset | Lokasi | Status |
 |---|---|---|
 | Foto profil (tampil di About) | `src/assets/media/profile/` | ada |
-| Tangkapan layar 7 proyek, `1.png` dan `2.png` | `src/assets/media/projects/<slug>/` | `1.png` ada untuk tujuh proyek (lima dari demo live 1280 px; EduRemap dan KRS Online dari tangkapan saya); `2.png` belum |
-| Tangkapan layar 2 proyek OJK, data sudah diubah | `src/assets/media/projects/ojk-*/` | belum |
+| Tangkapan layar 7 proyek, `1.png` dan `2.png` | `src/assets/media/projects/<slug>/` | `1.png` ada untuk tujuh proyek (lima dari demo live 1280 px; EduRemap dan KRS Online dari tangkapan saya); `2.png` belum, disembunyikan sampai ada |
+| Tangkapan layar 2 proyek OJK, data sudah diubah | `src/assets/media/projects/ojk-*/` | belum; sementara memakai sampul dari kode |
 | Gambar bukti 4 penghargaan | `src/assets/media/awards/<slug>/` | ada, 13 gambar dipakai (SENANDIKA: foto presentasi lalu sertifikat) |
 | Gambar 9 sertifikat | `src/assets/media/certifications/` | ada (dirender dari PDF) |
 | Foto tiap peran Experience | `src/assets/media/experience/<organisasi>/<peran>/` + `alt.json` | 14 foto terpasang dengan alt; I-SECRET LARUT for Maba, RIPTEK Konsumsi, dan KlikKlikDadi belum ada foto. Dua foto ditahan di `referensi/ditahan/` (tidak di-commit): foto bersama siswa SD BIESA (wajah anak terlihat) dan formulir penilaian magang OJK (dokumen internal) |
@@ -373,9 +374,7 @@ Sumber: instruksi saya, 8 Desember 2026.
 
 ## 15. Pertanyaan yang perlu saya jawab
 
-1. Nama final proyek rekap OJK dan library yang dipakai.
-2. Penyelenggara PKM-GFT, DIMAS-TI, ALEC, dan SENANDIKA persis sesuai sertifikat.
-3. Konteks angka evaluasi yang belum lengkap: data uji CreditIntelligence dan EduRemap, gambar uji S-Box.
-4. Pandas: dipakai di proyek mana.
+1. CreditIntelligence: angka "28,000+ records" di Contribution tidak sama dengan repo (32,409 baris bersih; 25,927 latih, 6,482 uji).
+2. Jumlah anggota tim EduRemap (sementara tidak ditampilkan).
 
 Keputusan: SENANDIKA tetap di Awards. Peer Mentor OOP Java tidak ditampilkan.
