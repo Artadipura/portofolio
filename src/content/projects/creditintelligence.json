@@ -13,17 +13,22 @@
     "Python",
     "scikit-learn",
     "FastAPI",
-    "[[TODO: Pandas dipakai atau tidak]]"
+    "Pandas"
   ],
   "results": [
     {
       "label": "Brier score",
-      "value": "0.1215 → 0.0922",
-      "note": "Before and after calibration (lower is better). [[TODO: jumlah data uji tempat Brier score diukur]]"
+      "value": "0.12152 → 0.09217",
+      "note": "Before and after isotonic calibration, 5-fold cross-validation on the training set (25,927 rows). Lower is better."
+    },
+    {
+      "label": "Brier score, test set",
+      "value": "0.0901",
+      "note": "Calibrated model on 6,482 held-out rows. Lower is better."
     }
   ],
   "limits": [
-    "Trained on a single dataset [[TODO: nama dataset]].",
+    "Trained on a single dataset, the Credit Risk Dataset from Kaggle.",
     "A modelling project, not a production credit-scoring system."
   ],
   "links": {
@@ -37,10 +42,6 @@
       "src": "projects/creditintelligence/1.png",
       "alt": "CreditIntelligence home page with the headline about checking default risk before a loan is processed, and buttons to start a risk check or read the limitations",
       "caption": "Home page of the live demo"
-    },
-    {
-      "src": "projects/creditintelligence/2.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
     }
   ]
 }

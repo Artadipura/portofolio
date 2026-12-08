@@ -14,7 +14,7 @@
     "scikit-learn",
     "FastAPI",
     "JavaScript",
-    "[[TODO: Pandas dipakai atau tidak]]"
+    "Pandas"
   ],
   "results": [
     {
@@ -38,10 +38,6 @@
       "src": "projects/siagagula/1.png",
       "alt": "SiagaGula home page asking how likely your blood sugar is already high, over an illustration of a red blood drop and a glucose meter",
       "caption": "Home page of the live demo"
-    },
-    {
-      "src": "projects/siagagula/2.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
     }
   ]
 }

@@ -27,12 +27,12 @@
     {
       "label": "Encrypted image entropy",
       "value": "about 7.999",
-      "note": "[[TODO: gambar uji yang dipakai untuk entropy dan NPCR]]"
+      "note": "Across 9 test images: astronaut, chelsea, coffee, and mandril_color in color and grayscale, plus cameraman in grayscale."
     },
     {
       "label": "NPCR",
       "value": "about 99.6%",
-      "note": "[[TODO: gambar uji yang dipakai untuk entropy dan NPCR]]"
+      "note": "Across 9 test images: astronaut, chelsea, coffee, and mandril_color in color and grayscale, plus cameraman in grayscale."
     }
   ],
   "limits": [
@@ -50,10 +50,6 @@
       "src": "projects/s-box/1.png",
       "alt": "S-Box Streamlit app on the S-box evaluation tab, with a table comparing nonlinearity, SAC, and other criteria against the standard AES S-box",
       "caption": "S-box evaluation tab of the live app"
-    },
-    {
-      "src": "projects/s-box/2.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
     }
   ]
 }

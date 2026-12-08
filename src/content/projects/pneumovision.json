@@ -16,8 +16,19 @@
   ],
   "results": [
     {
-      "label": "[[TODO: nama metrik]]",
-      "value": "[[TODO: recall, akurasi, atau AUC pada data uji dari notebook]]"
+      "label": "ROC-AUC",
+      "value": "0.967",
+      "note": "624 held-out test images, shipped model (v2)"
+    },
+    {
+      "label": "Sensitivity (recall)",
+      "value": "98%",
+      "note": "624 held-out test images, shipped model (v2)"
+    },
+    {
+      "label": "Specificity",
+      "value": "78%",
+      "note": "624 held-out test images, shipped model (v2)"
     }
   ],
   "limits": [
@@ -35,10 +46,6 @@
       "src": "projects/pneumovision/1.png",
       "alt": "PneumoVision home page describing a research demo that groups pneumonia risk from children's chest X-rays, next to a lung illustration",
       "caption": "Home page of the live demo"
-    },
-    {
-      "src": "projects/pneumovision/2.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
     }
   ]
 }
