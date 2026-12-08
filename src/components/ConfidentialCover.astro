@@ -1,0 +1,80 @@
+---
+import { Image } from 'astro:assets';
+import Icon from './Icon.astro';
+import { findOrgLogo } from '../lib/media';
+
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+const logo = findOrgLogo('ojk.jpg');
+---
+<figure class:list={['figure', 'cover', className]}>
+  <div class="cover__frame" role="img" aria-label="OJK logo with a lock and the word Confidential">
+    {logo && (
+      <span class="cover__logo">
+        <Image src={logo} alt="" width={72} densities={[1, 2, 3]} format="png" class="cover__logo-img" />
+      </span>
+    )}
+    <span class="cover__label" aria-hidden="true">
+      <Icon name="lock" class="cover__icon" />
+      Confidential
+    </span>
+  </div>
+</figure>
+
+<style>
+  .cover {
+    display: grid;
+    min-width: 0;
+  }
+
+  .cover__frame {
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: var(--space-4);
+    aspect-ratio: 16 / 10;
+    border: var(--hairline) solid var(--color-border);
+    border-radius: var(--radius-md);
+    background:
+      repeating-linear-gradient(135deg, var(--color-hatch) 0 1px, transparent 1px 12px),
+      var(--color-surface-raised);
+  }
+
+  /* Same treatment as the organization logos: contained on a light tile with even padding. */
+  .cover__logo {
+    display: block;
+    box-sizing: border-box;
+    width: calc(var(--logo-size) * 1.5);
+    height: calc(var(--logo-size) * 1.5);
+    padding: var(--space-2);
+    border-radius: var(--radius-sm);
+    background: var(--color-logo-bg);
+  }
+
+  .cover__logo :global(.cover__logo-img) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+
+  .cover__label {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-1) var(--space-3);
+    border: var(--hairline) solid var(--color-border-strong);
+    border-radius: var(--radius-full);
+    background: var(--color-surface);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    color: var(--color-text);
+  }
+
+  .cover__label :global(.cover__icon) {
+    width: 0.85rem;
+    height: 0.85rem;
+  }
+</style>

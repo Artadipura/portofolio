@@ -6,6 +6,7 @@ import RichText from '../../components/RichText.astro';
 import ProjectLinks from '../../components/ProjectLinks.astro';
 import Icon from '../../components/Icon.astro';
 import ConfidentialBadge from '../../components/ConfidentialBadge.astro';
+import ConfidentialCover from '../../components/ConfidentialCover.astro';
 import { getProjects, getSite, type Project } from '../../lib/content';
 import { formatPeriod, plainText } from '../../lib/text';
 
@@ -50,11 +51,13 @@ const name = plainText(project.name, 'Project');
       </header>
 
       <ul class="detail__gallery" role="list" data-reveal>
-        {project.images.map((image, index) => (
+        {project.images.length > 0 ? project.images.map((image, index) => (
           <li>
             <MediaFrame image={image} ratio="16 / 10" widths={[480, 720, 960, 1200]} sizes="(min-width: 1024px) 34rem, 92vw" eager={index === 0} />
           </li>
-        ))}
+        )) : (
+          <li>{project.confidential ? <ConfidentialCover /> : <MediaFrame ratio="16 / 10" widths={[480]} sizes="92vw" />}</li>
+        )}
       </ul>
 
       <div class="detail__sections">

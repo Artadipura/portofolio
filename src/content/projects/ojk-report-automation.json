@@ -1,32 +1,22 @@
 {
-  "name": "[[TODO: nama final, usulan: Crypto Report Consolidator]]",
+  "name": "Automated Crypto Daily Report Recapitulation Tool",
   "order": 8,
   "start": "2026-07",
   "end": "2026-07",
   "summary": "A desktop application that consolidates daily reports from crypto asset companies into one standardized recap.",
   "problem": "The daily recap of reports from crypto companies was done by hand, from many Excel files and ZIP archives.",
-  "role": "Data Analyst Intern at OJK [[TODO: dikerjakan sendiri atau bersama tim]]",
+  "role": "Data Analyst Intern at OJK",
   "contribution": [
     "Built the application from scratch. It replaced the manual workflow and is used by staff in the unit."
   ],
   "stack": [
     "Python",
-    "[[TODO: Pandas dipakai atau tidak]]",
-    "[[TODO: library lain yang dipakai, misalnya openpyxl, Tkinter]]"
+    "Pandas"
   ],
   "confidential": true,
   "results": [],
   "limits": [],
   "badge": null,
   "links": {},
-  "images": [
-    {
-      "src": "projects/ojk-report-automation/1.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
-    },
-    {
-      "src": "projects/ojk-report-automation/2.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
-    }
-  ]
+  "images": []
 }

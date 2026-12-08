@@ -4,6 +4,7 @@ import RichText from './RichText.astro';
 import ProjectLinks from './ProjectLinks.astro';
 import Icon from './Icon.astro';
 import ConfidentialBadge from './ConfidentialBadge.astro';
+import ConfidentialCover from './ConfidentialCover.astro';
 import type { Project } from '../lib/content';
 import { formatPeriod, hasTodo, plainText } from '../lib/text';
 
@@ -15,7 +16,11 @@ const stack = project.stack.filter((item) => !hasTodo(item)).slice(0, 4);
 const name = plainText(project.name, 'Project');
 ---
 <article class="card card--interactive project">
-  <MediaFrame image={project.images[0]} ratio="16 / 10" widths={[360, 560, 720]} sizes="(min-width: 1024px) 22rem, (min-width: 640px) 45vw, 90vw" class="project__media" showCaption={false} />
+  {project.confidential && !project.images[0] ? (
+    <ConfidentialCover class="project__media" />
+  ) : (
+    <MediaFrame image={project.images[0]} ratio="16 / 10" widths={[360, 560, 720]} sizes="(min-width: 1024px) 22rem, (min-width: 640px) 45vw, 90vw" class="project__media" showCaption={false} />
+  )}
   <div class="project__body">
     <div class="project__meta">
       <span class="mono subtle"><RichText value={formatPeriod(project.start, project.end)} /></span>

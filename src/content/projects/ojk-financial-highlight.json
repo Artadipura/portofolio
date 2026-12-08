@@ -1,5 +1,5 @@
 {
-  "name": "Financial Highlight Dashboard",
+  "name": "Financial Highlight Executive Dashboard",
   "order": 9,
   "start": "2026-07",
   "end": "2026-07",
@@ -17,14 +17,5 @@
   "limits": [],
   "badge": null,
   "links": {},
-  "images": [
-    {
-      "src": "projects/ojk-financial-highlight/1.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
-    },
-    {
-      "src": "projects/ojk-financial-highlight/2.png",
-      "alt": "[[TODO: deskripsi tangkapan layar]]"
-    }
-  ]
+  "images": []
 }
