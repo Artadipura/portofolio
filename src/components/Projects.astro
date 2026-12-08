@@ -22,6 +22,11 @@ const projects = await getProjects();
     gap: var(--space-5);
   }
 
+  /* Without this the card image's intrinsic width sets the column's minimum and pushes cards past a 360 px screen. */
+  .projects > li {
+    min-width: 0;
+  }
+
   @media (min-width: 640px) {
     .projects {
       grid-template-columns: repeat(2, 1fr);
