@@ -31,8 +31,8 @@ S-Box live: https://kriptografi-sbox.streamlit.app
 KRS Online repo: https://github.com/pinkansoza/KRS-ONLINE
 KRS Online live: tidak ada
 
-OJK rekap laporan otomatis repo: https://github.com/Artadipura/laporan-otomatis (sudah diperiksa bersih; periksa ulang bila repo berubah)
-OJK Financial Highlight Dashboard: tidak ada tautan
+OJK rekap laporan otomatis: tidak ada tautan (confidential; repo dijadikan private)
+OJK Financial Highlight Dashboard: tidak ada tautan (confidential)
 
 ## Sertifikat (credential URL)
 

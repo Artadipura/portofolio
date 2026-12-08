@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+---
+<span class="chip confidential-badge" role="note" aria-label="Confidential">
+  <Icon name="lock" class="confidential-badge__icon" />
+  <span aria-hidden="true">Confidential</span>
+</span>
+
+<style>
+  .confidential-badge {
+    color: var(--color-text);
+    border-color: var(--color-border-strong);
+  }
+
+  .confidential-badge :global(.confidential-badge__icon) {
+    width: 0.85rem;
+    height: 0.85rem;
+    flex: none;
+  }
+</style>

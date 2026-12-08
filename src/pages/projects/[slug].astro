@@ -5,6 +5,7 @@ import MediaFrame from '../../components/MediaFrame.astro';
 import RichText from '../../components/RichText.astro';
 import ProjectLinks from '../../components/ProjectLinks.astro';
 import Icon from '../../components/Icon.astro';
+import ConfidentialBadge from '../../components/ConfidentialBadge.astro';
 import { getProjects, getSite, type Project } from '../../lib/content';
 import { formatPeriod, plainText } from '../../lib/text';
 
@@ -34,10 +35,13 @@ const name = plainText(project.name, 'Project');
       <header class="detail__header" data-reveal>
         <div class="detail__meta">
           <span class="mono subtle"><RichText value={formatPeriod(project.start, project.end)} /></span>
-          {project.confidential && <span class="chip"><Icon name="lock" class="chip__icon" /> Confidential</span>}
+          {project.confidential && <ConfidentialBadge />}
           {project.badge && <span class="chip"><Icon name="award" class="chip__icon" /> {project.badge}</span>}
         </div>
         <h1 class="detail__title"><RichText value={project.name} /></h1>
+        {project.confidential && (
+          <p class="detail__note muted">This project was built during my internship at OJK. The code and original data are confidential; screenshots use altered data.</p>
+        )}
         <p class="detail__summary">{project.summary}</p>
         <dl class="detail__facts">
           <div><dt class="mono subtle">Role</dt><dd><RichText value={project.role} /></dd></div>
@@ -157,6 +161,10 @@ const name = plainText(project.name, 'Project');
     font-size: var(--text-xl);
     letter-spacing: var(--tracking-display);
     line-height: var(--leading-tight);
+  }
+
+  .detail__note {
+    font-size: var(--text-sm);
   }
 
   .detail__summary {
