@@ -96,6 +96,8 @@ Sebelum Fase 5:
 
 - Sesi 10 (8 Desember 2026): penyelenggara keempat penghargaan diisi; chip ALEC tanpa "3rd Place (Bronze Medal)"; nilai SMA berlabel "Average grade" (tipe baru `average_grade`). Proyek OJK diberi nama final; selama belum ada tangkapan layar, kartu dan halaman detail memakai `ConfidentialCover.astro` (logo OJK, gembok SVG inline, "Confidential", rasio 16:10). Angka dari repo publik: CreditIntelligence (Brier CV latih 0.12152 → 0.09217 pada 25,927 baris, Brier uji 0.0901 pada 6,482 baris, Credit Risk Dataset dari Kaggle), PneumoVision (ROC-AUC 0.967, sensitivity 98%, specificity 78% pada 624 citra uji), EduRemap (uji 634 komentar tahap 1, 72 komentar tahap 2), S-Box (9 citra uji). Pandas ditambahkan ke CreditIntelligence, EduRemap, SiagaGula. Aturan baru: data yang belum ada disembunyikan, bukan "Coming soon" (kecuali penyelenggara, periode, gambar utama). Gambar kedua yang belum ada dihapus dari JSON; `check-content` kini mensyaratkan gambar utama untuk proyek non-confidential, bukan dua gambar. Mode ketat lolos: 0 TODO, 0 masalah. AGENTS.md: kedua proyek OJK confidential tanpa tautan.
 
+- Sesi 11 (8 Desember 2026): CreditIntelligence "28,000+ records" menjadi "32,000+ records" (sesuai 32,409 baris bersih di repo). `dev` di-merge ke `main` setelah build dengan `STRICT_CONTENT=1` lolos.
+
 ## Sedang dikerjakan
 
 - Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek.

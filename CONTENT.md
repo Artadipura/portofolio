@@ -161,13 +161,13 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Summary: Credit default risk prediction with calibrated probabilities, from model to web app.
 - Problem: A lender needs to know how likely a borrower is to default, and that probability is only useful if it can be trusted.
 - Role: Solo project
-- Contribution: Trained a Random Forest model on 28,000+ records, calibrated its probabilities, and served it through an API and a web interface.
+- Contribution: Trained a Random Forest model on 32,000+ records, calibrated its probabilities, and served it through an API and a web interface.
 - Stack: Python, scikit-learn, FastAPI, Pandas
 - Results: Brier score 0.12152 → 0.09217, before and after isotonic calibration, 5-fold cross-validation on the training set (25,927 rows); lower is better. Brier score on the test set 0.0901, calibrated model on 6,482 held-out rows; lower is better. Sumber: `model/model_metadata.json` baris 20–23, 52–53, 62 di repo credit-intelligence.
 - Limits: Trained on a single dataset, the Credit Risk Dataset from Kaggle (README baris 84). A modelling project, not a production credit-scoring system.
 - Links: repo https://github.com/Artadipura/credit-intelligence, live https://credit-intelligence-beta.vercel.app
 - Status: kurang `2.png` (disembunyikan sampai ada).
-- Catatan: Contribution menyebut "28,000+ records", sedangkan repo mencatat 32,409 baris setelah dibersihkan, 25,927 untuk latih dan 6,482 untuk uji. `[[TODO: konfirmasi angka 28,000+]]`
+- Catatan: "32,000+ records" sesuai repo (32,409 baris setelah dibersihkan; 25,927 latih, 6,482 uji).
 
 ### 3. eduremap
 
@@ -374,7 +374,6 @@ Sumber: instruksi saya, 8 Desember 2026.
 
 ## 15. Pertanyaan yang perlu saya jawab
 
-1. CreditIntelligence: angka "28,000+ records" di Contribution tidak sama dengan repo (32,409 baris bersih; 25,927 latih, 6,482 uji).
-2. Jumlah anggota tim EduRemap (sementara tidak ditampilkan).
+1. Jumlah anggota tim EduRemap (sementara tidak ditampilkan).
 
 Keputusan: SENANDIKA tetap di Awards. Peer Mentor OOP Java tidak ditampilkan.
