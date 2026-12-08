@@ -370,7 +370,7 @@ Sumber: instruksi saya, 8 Desember 2026.
 | Berita BIESA | ada |
 | Email | ada |
 | Credential URL sertifikat | 7 Dicoding ada; Oracle dan Huawei tidak ada (tombol tidak tampil) |
-| URL situs final (untuk canonical, sitemap, Open Graph) | otomatis dari Vercel saat build |
+| URL situs final (untuk canonical, sitemap, Open Graph) | https://syafiqakmal-portofolio.vercel.app |
 
 ## 15. Pertanyaan yang perlu saya jawab
 

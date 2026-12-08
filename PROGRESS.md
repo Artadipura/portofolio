@@ -98,6 +98,8 @@ Sebelum Fase 5:
 
 - Sesi 11 (8 Desember 2026): CreditIntelligence "28,000+ records" menjadi "32,000+ records" (sesuai 32,409 baris bersih di repo). `dev` di-merge ke `main` setelah build dengan `STRICT_CONTENT=1` lolos.
 
+- Sesi 12 (8 Desember 2026): `main` dibuat dari `dev` dan memicu deploy production. Domain production https://syafiqakmal-portofolio.vercel.app ditulis di `astro.config.mjs` untuk canonical, sitemap, dan Open Graph.
+
 ## Sedang dikerjakan
 
 - Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek.
@@ -128,7 +130,7 @@ Sebelum Fase 5:
 - Kerangka boleh tayang sebagai preview dengan placeholder. Production hanya setelah pemeriksaan konten lolos.
 - EduRemap hanya tautan GitHub, tanpa demo.
 - Ayat untuk Hati dan proyek layanan pelanggan ditambahkan nanti sebagai berkas proyek baru.
-- Domain awal subdomain Vercel. Domain kustom opsional.
+- Domain production: https://syafiqakmal-portofolio.vercel.app (subdomain Vercel, ditulis tetap di `astro.config.mjs`). Domain kustom opsional.
 - Hiasan hero: kepala robot Three.js dari kode, dimuat setelah load, maksimal 200 KB terkompresi, gambar statis di layar < 768 px, saat reduced-motion, atau tanpa WebGL.
 - Font: Geist dan Geist Mono (OFL) lewat Fontsource. Logo: Simple Icons v16.40.0 (CC0).
 - Foto profil tampil di About.
