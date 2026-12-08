@@ -125,6 +125,7 @@ const awards = defineCollection({
     event: z.string(),
     organizer: z.string(),
     rank: z.string().optional(),
+    honors: z.array(z.string()).optional(),
     date: month,
     description: z.string().optional(),
     project: z.string().optional(),

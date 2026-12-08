@@ -109,7 +109,7 @@ Dikelompokkan per organisasi, urut dari yang terbaru.
 - Period: February 2025 to December 2025
 - Location: Semarang, Indonesia
 - Roles (urutan tampil sama dengan urutan ini):
-  - Expert Staff, Networking (February 2025 to December 2025): Managed outreach and communication with partner institutions and facilitated knowledge sharing between student technology communities. Folder: `experience/isecret/networking/`
+  - Expert Staff, Networking (February 2025 to December 2025): Prepared learning materials on Cisco-based computer networking, network security, and information security for division members. Folder: `experience/isecret/networking/`
   - Public Relations Coordinator, LARUT for Maba (September 2025 to October 2025): Led outreach to incoming Computer Science students and coordinated the PR team, which increased freshman attendance in the regular training program. Folder: `experience/isecret/larut-maba/`
   - Project Officer, Comparative Study Program with OmahTI UGM (June 2025 to November 2025, Remote): Led the online comparative study between the two student technology communities, from scheduling and committee coordination to knowledge-sharing sessions. Folder: `experience/isecret/studi-banding-ugm/`
   - Logistics & Equipment Staff, Connective Link, First General Assembly (March 2025 to April 2025): Prepared equipment, room layout, and logistics for the organization's first member assembly. Folder: `experience/isecret/connective-link/`
@@ -143,7 +143,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 ### 1. ransomwareiq
 
 - Name: RansomwareIQ
-- Period: `[[TODO: bulan pengerjaan]]`
+- Period: December 2026
 - Summary: A bilingual ransomware defense assistant that answers with citations from official sources.
 - Problem: Small businesses often learn how to respond to ransomware only after an attack, and official guidance from CISA, NIST, and MITRE ATT&CK is long, technical, and in English.
 - Role: Solo project
@@ -152,12 +152,12 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Results: Recall@5 1.000 and MRR 0.959 on 41 test questions (retrieval only).
 - Limits: The test set is small and written by me, so the numbers show that retrieval works, not that the system is perfect. The current version covers knowledge Q&A only.
 - Links: repo https://github.com/Artadipura/ransomwareIQ, live https://ransomware-iq.vercel.app
-- Status: kurang periode dan tangkapan layar.
+- Status: kurang tangkapan layar.
 
 ### 2. creditintelligence
 
 - Name: CreditIntelligence
-- Period: `[[TODO: bulan pengerjaan]]`
+- Period: July 2026 to December 2026
 - Summary: Credit default risk prediction with calibrated probabilities, from model to web app.
 - Problem: A lender needs to know how likely a borrower is to default, and that probability is only useful if it can be trusted.
 - Role: Solo project
@@ -166,7 +166,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Results: Brier score improved from 0.1215 to 0.0922 after calibration (lower is better). `[[TODO: jumlah data uji tempat Brier score diukur]]`
 - Limits: Trained on a single dataset `[[TODO: nama dataset]]`. A modelling project, not a production credit-scoring system.
 - Links: repo https://github.com/Artadipura/credit-intelligence, live https://credit-intelligence-beta.vercel.app
-- Status: kurang periode, nama dataset, dan tangkapan layar.
+- Status: kurang nama dataset dan tangkapan layar.
 
 ### 3. eduremap
 
@@ -200,7 +200,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 ### 5. pneumovision
 
 - Name: PneumoVision
-- Period: `[[TODO: bulan pengerjaan]]`
+- Period: December 2026
 - Summary: Pneumonia detection from pediatric chest X-rays with transfer learning.
 - Problem: Chest X-rays are a standard way to spot pneumonia in children, but reading them takes trained specialists.
 - Role: Solo project
@@ -209,7 +209,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Results: `[[TODO: recall, akurasi, atau AUC pada data uji dari notebook]]`
 - Limits: Trained on children's X-rays from one dataset, so it is not meant for adults or other hospitals. A screening demo, not a diagnostic tool.
 - Links: repo https://github.com/Artadipura/pneumovision, live https://pneumovision-seven.vercel.app
-- Status: kurang periode, metrik, dan tangkapan layar.
+- Status: kurang metrik dan tangkapan layar.
 
 ### 6. s-box
 
@@ -248,7 +248,8 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Role: Data Analyst Intern at OJK `[[TODO: dikerjakan sendiri atau bersama tim]]`
 - Contribution: Built the application from scratch. It replaced the manual workflow and is used by staff in the unit.
 - Stack: Python `[[TODO: Pandas dipakai atau tidak]]` `[[TODO: library lain yang dipakai, misalnya openpyxl, Tkinter]]`
-- Confidential: false. Repo https://github.com/Artadipura/laporan-otomatis (diperiksa 7 Desember 2026: tanpa laporan asli, nama perusahaan, atau jalur internal). Tanpa demo.
+- Confidential: true. Tanpa repo dan demo (repo dijadikan private pada 8 Desember 2026).
+- Catatan di bawah judul halaman detail (kedua proyek OJK): "This project was built during my internship at OJK. The code and original data are confidential; screenshots use altered data."
 - Images: tangkapan layar dengan data yang sudah diubah, tanpa nama perusahaan asli.
 - Status: kurang nama, stack, peran, dan tangkapan layar.
 
@@ -262,6 +263,7 @@ Tiap proyek butuh minimal dua tangkapan layar di `src/assets/media/projects/<slu
 - Contribution: Designed and built the dashboard.
 - Stack: Microsoft Excel
 - Confidential: true. Tanpa repo dan demo. Data di tangkapan layar sudah diubah.
+- Catatan di bawah judul halaman detail: sama dengan proyek 8.
 - Status: kurang tangkapan layar.
 
 ---
@@ -286,9 +288,9 @@ Logo SVG dipakai bila ada sumber berlisensi jelas. Konsep tanpa logo ditampilkan
 
 Hanya prestasi dan penghargaan: PKM-GFT, DIMAS-TI, ALEC, SENANDIKA. Coding Camp 3.0 Intermediate Awardee cukup disebut di About. Gambar di `src/assets/media/awards/<slug>/`.
 
-1. **pkm-gft-2026**: 3rd Place Overall and Gold Medal, PKM-GFT, AMLI 2026 (November 2026). Ranked 3rd overall among 405 participants with KAMPUNG LESTARI, an adaptive settlement concept. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
-2. **dimas-ti-2026**: Honorable Mention (3rd), Data Mining Division, DIMAS-TI AMLI 2026 (November 2026). `[[TODO: nama kategori persis sesuai sertifikat, misalnya Applied Analytics in Education]]` With EduRemap, among about 200 participants. Organizer: `[[TODO: penyelenggara]]`. Proyek terkait: eduremap. Status: kurang nama kategori dan penyelenggara.
-3. **alec-2026**: 3rd Place (Bronze Medal), AMPHI Law Essay Competition Vol. 3, national level (October 2026). Sub-theme: cyber security and digital forensics. Also won Best Team, Best Policy Recommendation, Best Poster, and Favorite Poster. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
+1. **pkm-gft-2026**: 3rd Place Overall and Gold Medal, PKM-GFT, AMLI 2026 (November 2026). Led the team that designed KAMPUNG LESTARI, an adaptive settlement concept based on zero resource loss that combines water resilience, a circular bio system, solar energy, and IoT and Digital Twin governance. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
+2. **dimas-ti-2026**: Honorable Mention (3rd), Best Applied Analytics EduTech, DIMAS-TI AMLI 2026, Data Mining Division (November 2026). Led the team that built EduRemap, combining text mining (IndoBERT and LaBSE) with four-tier diagnostic assessment to help teachers map student learning difficulties in limits of functions. Organizer: `[[TODO: penyelenggara]]`. Proyek terkait: eduremap. Status: kurang penyelenggara.
+3. **alec-2026**: 3rd Place (Bronze Medal), AMPHI Law Essay Competition Vol. 3, national level (October 2026). Penghargaan (daftar terpisah): 3rd Place (Bronze Medal), Best Team, Best Policy Recommendation, Best Poster, Favorite Poster. TRACE TO PROVE: a blockchain-based digital forensics standard that turns crypto asset traces into valid evidence for money laundering cases, using a TRACE, LINK, ATTRIBUTE, PROVE workflow. Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
 4. **senandika-2026**: Presenter and First Author, 3rd SENANDIKA National Seminar & Call for Papers (October 2026). Presented "KAMPUNG LESTARI: An Integrated Adaptive Settlement Concept Based on Zero Resource Loss to Support Golden Indonesia 2045". Organizer: `[[TODO: penyelenggara]]`. Status: kurang penyelenggara.
 
 `[[TODO: penghargaan lain yang belum tercatat]]`
@@ -345,7 +347,7 @@ Sumber: instruksi saya, 8 Desember 2026.
 | Gambar bukti 4 penghargaan | `src/assets/media/awards/<slug>/` | ada, 13 gambar dipakai (SENANDIKA: foto presentasi lalu sertifikat) |
 | Gambar 9 sertifikat | `src/assets/media/certifications/` | ada (dirender dari PDF) |
 | Foto tiap peran Experience | `src/assets/media/experience/<organisasi>/<peran>/` + `alt.json` | 14 foto terpasang dengan alt; I-SECRET LARUT for Maba, RIPTEK Konsumsi, dan KlikKlikDadi belum ada foto. Dua foto ditahan di `referensi/ditahan/` (tidak di-commit): foto bersama siswa SD BIESA (wajah anak terlihat) dan formulir penilaian magang OJK (dokumen internal) |
-| Logo organisasi | `src/assets/logos/orgs/` | OJK, UNNES (Education dan BIESA), RIPTEK, I-SECRET ada; SMA Negeri 2 Kota Cirebon dan KlikKlikDadi memakai kotak inisial |
+| Logo organisasi | `src/assets/logos/orgs/` | OJK, UNNES (Education dan BIESA), RIPTEK, I-SECRET, SMA Negeri 2 Kota Cirebon ada; KlikKlikDadi memakai kotak inisial |
 | Logo SVG teknologi | `src/assets/logos/` | diambil agent dari sumber berlisensi jelas |
 | `cv.pdf` tanpa nomor telepon | `public/cv.pdf` | menyusul |
 | Referensi desain dan tautan | `referensi/` | ada: `robot.jpg`, `LINKS.md`, `TAUTAN.md` |
@@ -363,7 +365,7 @@ Sumber: instruksi saya, 8 Desember 2026.
 | PneumoVision repo dan live | ada |
 | S-Box repo dan live | ada |
 | KRS Online repo (live tidak ada) | ada |
-| Rekap laporan OJK repo (diperiksa bersih; Financial Highlight tanpa tautan) | ada |
+| Dua proyek OJK (confidential, repo rekap laporan dijadikan private) | tidak ada tautan |
 | Berita BIESA | ada |
 | Email | ada |
 | Credential URL sertifikat | 7 Dicoding ada; Oracle dan Huawei tidak ada (tombol tidak tampil) |
@@ -371,10 +373,9 @@ Sumber: instruksi saya, 8 Desember 2026.
 
 ## 15. Pertanyaan yang perlu saya jawab
 
-1. Nama kategori DIMAS-TI persis sesuai sertifikat.
-2. Nama final proyek rekap OJK dan library yang dipakai.
-3. Penyelenggara PKM-GFT, DIMAS-TI, ALEC, dan SENANDIKA persis sesuai sertifikat.
-4. Konteks angka evaluasi yang belum lengkap: data uji CreditIntelligence dan EduRemap, gambar uji S-Box.
-5. Pandas: dipakai di proyek mana.
+1. Nama final proyek rekap OJK dan library yang dipakai.
+2. Penyelenggara PKM-GFT, DIMAS-TI, ALEC, dan SENANDIKA persis sesuai sertifikat.
+3. Konteks angka evaluasi yang belum lengkap: data uji CreditIntelligence dan EduRemap, gambar uji S-Box.
+4. Pandas: dipakai di proyek mana.
 
 Keputusan: SENANDIKA tetap di Awards. Peer Mentor OOP Java tidak ditampilkan.

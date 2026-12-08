@@ -1,8 +1,8 @@
 {
   "name": "PneumoVision",
   "order": 5,
-  "start": "[[TODO: bulan pengerjaan]]",
-  "end": "[[TODO: bulan pengerjaan]]",
+  "start": "2026-12",
+  "end": "2026-12",
   "summary": "Pneumonia detection from pediatric chest X-rays with transfer learning.",
   "problem": "Chest X-rays are a standard way to spot pneumonia in children, but reading them takes trained specialists.",
   "role": "Solo project",

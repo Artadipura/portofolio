@@ -5,7 +5,7 @@
     "event": "PKM-GFT, AMLI 2026",
     "organizer": "[[TODO: penyelenggara]]",
     "date": "2026-11",
-    "description": "Ranked 3rd overall among 405 participants with KAMPUNG LESTARI, an adaptive settlement concept.",
+    "description": "Led the team that designed KAMPUNG LESTARI, an adaptive settlement concept based on zero resource loss that combines water resilience, a circular bio system, solar energy, and IoT and Digital Twin governance.",
     "images": [
       {
         "src": "awards/pkm-gft-2026/1796569580457.jpg",
@@ -26,11 +26,11 @@
   },
   {
     "slug": "dimas-ti-2026",
-    "title": "Honorable Mention (3rd), Data Mining Division",
-    "event": "DIMAS-TI AMLI 2026",
+    "title": "Honorable Mention (3rd), Best Applied Analytics EduTech",
+    "event": "DIMAS-TI AMLI 2026, Data Mining Division",
     "organizer": "[[TODO: penyelenggara]]",
     "date": "2026-11",
-    "description": "[[TODO: nama kategori persis sesuai sertifikat]] With EduRemap, among about 200 participants.",
+    "description": "Led the team that built EduRemap, combining text mining (IndoBERT and LaBSE) with four-tier diagnostic assessment to help teachers map student learning difficulties in limits of functions.",
     "project": "eduremap",
     "images": [
       {
@@ -51,7 +51,14 @@
     "event": "AMPHI Law Essay Competition Vol. 3, national level",
     "organizer": "[[TODO: penyelenggara]]",
     "date": "2026-10",
-    "description": "Sub-theme: cyber security and digital forensics. Also won Best Team, Best Policy Recommendation, Best Poster, and Favorite Poster.",
+    "honors": [
+      "3rd Place (Bronze Medal)",
+      "Best Team",
+      "Best Policy Recommendation",
+      "Best Poster",
+      "Favorite Poster"
+    ],
+    "description": "TRACE TO PROVE: a blockchain-based digital forensics standard that turns crypto asset traces into valid evidence for money laundering cases, using a TRACE, LINK, ATTRIBUTE, PROVE workflow.",
     "images": [
       {
         "src": "awards/alec-2026/1796570447848.jpg",

@@ -1,8 +1,8 @@
 {
   "name": "RansomwareIQ",
   "order": 1,
-  "start": "[[TODO: bulan pengerjaan]]",
-  "end": "[[TODO: bulan pengerjaan]]",
+  "start": "2026-12",
+  "end": "2026-12",
   "summary": "A bilingual ransomware defense assistant that answers with citations from official sources.",
   "problem": "Small businesses often learn how to respond to ransomware only after an attack, and official guidance from CISA, NIST, and MITRE ATT&CK is long, technical, and in English.",
   "role": "Solo project",

@@ -30,6 +30,11 @@ const awards = await getAwards();
             <h3 class="award__title">{award.title}</h3>
             <p class="award__event">{award.event}</p>
             <p class="award__organizer mono subtle"><RichText value={award.organizer} /></p>
+            {award.honors && (
+              <ul class="chip-list award__honors" role="list" aria-label="Awards won">
+                {award.honors.map((honor) => <li class="chip">{honor}</li>)}
+              </ul>
+            )}
             {award.description && <p class="award__text muted"><RichText value={award.description} /></p>}
             {award.project && <a class="text-link award__project" href={`/projects/${award.project}/`}>Related project</a>}
           </div>
@@ -82,6 +87,10 @@ const awards = await getAwards();
 
   .award__event {
     font-weight: var(--weight-medium);
+  }
+
+  .award__honors {
+    margin-top: var(--space-1);
   }
 
   .award__text {

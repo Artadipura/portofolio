@@ -92,9 +92,11 @@ Sebelum Fase 5:
 
 - Sesi 8 (8 Desember 2026): mode ketat `check-content` kini dipicu `STRICT_CONTENT=1`, bukan `VERCEL_ENV=production`. Tanpa variabel itu build selalu jalan dan "Coming soon" tetap tampil, termasuk di production Vercel. ARCHITECTURE-ESSENTIALS.md dan ARCHITECTURE.md diperbarui.
 
+- Sesi 9 (8 Desember 2026): repo `laporan-otomatis` dijadikan private, jadi kedua proyek OJK kini `confidential: true` tanpa tautan (juga di CONTENT.md dan referensi/TAUTAN.md). Badge "Confidential" (ikon gembok SVG inline, `role="note"`, `aria-label="Confidential"`) dipisah ke `ConfidentialBadge.astro`; halaman detail proyek confidential memuat catatan magang OJK di bawah judul. Deskripsi I-SECRET Networking diganti. Logo SMA Negeri 2 Kota Cirebon (`orgs/sman2-cirebon.png`, 1308×1600 px) dipasang. Periode RansomwareIQ, PneumoVision, CreditIntelligence diisi. Awards: jumlah peserta dihapus, judul DIMAS-TI diganti, ALEC memakai field baru `honors` (daftar chip). Badge EduRemap ditulis eksplisit "DIMAS-TI AMLI 2026" agar tidak meluap di 360 px. Perbaikan tata letak: item grid proyek diberi `min-width: 0` karena kartu meluap sekitar 40 px di layar 360 px.
+
 ## Sedang dikerjakan
 
-- Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek; logo SMA Negeri 2 Kota Cirebon bila ingin dipasang.
+- Menunggu foto LARUT for Maba, Konsumsi Orientasi, dan KlikKlikDadi; tangkapan layar dua proyek OJK (data diubah) dan `2.png` tiap proyek.
 - Branch `dev` sudah di-push ke https://github.com/Artadipura/portofolio (8 Desember 2026). Berikutnya: import repo di Vercel untuk preview.
 - Preview Vercel dari branch `dev`.
 

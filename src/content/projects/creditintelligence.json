@@ -1,8 +1,8 @@
 {
   "name": "CreditIntelligence",
   "order": 2,
-  "start": "[[TODO: bulan pengerjaan]]",
-  "end": "[[TODO: bulan pengerjaan]]",
+  "start": "2026-07",
+  "end": "2026-12",
   "summary": "Credit default risk prediction with calibrated probabilities, from model to web app.",
   "problem": "A lender needs to know how likely a borrower is to default, and that probability is only useful if it can be trusted.",
   "role": "Solo project",
